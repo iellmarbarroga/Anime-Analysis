@@ -1,0 +1,985 @@
+,mal_id,title,title_english,type,source,episodes,status,rating,score,scored_by,rank,popularity,members,favorites,season,year,genres
+0,52991,Sousou no Frieren,Frieren: Beyond Journey's End,TV,Manga,28.0,Finished Airing,PG-13 - Teens 13 or older,9.28,827153,1.0,108,1358787,86209,fall,2023.0,"['Adventure', 'Drama', 'Fantasy']"
+1,59978,Sousou no Frieren 2nd Season,Frieren: Beyond Journey's End Season 2,TV,Manga,10.0,Currently Airing,PG-13 - Teens 13 or older,9.15,66211,2.0,626,423049,5637,winter,2026.0,"['Adventure', 'Drama', 'Fantasy']"
+2,5114,Fullmetal Alchemist: Brotherhood,Fullmetal Alchemist: Brotherhood,TV,Manga,64.0,Finished Airing,R - 17+ (violence & profanity),9.11,2291773,3.0,3,3648673,241104,spring,2009.0,"['Action', 'Adventure', 'Drama', 'Fantasy']"
+3,57555,Chainsaw Man Movie: Reze-hen,Chainsaw Man – The Movie: Reze Arc,Movie,Manga,1.0,Finished Airing,R - 17+ (violence & profanity),9.09,260202,4.0,633,421171,12270,,,"['Action', 'Fantasy']"
+4,9253,Steins;Gate,Steins;Gate,TV,Visual novel,24.0,Finished Airing,PG-13 - Teens 13 or older,9.07,1509295,5.0,14,2789353,201346,spring,2011.0,"['Drama', 'Sci-Fi', 'Suspense']"
+5,38524,Shingeki no Kyojin Season 3 Part 2,Attack on Titan Season 3 Part 2,TV,Manga,10.0,Finished Airing,R - 17+ (violence & profanity),9.05,1774611,8.0,20,2563403,62874,spring,2019.0,"['Action', 'Drama', 'Suspense']"
+6,28977,Gintama°,Gintama Season 4,TV,Manga,51.0,Finished Airing,PG-13 - Teens 13 or older,9.05,270878,7.0,348,686852,17453,spring,2015.0,"['Action', 'Comedy', 'Sci-Fi']"
+7,39486,Gintama: The Final,Gintama: The Very Final,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,9.05,85724,6.0,1512,181094,4640,,,"['Action', 'Comedy', 'Drama', 'Sci-Fi']"
+8,11061,Hunter x Hunter (2011),Hunter x Hunter,TV,Manga,148.0,Finished Airing,PG-13 - Teens 13 or older,9.03,1959898,9.0,8,3155457,227995,fall,2011.0,"['Action', 'Adventure', 'Fantasy']"
+9,60022,One Piece Fan Letter,,TV Special,Light novel,1.0,Finished Airing,PG-13 - Teens 13 or older,9.02,106326,13.0,1782,147165,2547,,,"['Action', 'Adventure', 'Fantasy']"
+10,9969,Gintama',Gintama Season 2,TV,Manga,51.0,Finished Airing,PG-13 - Teens 13 or older,9.02,255815,11.0,406,608847,8576,spring,2011.0,"['Action', 'Comedy', 'Sci-Fi']"
+11,15417,Gintama': Enchousen,Gintama: Enchousen,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,9.02,178330,12.0,759,355763,3170,fall,2012.0,"['Action', 'Comedy', 'Sci-Fi']"
+12,820,Ginga Eiyuu Densetsu,Legend of the Galactic Heroes,OVA,Novel,110.0,Finished Airing,R - 17+ (violence & profanity),9.02,87132,10.0,756,359276,17700,,,"['Drama', 'Sci-Fi']"
+13,34096,Gintama.,Gintama Season 5,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.98,159052,15.0,791,346110,2832,winter,2017.0,"['Action', 'Comedy', 'Sci-Fi']"
+14,41467,Bleach: Sennen Kessen-hen,Bleach: Thousand-Year Blood War,TV,Manga,13.0,Finished Airing,R - 17+ (violence & profanity),8.98,373204,14.0,345,691480,23079,fall,2022.0,"['Action', 'Adventure', 'Supernatural']"
+15,43608,Kaguya-sama wa Kokurasetai: Ultra Romantic,Kaguya-sama: Love is War -Ultra Romantic-,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.96,626515,16.0,164,1096207,33059,spring,2022.0,"['Comedy', 'Romance']"
+16,42938,Fruits Basket: The Final,Fruits Basket: The Final Season,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.94,277333,17.0,445,556982,21288,spring,2021.0,"['Drama', 'Romance', 'Supernatural']"
+17,4181,Clannad: After Story,Clannad: After Story,TV,Visual novel,24.0,Finished Airing,PG-13 - Teens 13 or older,8.93,696830,18.0,123,1277848,73681,fall,2008.0,"['Drama', 'Romance']"
+18,918,Gintama,Gintama,TV,Manga,201.0,Finished Airing,PG-13 - Teens 13 or older,8.93,421967,19.0,147,1147038,61674,spring,2006.0,"['Action', 'Comedy', 'Sci-Fi']"
+19,28851,Koe no Katachi,A Silent Voice,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.93,1781651,20.0,19,2588010,95523,,,"['Award Winning', 'Drama']"
+20,58514,Kusuriya no Hitorigoto 2nd Season,The Apothecary Diaries Season 2,TV,Light novel,24.0,Finished Airing,PG-13 - Teens 13 or older,8.91,244155,22.0,538,476767,7408,winter,2025.0,"['Drama', 'Mystery']"
+21,2904,Code Geass: Hangyaku no Lelouch R2,Code Geass: Lelouch of the Rebellion R2,TV,Original,25.0,Finished Airing,R - 17+ (violence & profanity),8.91,1288611,21.0,48,1938505,80856,spring,2008.0,"['Award Winning', 'Drama', 'Sci-Fi']"
+22,35180,3-gatsu no Lion 2nd Season,March Comes In Like a Lion 2nd Season,TV,Manga,22.0,Finished Airing,PG-13 - Teens 13 or older,8.9,214210,23.0,605,435851,15401,fall,2017.0,['Drama']
+23,15335,Gintama Movie 2: Kanketsu-hen - Yorozuya yo Eien Nare,Gintama: The Movie: The Final Chapter: Be Forever Yorozuya,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.89,144155,24.0,1067,261041,2150,,,"['Action', 'Comedy', 'Sci-Fi']"
+24,19,Monster,Monster,TV,Manga,74.0,Finished Airing,R+ - Mild Nudity,8.89,503603,25.0,119,1310039,61379,spring,2004.0,"['Drama', 'Mystery', 'Suspense']"
+25,37491,Gintama. Shirogane no Tamashii-hen - Kouhan-sen,Gintama. Silver Soul Arc - Second Half War,TV,Manga,14.0,Finished Airing,PG-13 - Teens 13 or older,8.88,106421,26.0,1239,224247,1093,summer,2018.0,"['Action', 'Comedy', 'Sci-Fi']"
+26,51535,Shingeki no Kyojin: The Final Season - Kanketsu-hen,Attack on Titan: Final Season - The Final Chapters,TV Special,Manga,2.0,Finished Airing,R - 17+ (violence & profanity),8.86,516439,28.0,255,848092,17251,,,"['Action', 'Drama', 'Suspense']"
+27,35247,Owarimonogatari 2nd Season,Owarimonogatari Second Season,TV Special,Light novel,7.0,Finished Airing,R - 17+ (violence & profanity),8.86,209059,27.0,608,434310,9116,,,"['Comedy', 'Mystery', 'Supernatural']"
+28,54492,Kusuriya no Hitorigoto,The Apothecary Diaries,TV,Light novel,24.0,Finished Airing,PG-13 - Teens 13 or older,8.85,455069,29.0,276,808217,27152,fall,2023.0,"['Drama', 'Mystery']"
+29,40682,Kingdom 3rd Season,Kingdom Season 3,TV,Manga,26.0,Finished Airing,R - 17+ (violence & profanity),8.84,54510,30.0,1948,131754,2745,spring,2020.0,['Action']
+30,59571,Shingeki no Kyojin Movie: Kanketsu-hen - The Last Attack,Attack on Titan: The Last Attack,Movie,Manga,1.0,Finished Airing,R - 17+ (violence & profanity),8.83,36825,31.0,2698,81416,598,,,"['Action', 'Drama', 'Suspense']"
+31,37987,Violet Evergarden Movie,Violet Evergarden: The Movie,Movie,Light novel,1.0,Finished Airing,PG-13 - Teens 13 or older,8.83,336039,32.0,324,719323,9725,,,"['Award Winning', 'Drama']"
+32,49387,Vinland Saga Season 2,Vinland Saga Season 2,TV,Manga,24.0,Finished Airing,R - 17+ (violence & profanity),8.82,471379,34.0,260,835565,20157,winter,2023.0,"['Action', 'Adventure', 'Drama']"
+33,32281,Kimi no Na wa.,Your Name.,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,8.82,2067519,33.0,11,3001647,95090,,,"['Award Winning', 'Drama']"
+34,36838,Gintama. Shirogane no Tamashii-hen,Gintama. Silver Soul Arc,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.81,115277,35.0,1186,236215,1233,winter,2018.0,"['Action', 'Comedy', 'Sci-Fi']"
+35,37510,Mob Psycho 100 II,Mob Psycho 100 II,TV,Web manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.78,1079733,39.0,73,1710329,33787,winter,2019.0,"['Action', 'Comedy', 'Supernatural']"
+36,31758,Kizumonogatari III: Reiketsu-hen,Kizumonogatari Part 3: Cold-Blooded,Movie,Light novel,1.0,Finished Airing,R - 17+ (violence & profanity),8.78,296313,38.0,499,509020,8165,,,"['Action', 'Mystery', 'Supernatural']"
+37,2921,Ashita no Joe 2,Tomorrow's Joe 2,TV,Manga,47.0,Finished Airing,PG-13 - Teens 13 or older,8.78,25855,36.0,3037,66678,3339,fall,1980.0,"['Drama', 'Sports']"
+38,40028,Shingeki no Kyojin: The Final Season,Attack on Titan: Final Season,TV,Manga,16.0,Finished Airing,R - 17+ (violence & profanity),8.78,1505316,40.0,30,2262799,53920,winter,2021.0,"['Action', 'Drama', 'Suspense']"
+39,37521,Vinland Saga,,TV,Manga,24.0,Finished Airing,R - 17+ (violence & profanity),8.78,1046368,41.0,62,1793765,56637,summer,2019.0,"['Action', 'Adventure', 'Drama']"
+40,263,Hajime no Ippo,Fighting Spirit,TV,Manga,75.0,Finished Airing,PG-13 - Teens 13 or older,8.78,338792,37.0,349,686201,25043,fall,2000.0,['Sports']
+41,32935,Haikyuu!! Karasuno Koukou vs. Shiratorizawa Gakuen Koukou,Haikyu!! 3rd Season,TV,Manga,10.0,Finished Airing,PG-13 - Teens 13 or older,8.77,868667,42.0,116,1317902,15971,fall,2016.0,['Sports']
+42,199,Sen to Chihiro no Kamikakushi,Spirited Away,Movie,Original,1.0,Finished Airing,PG - Children,8.77,1403989,43.0,44,2014307,34967,,,"['Adventure', 'Award Winning', 'Fantasy']"
+43,48583,Shingeki no Kyojin: The Final Season Part 2,Attack on Titan: Final Season Part 2,TV,Manga,12.0,Finished Airing,R - 17+ (violence & profanity),8.77,918329,44.0,92,1537256,32244,winter,2022.0,"['Action', 'Drama', 'Suspense']"
+44,60489,Takopii no Genzai,Takopi's Original Sin,ONA,Manga,6.0,Finished Airing,R - 17+ (violence & profanity),8.76,162307,46.0,934,294906,6196,,,"['Drama', 'Sci-Fi']"
+45,17074,Monogatari Series: Second Season,Monogatari Series: Second Season,TV,Light novel,26.0,Finished Airing,R - 17+ (violence & profanity),8.76,378652,45.0,326,715291,24265,summer,2013.0,"['Comedy', 'Mystery', 'Romance', 'Supernatural']"
+46,1,Cowboy Bebop,Cowboy Bebop,TV,Original,26.0,Finished Airing,R - 17+ (violence & profanity),8.75,1053401,47.0,42,2039789,89174,spring,1998.0,"['Action', 'Award Winning', 'Sci-Fi']"
+47,53223,Kingdom 5th Season,Kingdom Season 5,TV,Manga,13.0,Finished Airing,R - 17+ (violence & profanity),8.73,27818,50.0,3177,61014,614,winter,2024.0,['Action']
+48,47917,Bocchi the Rock!,Bocchi the Rock!,TV,4-koma manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.73,468610,48.0,294,774824,36193,fall,2022.0,['Comedy']
+49,50160,Kingdom 4th Season,Kingdom Season 4,TV,Manga,26.0,Finished Airing,R - 17+ (violence & profanity),8.73,40042,49.0,2542,88860,1196,spring,2022.0,['Action']
+50,21,One Piece,One Piece,TV,Manga,,Currently Airing,PG-13 - Teens 13 or older,8.73,1510405,51.0,17,2647584,249594,fall,1999.0,"['Action', 'Adventure', 'Fantasy']"
+51,60098,Boku no Hero Academia: Final Season,My Hero Academia Final Season,TV,Manga,11.0,Finished Airing,PG-13 - Teens 13 or older,8.72,139882,53.0,983,282834,2685,fall,2025.0,['Action']
+52,52198,Kaguya-sama wa Kokurasetai: First Kiss wa Owaranai,Kaguya-sama: Love is War -The First Kiss That Never Ends-,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.72,211558,55.0,728,372511,2315,,,"['Comedy', 'Drama', 'Romance']"
+53,39894,Hibike! Euphonium 3,Sound! Euphonium 3,TV,Novel,13.0,Finished Airing,PG-13 - Teens 13 or older,8.72,37989,54.0,2422,96160,2099,spring,2024.0,['Drama']
+54,24701,Mushishi Zoku Shou 2nd Season,Mushi-shi: Next Passage Part 2,TV,Manga,10.0,Finished Airing,PG-13 - Teens 13 or older,8.72,116033,56.0,948,291220,1579,fall,2014.0,"['Adventure', 'Mystery', 'Slice of Life', 'Supernatural']"
+55,48569,86 Part 2,86 Eighty-Six Part 2,TV,Light novel,12.0,Finished Airing,R - 17+ (violence & profanity),8.72,367951,52.0,388,630827,18327,fall,2021.0,"['Drama', 'Sci-Fi']"
+56,52215,Chi. Chikyuu no Undou ni Tsuite,Orb: On the Movements of the Earth,TV,Manga,25.0,Finished Airing,R - 17+ (violence & profanity),8.71,112391,57.0,990,280647,7089,fall,2024.0,['Drama']
+57,1575,Code Geass: Hangyaku no Lelouch,Code Geass: Lelouch of the Rebellion,TV,Original,25.0,Finished Airing,R - 17+ (violence & profanity),8.71,1511389,58.0,22,2450895,116510,fall,2006.0,"['Award Winning', 'Drama', 'Sci-Fi']"
+58,45649,The First Slam Dunk,,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.71,35515,62.0,2819,75457,1059,,,"['Award Winning', 'Sports']"
+59,50172,Mob Psycho 100 III,Mob Psycho 100 III,TV,Web manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.71,437045,60.0,257,846291,12494,fall,2022.0,"['Action', 'Comedy', 'Supernatural']"
+60,44074,Shiguang Dailiren,Link Click,ONA,Original,11.0,Finished Airing,PG-13 - Teens 13 or older,8.71,186677,61.0,542,473814,14768,,,"['Drama', 'Mystery', 'Suspense']"
+61,51009,Jujutsu Kaisen 2nd Season,Jujutsu Kaisen Season 2,TV,Manga,23.0,Finished Airing,R - 17+ (violence & profanity),8.71,795275,59.0,109,1353330,25918,summer,2023.0,"['Action', 'Supernatural']"
+62,55690,Boku no Kokoro no Yabai Yatsu 2nd Season,The Dangers in My Heart Season 2,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.7,171869,64.0,919,301347,6076,winter,2024.0,"['Comedy', 'Romance']"
+64,53998,Bleach: Sennen Kessen-hen - Ketsubetsu-tan,Bleach: Thousand-Year Blood War - The Separation,TV,Manga,13.0,Finished Airing,R - 17+ (violence & profanity),8.7,228690,63.0,668,403501,5042,summer,2023.0,"['Action', 'Adventure', 'Supernatural']"
+65,33095,Shouwa Genroku Rakugo Shinjuu: Sukeroku Futatabi-hen,Descending Stories: Showa Genroku Rakugo Shinju,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.7,69616,66.0,1374,201182,3240,winter,2017.0,['Drama']
+66,47778,Kimetsu no Yaiba: Yuukaku-hen,Demon Slayer: Kimetsu no Yaiba Entertainment District Arc,TV,Manga,11.0,Finished Airing,R - 17+ (violence & profanity),8.7,1102799,65.0,72,1717624,25154,winter,2022.0,"['Action', 'Supernatural']"
+67,61517,Kingdom 6th Season,Kingdom Season 6,TV,Manga,13.0,Finished Airing,R - 17+ (violence & profanity),8.69,15575,68.0,4229,36131,461,fall,2025.0,['Action']
+68,58788,Ikoku Nikki,Journal with Witch,TV,Manga,13.0,Currently Airing,PG-13 - Teens 13 or older,8.69,11289,67.0,2788,77011,709,winter,2026.0,['Drama']
+69,53447,Tu Bian Yingxiong X,To Be Hero X,ONA,Original,24.0,Finished Airing,PG-13 - Teens 13 or older,8.69,104213,69.0,1181,236952,5007,,,['Action']
+70,33352,Violet Evergarden,Violet Evergarden,TV,Light novel,13.0,Finished Airing,PG-13 - Teens 13 or older,8.69,1081615,71.0,46,1978779,68665,winter,2018.0,['Drama']
+71,44,Rurouni Kenshin: Meiji Kenkaku Romantan - Tsuioku-hen,Samurai X: Trust and Betrayal,OVA,Manga,4.0,Finished Airing,R - 17+ (violence & profanity),8.69,144027,69.0,945,291543,6449,,,"['Action', 'Drama', 'Romance']"
+72,21939,Mushishi Zoku Shou,Mushi-shi: Next Passage Part 1,TV,Manga,10.0,Finished Airing,PG-13 - Teens 13 or older,8.68,127780,73.0,855,325114,1643,spring,2014.0,"['Adventure', 'Mystery', 'Slice of Life', 'Supernatural']"
+73,245,Great Teacher Onizuka,Great Teacher Onizuka,TV,Manga,43.0,Finished Airing,R - 17+ (violence & profanity),8.68,446197,72.0,221,912990,28600,summer,1999.0,['Comedy']
+74,61930,Uma Musume: Cinderella Gray Part 2,Umamusume: Cinderella Gray Part 2,TV,Manga,10.0,Finished Airing,PG-13 - Teens 13 or older,8.67,28465,80.0,3271,57988,516,fall,2025.0,"['Drama', 'Sports']"
+75,59192,Kimetsu no Yaiba Movie 1: Mugenjou-hen - Akaza Sairai,Demon Slayer: Kimetsu no Yaiba - The Movie: Infinity Castle - Part 1: Akaza Returns,Movie,Manga,1.0,Finished Airing,R - 17+ (violence & profanity),8.67,173975,77.0,779,349224,3325,,,"['Action', 'Supernatural']"
+76,56784,Bleach: Sennen Kessen-hen - Soukoku-tan,Bleach: Thousand-Year Blood War - The Conflict,TV,Manga,14.0,Finished Airing,R - 17+ (violence & profanity),8.67,150859,74.0,972,285732,3647,fall,2024.0,"['Action', 'Adventure', 'Supernatural']"
+77,5258,Hajime no Ippo: New Challenger,Fighting Spirit: New Challenger,TV,Manga,26.0,Finished Airing,PG-13 - Teens 13 or older,8.67,187754,75.0,862,323385,1946,winter,2009.0,['Sports']
+78,431,Howl no Ugoku Shiro,Howl's Moving Castle,Movie,Novel,1.0,Finished Airing,G - All Ages,8.67,1018664,76.0,99,1478120,31589,,,"['Adventure', 'Award Winning', 'Drama', 'Fantasy', 'Romance']"
+79,164,Mononoke Hime,Princess Mononoke,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,8.67,882750,79.0,106,1371235,24093,,,"['Action', 'Adventure', 'Award Winning', 'Fantasy']"
+80,40434,Mo Dao Zu Shi: Wanjie Pian,The Master of Diabolism 3,ONA,Web novel,12.0,Finished Airing,R - 17+ (violence & profanity),8.67,34731,78.0,2427,95991,1737,,,"['Action', 'Adventure', 'Drama', 'Fantasy', 'Mystery']"
+81,57864,Monogatari Series: Off & Monster Season,Monogatari Series: Off & Monster Season,ONA,Light novel,14.0,Finished Airing,R - 17+ (violence & profanity),8.65,38320,81.0,2358,100996,885,,,"['Comedy', 'Mystery', 'Supernatural']"
+82,457,Mushishi,Mushi-Shi,TV,Manga,26.0,Finished Airing,PG-13 - Teens 13 or older,8.65,296675,82.0,225,900393,28280,fall,2005.0,"['Adventure', 'Mystery', 'Slice of Life', 'Supernatural']"
+83,57647,Uma Musume: Pretty Derby - Shin Jidai no Tobira,Umamusume: Pretty Derby - Beginning of a New Era,Movie,Game,1.0,Finished Airing,PG-13 - Teens 13 or older,8.64,31915,87.0,3455,52675,904,,,['Sports']
+84,2001,Tengen Toppa Gurren Lagann,Gurren Lagann,TV,Original,27.0,Finished Airing,PG-13 - Teens 13 or older,8.64,970231,85.0,66,1753438,84536,spring,2007.0,"['Adventure', 'Award Winning', 'Sci-Fi']"
+85,23273,Shigatsu wa Kimi no Uso,Your Lie in April,TV,Manga,22.0,Finished Airing,PG-13 - Teens 13 or older,8.64,1458111,83.0,24,2401773,89665,fall,2014.0,"['Drama', 'Romance']"
+86,50399,Tian Guan Cifu Er,Heaven Official's Blessing Season 2,ONA,Web novel,12.0,Finished Airing,PG-13 - Teens 13 or older,8.64,24590,86.0,3115,63706,1296,,,"['Action', 'Adventure', 'Drama', 'Fantasy']"
+87,35760,Shingeki no Kyojin Season 3,Attack on Titan Season 3,TV,Manga,12.0,Finished Airing,R - 17+ (violence & profanity),8.64,1792792,84.0,18,2637879,22297,summer,2018.0,"['Action', 'Drama', 'Suspense']"
+88,34599,Made in Abyss,Made in Abyss,TV,Web manga,13.0,Finished Airing,R - 17+ (violence & profanity),8.63,830881,89.0,91,1538542,47600,summer,2017.0,"['Adventure', 'Drama', 'Fantasy', 'Mystery', 'Sci-Fi']"
+89,33050,Fate/stay night Movie: Heaven's Feel - III. Spring Song,Fate/stay night: Heaven's Feel - III. Spring Song,Movie,Visual novel,1.0,Finished Airing,R - 17+ (violence & profanity),8.63,219900,88.0,670,402952,8487,,,"['Action', 'Fantasy']"
+90,11665,Natsume Yuujinchou Shi,Natsume's Book of Friends Season 4,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.63,117128,90.0,1056,264967,2110,winter,2012.0,"['Slice of Life', 'Supernatural']"
+91,22135,Ping Pong the Animation,Ping Pong the Animation,TV,Manga,11.0,Finished Airing,PG-13 - Teens 13 or older,8.63,202794,92.0,602,436223,17375,spring,2014.0,"['Award Winning', 'Drama', 'Sports']"
+92,46102,Odd Taxi,Odd Taxi,TV,Original,13.0,Finished Airing,PG-13 - Teens 13 or older,8.63,248299,91.0,505,504519,9133,spring,2021.0,"['Award Winning', 'Drama', 'Mystery', 'Suspense']"
+93,49413,Shiguang Dailiren II,Link Click Season 2,ONA,Original,12.0,Finished Airing,R - 17+ (violence & profanity),8.63,78665,93.0,1609,168645,2140,,,"['Drama', 'Mystery', 'Suspense']"
+94,61952,Luo Xiaohei Zhanji 2,The Legend of Hei 2,Movie,Original,1.0,Finished Airing,G - All Ages,8.62,2027,98.0,7617,8663,66,,,"['Adventure', 'Drama', 'Fantasy']"
+95,58125,Look Back,,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.62,131762,97.0,1210,231830,4772,,,['Drama']
+96,42310,Cyberpunk: Edgerunners,,ONA,Game,10.0,Finished Airing,R+ - Mild Nudity,8.62,697869,94.0,180,1027495,34310,,,"['Action', 'Sci-Fi']"
+97,1535,Death Note,Death Note,TV,Manga,37.0,Finished Airing,R - 17+ (violence & profanity),8.62,2980736,95.0,2,4260354,184827,fall,2006.0,"['Supernatural', 'Suspense']"
+98,28891,Haikyuu!! Second Season,Haikyu!! 2nd Season,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,8.62,1021576,96.0,85,1556073,16104,fall,2015.0,['Sports']
+99,49818,Guimi Zhi Zhu: Xiaochou Pian,Lord of Mysteries,ONA,Web novel,13.0,Finished Airing,R - 17+ (violence & profanity),8.61,69612,98.0,1423,193530,3959,,,"['Action', 'Fantasy', 'Mystery', 'Suspense']"
+101,52742,Haikyuu!! Movie: Gomisuteba no Kessen,Haikyu!! Movie: The Dumpster Battle,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.61,103552,100.0,1260,220702,1713,,,['Sports']
+102,34591,Natsume Yuujinchou Roku,Natsume's Book of Friends Season 6,TV,Manga,11.0,Finished Airing,PG-13 - Teens 13 or older,8.61,76048,105.0,1348,204811,1157,spring,2017.0,"['Slice of Life', 'Supernatural']"
+103,4565,Tengen Toppa Gurren Lagann Movie 2: Lagann-hen,Gurren Lagann The Movie: The Lights in the Sky are Stars,Movie,Original,1.0,Finished Airing,R+ - Mild Nudity,8.61,112242,106.0,1180,237090,1207,,,['Sci-Fi']
+104,40591,Kaguya-sama wa Kokurasetai? Tensai-tachi no Renai Zunousen,Kaguya-sama: Love is War?,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.61,951934,102.0,96,1486927,19047,spring,2020.0,"['Comedy', 'Romance']"
+105,45576,Mushoku Tensei: Isekai Ittara Honki Dasu Part 2,Mushoku Tensei: Jobless Reincarnation Part 2,TV,Light novel,12.0,Finished Airing,R - 17+ (violence & profanity),8.61,695689,104.0,160,1104862,19200,fall,2021.0,"['Adventure', 'Drama', 'Fantasy', 'Ecchi']"
+106,19647,Hajime no Ippo: Rising,Fighting Spirit: Rising,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,8.61,162415,101.0,932,296021,1420,fall,2013.0,['Sports']
+107,33,Kenpuu Denki Berserk,Berserk,TV,Manga,25.0,Finished Airing,R+ - Mild Nudity,8.61,408505,103.0,302,757908,31435,fall,1997.0,"['Action', 'Adventure', 'Drama', 'Fantasy', 'Horror']"
+108,60058,[Oshi no Ko] 3rd Season,[Oshi No Ko] Season 3,TV,Manga,11.0,Currently Airing,PG-13 - Teens 13 or older,8.6,25492,110.0,1279,217945,1262,winter,2026.0,['Drama']
+109,54898,Bungou Stray Dogs 5th Season,Bungo Stray Dogs 5,TV,Manga,11.0,Finished Airing,R - 17+ (violence & profanity),8.6,118685,107.0,1094,254065,2947,summer,2023.0,"['Action', 'Mystery']"
+110,36862,Made in Abyss Movie 3: Fukaki Tamashii no Reimei,Made in Abyss: Dawn of the Deep Soul,Movie,Web manga,1.0,Finished Airing,R - 17+ (violence & profanity),8.6,301718,108.0,468,532447,3966,,,"['Adventure', 'Drama', 'Fantasy', 'Mystery', 'Sci-Fi']"
+111,41084,Made in Abyss: Retsujitsu no Ougonkyou,Made in Abyss: The Golden City of the Scorching Sun,TV,Web manga,12.0,Finished Airing,R - 17+ (violence & profanity),8.6,257279,109.0,467,532995,6891,summer,2022.0,"['Adventure', 'Drama', 'Fantasy', 'Mystery', 'Sci-Fi']"
+112,57658,Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen,Jujutsu Kaisen: The Culling Game Part 1,TV,Manga,12.0,Currently Airing,R - 17+ (violence & profanity),8.59,64859,112.0,695,387123,2422,winter,2026.0,"['Action', 'Supernatural']"
+113,52701,Dungeon Meshi,Delicious in Dungeon,TV,Manga,24.0,Finished Airing,R - 17+ (violence & profanity),8.59,291342,110.0,436,566925,12220,winter,2024.0,"['Adventure', 'Comedy', 'Fantasy', 'Gourmet']"
+114,38329,Seishun Buta Yarou wa Yumemiru Shoujo no Yume wo Minai,Rascal Does Not Dream of a Dreaming Girl,Movie,Light novel,1.0,Finished Airing,PG-13 - Teens 13 or older,8.59,514582,113.0,273,812480,11178,,,"['Drama', 'Romance', 'Supernatural']"
+115,7311,Suzumiya Haruhi no Shoushitsu,The Disappearance of Haruhi Suzumiya,Movie,Light novel,1.0,Finished Airing,PG-13 - Teens 13 or older,8.59,327953,114.0,376,646338,14197,,,"['Award Winning', 'Mystery', 'Sci-Fi', 'Supernatural']"
+116,55823,Natsume Yuujinchou Shichi,Natsume's Book of Friends Season 7,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.58,17877,117.0,3290,57378,523,fall,2024.0,"['Slice of Life', 'Supernatural']"
+117,3786,Shin Evangelion Movie:||,Evangelion: 3.0+1.0 Thrice Upon a Time,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,8.58,190475,118.0,633,420891,8254,,,"['Award Winning', 'Drama', 'Sci-Fi', 'Suspense']"
+118,37991,JoJo no Kimyou na Bouken Part 5: Ougon no Kaze,JoJo's Bizarre Adventure: Golden Wind,TV,Manga,39.0,Finished Airing,R - 17+ (violence & profanity),8.58,773762,115.0,145,1153708,34838,fall,2018.0,"['Action', 'Adventure']"
+119,28957,Mushishi Zoku Shou: Suzu no Shizuku,Mushi-Shi: The Next Chapter - Drops of Bells,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.58,55896,116.0,1850,140303,235,,,"['Adventure', 'Mystery', 'Slice of Life', 'Supernatural']"
+120,59636,Uma Musume: Cinderella Gray,Umamusume: Cinderella Gray,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.57,46156,122.0,2475,93331,1338,spring,2025.0,"['Drama', 'Sports']"
+121,16498,Shingeki no Kyojin,Attack on Titan,TV,Manga,25.0,Finished Airing,R - 17+ (violence & profanity),8.57,3041184,120.0,1,4320039,187555,spring,2013.0,"['Action', 'Award Winning', 'Drama', 'Suspense']"
+122,877,Nana,Nana,TV,Manga,47.0,Finished Airing,R+ - Mild Nudity,8.57,299517,119.0,295,773123,35141,spring,2006.0,"['Drama', 'Romance']"
+123,32,"Shinseiki Evangelion Movie: Air/Magokoro wo, Kimi ni",Neon Genesis Evangelion: The End of Evangelion,Movie,Original,1.0,Finished Airing,R+ - Mild Nudity,8.57,689800,121.0,176,1032365,32159,,,"['Avant Garde', 'Drama', 'Sci-Fi', 'Suspense']"
+124,60557,Fanren Xiu Xian Zhuan 4th Season,A Record Of Mortal's Journey To Immortality 4th Season,ONA,Web novel,52.0,Finished Airing,PG-13 - Teens 13 or older,8.56,1098,123.0,11487,2758,43,,,"['Action', 'Adventure', 'Fantasy']"
+125,58567,Ore dake Level Up na Ken Season 2: Arise from the Shadow,Solo Leveling Season 2: Arise from the Shadow,TV,Web manga,13.0,Finished Airing,R - 17+ (violence & profanity),8.56,479911,128.0,304,751145,11312,winter,2025.0,"['Action', 'Adventure', 'Fantasy']"
+126,32983,Natsume Yuujinchou Go,Natsume's Book of Friends Season 5,TV,Manga,11.0,Finished Airing,PG-13 - Teens 13 or older,8.56,83298,125.0,1350,204781,901,fall,2016.0,"['Slice of Life', 'Supernatural']"
+127,31757,Kizumonogatari II: Nekketsu-hen,Kizumonogatari Part 2: Hot-Blooded,Movie,Light novel,1.0,Finished Airing,R - 17+ (violence & profanity),8.56,294472,124.0,531,485303,2478,,,"['Action', 'Mystery', 'Supernatural']"
+128,12355,Ookami Kodomo no Ame to Yuki,Wolf Children,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,8.56,484180,127.0,246,863603,11844,,,"['Award Winning', 'Slice of Life', 'Supernatural']"
+129,10379,Natsume Yuujinchou San,Natsume's Book of Friends Season 3,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.56,126513,126.0,1033,271239,1499,summer,2011.0,"['Slice of Life', 'Supernatural']"
+130,40776,Haikyuu!! To the Top Part 2,Haikyu!! To the Top 2nd-cour,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.56,548984,123.0,219,919317,6481,fall,2020.0,['Sports']
+131,61903,Kaguya-sama wa Kokurasetai: Otona e no Kaidan,Kaguya-sama: Love Is War - Stairway to Adulthood,TV Special,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.55,42451,131.0,2482,92894,305,,,"['Comedy', 'Romance']"
+132,59845,Kaoru Hana wa Rin to Saku,The Fragrant Flower Blooms with Dignity,TV,Web manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.55,202179,132.0,629,422813,8182,summer,2025.0,"['Drama', 'Romance']"
+133,50250,Chiikawa,Chiikawa,TV,Web manga,,Currently Airing,G - All Ages,8.55,5505,129.0,5629,18477,621,spring,2022.0,['Slice of Life']
+134,36098,Kimi no Suizou wo Tabetai,I Want To Eat Your Pancreas,Movie,Novel,1.0,Finished Airing,PG-13 - Teens 13 or older,8.55,660477,133.0,161,1103754,23133,,,"['Drama', 'Romance']"
+135,30484,Steins;Gate 0,Steins;Gate 0,TV,Visual novel,23.0,Finished Airing,PG-13 - Teens 13 or older,8.55,470459,135.0,207,948371,12753,spring,2018.0,"['Drama', 'Sci-Fi', 'Suspense']"
+136,7785,Yojouhan Shinwa Taikei,The Tatami Galaxy,TV,Novel,11.0,Finished Airing,R - 17+ (violence & profanity),8.55,156041,137.0,519,491631,19104,spring,2010.0,"['Award Winning', 'Comedy', 'Mystery', 'Romance', 'Suspense']"
+137,437,Perfect Blue,Perfect Blue,Movie,Novel,1.0,Finished Airing,R+ - Mild Nudity,8.55,437707,134.0,274,812208,21750,,,"['Avant Garde', 'Award Winning', 'Drama', 'Horror', 'Suspense']"
+138,170,Slam Dunk,Slam Dunk,TV,Manga,101.0,Finished Airing,PG-13 - Teens 13 or older,8.55,150658,135.0,822,335697,8100,fall,1993.0,['Sports']
+139,52034,[Oshi no Ko],[Oshi No Ko],TV,Manga,11.0,Finished Airing,PG-13 - Teens 13 or older,8.54,608547,144.0,178,1029314,31064,spring,2023.0,"['Award Winning', 'Drama']"
+140,28735,Shouwa Genroku Rakugo Shinjuu,Showa Genroku Rakugo Shinju,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.54,99356,143.0,895,312871,5994,winter,2016.0,['Drama']
+141,25777,Shingeki no Kyojin Season 2,Attack on Titan Season 2,TV,Manga,12.0,Finished Airing,R - 17+ (violence & profanity),8.54,2047036,142.0,12,2991974,22986,spring,2017.0,"['Action', 'Drama', 'Suspense']"
+142,11741,Fate/Zero 2nd Season,Fate/Zero Season 2,TV,Light novel,12.0,Finished Airing,R - 17+ (violence & profanity),8.54,753328,138.0,140,1189407,20684,spring,2012.0,"['Action', 'Fantasy']"
+143,578,Hotaru no Haka,Grave of the Fireflies,Movie,Novel,1.0,Finished Airing,PG-13 - Teens 13 or older,8.54,455425,140.0,300,759939,9129,,,['Drama']
+144,49701,Doupo Cangqiong: San Nian Zhi Yue,Battle Through the Heavens: Three Year Agreement,ONA,Web novel,13.0,Finished Airing,PG-13 - Teens 13 or older,8.54,5076,138.0,6790,11486,207,,,"['Action', 'Adventure', 'Fantasy']"
+145,40456,Kimetsu no Yaiba Movie: Mugen Ressha-hen,Demon Slayer: Kimetsu no Yaiba - The Movie: Mugen Train,Movie,Manga,1.0,Finished Airing,R - 17+ (violence & profanity),8.54,1169409,140.0,64,1758771,13491,,,"['Action', 'Supernatural']"
+146,63019,Prism Rondo,Love Through a Prism,ONA,Original,20.0,Finished Airing,PG-13 - Teens 13 or older,8.53,14363,146.0,3793,44690,789,,,"['Drama', 'Romance']"
+147,5300,Zoku Natsume Yuujinchou,Natsume's Book of Friends Season 2,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.53,133866,147.0,1052,265677,1501,winter,2009.0,"['Slice of Life', 'Supernatural']"
+148,40417,Fruits Basket 2nd Season,Fruits Basket 2nd Season,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,8.53,300233,145.0,431,579330,6456,spring,2020.0,"['Drama', 'Romance', 'Supernatural']"
+149,61322,Dr. Stone: Science Future Part 2,Dr. Stone: Science Future Part 2,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.52,103023,149.0,1320,209288,828,summer,2025.0,"['Adventure', 'Comedy']"
+150,55791,[Oshi no Ko] 2nd Season,[Oshi No Ko] Season 2,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.52,247742,153.0,510,502768,6061,summer,2024.0,['Drama']
+151,21329,Mushishi: Hihamukage,Mushi-shi: The Shadow that Devours the Sun,TV Special,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.52,72957,151.0,1729,152529,214,,,"['Adventure', 'Mystery', 'Slice of Life', 'Supernatural']"
+152,7472,Gintama Movie 1: Shinyaku Benizakura-hen,Gintama: The Movie,Movie,Manga,1.0,Finished Airing,R - 17+ (violence & profanity),8.52,101783,150.0,1546,176632,638,,,"['Action', 'Comedy', 'Sci-Fi']"
+153,12365,Bakuman. 3rd Season,Bakuman. Season 3,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,8.52,203029,148.0,785,346973,2947,fall,2012.0,"['Comedy', 'Drama', 'Romance']"
+154,205,Samurai Champloo,Samurai Champloo,TV,Original,26.0,Finished Airing,R - 17+ (violence & profanity),8.52,682618,152.0,112,1341872,40909,spring,2004.0,"['Action', 'Adventure', 'Comedy']"
+155,53273,JoJo no Kimyou na Bouken Part 6: Stone Ocean Part 3,JoJo's Bizarre Adventure: Stone Ocean Part 3,ONA,Manga,14.0,Finished Airing,R - 17+ (violence & profanity),8.51,192059,155.0,946,291416,3506,,,"['Action', 'Adventure']"
+156,35843,Gintama. Porori-hen,Gintama. Slip Arc,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.51,112045,155.0,1258,220895,957,fall,2017.0,"['Action', 'Comedy', 'Sci-Fi']"
+157,801,Koukaku Kidoutai: Stand Alone Complex 2nd GIG,Ghost in the Shell: Stand Alone Complex 2nd GIG,TV,Manga,26.0,Finished Airing,R - 17+ (violence & profanity),8.51,109002,157.0,1165,240977,3277,winter,2004.0,"['Mystery', 'Sci-Fi']"
+158,40664,Shoujo☆Kageki Revue Starlight Movie,Revue Starlight: The Movie,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,8.51,11274,158.0,4911,25942,1051,,,['Drama']
+159,40748,Jujutsu Kaisen,Jujutsu Kaisen,TV,Manga,24.0,Finished Airing,R - 17+ (violence & profanity),8.51,1968858,156.0,13,2987766,95606,fall,2020.0,"['Action', 'Award Winning', 'Supernatural']"
+160,62896,Chou Kaguya-hime!,Cosmic Princess Kaguya!,ONA,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,8.5,31766,159.0,2980,68975,1573,,,"['Action', 'Sci-Fi', 'Supernatural']"
+161,59986,Grand Blue Season 2,Grand Blue Dreaming Season 2,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.5,82517,161.0,1440,190040,1270,summer,2025.0,['Comedy']
+162,55830,Fate/strange Fake,Fate/strange Fake,TV,Light novel,13.0,Currently Airing,R - 17+ (violence & profanity),8.5,19209,160.0,1842,140785,786,winter,2026.0,"['Action', 'Fantasy']"
+163,38474,Yuru Camp△ Season 2,Laid-Back Camp Season 2,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.5,112483,166.0,1105,252018,3192,winter,2021.0,['Slice of Life']
+164,11981,Mahou Shoujo Madoka★Magica Movie 3: Hangyaku no Monogatari,Puella Magi Madoka Magica the Movie: Rebellion,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,8.5,247891,164.0,641,417722,9701,,,"['Award Winning', 'Drama', 'Suspense']"
+165,35839,Sora yori mo Tooi Basho,A Place Further Than The Universe,TV,Original,13.0,Finished Airing,PG-13 - Teens 13 or older,8.5,235057,165.0,454,550529,14778,winter,2018.0,"['Adventure', 'Comedy', 'Drama']"
+166,4282,Kara no Kyoukai Movie 5: Mujun Rasen,The Garden of Sinners Chapter 5: Paradox Spiral,Movie,Light novel,1.0,Finished Airing,R - 17+ (violence & profanity),8.5,139181,163.0,1099,252822,4699,,,"['Action', 'Drama', 'Fantasy', 'Mystery', 'Romance', 'Suspense']"
+167,31933,JoJo no Kimyou na Bouken Part 4: Diamond wa Kudakenai,JoJo's Bizarre Adventure: Diamond Is Unbreakable,TV,Manga,39.0,Finished Airing,R - 17+ (violence & profanity),8.5,865949,162.0,129,1253274,43303,spring,2016.0,"['Action', 'Adventure']"
+168,58222,Given Movie 3: Umi e,given The Movie: To the Sea,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.49,9230,167.0,4658,29441,160,,,"['Boys Love', 'Drama']"
+169,32182,Mob Psycho 100,Mob Psycho 100,TV,Web manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.49,1409142,168.0,28,2298288,54049,summer,2016.0,"['Action', 'Comedy', 'Supernatural']"
+170,44070,Tian Guan Cifu Special,Heaven Official's Blessing Special,ONA,Web novel,1.0,Finished Airing,PG-13 - Teens 13 or older,8.49,30897,169.0,3205,60274,530,,,"['Action', 'Adventure', 'Drama', 'Fantasy']"
+171,60988,Tian Guan Cifu Short Films,Heaven Official's Blessing Short Films,ONA,Web novel,,Currently Airing,PG-13 - Teens 13 or older,8.48,2170,172.0,6967,10790,167,,,"['Action', 'Adventure', 'Drama', 'Fantasy']"
+172,12431,Uchuu Kyoudai,Space Brothers,TV,Manga,99.0,Finished Airing,PG-13 - Teens 13 or older,8.48,55828,173.0,1319,209663,3945,spring,2012.0,['Comedy']
+173,30276,One Punch Man,One-Punch Man,TV,Web manga,12.0,Finished Airing,R - 17+ (violence & profanity),8.48,2407146,170.0,4,3494010,66373,fall,2015.0,"['Action', 'Comedy']"
+174,40834,Ousama Ranking,Ranking of Kings,TV,Web manga,23.0,Finished Airing,PG-13 - Teens 13 or older,8.48,395236,171.0,307,748448,13761,fall,2021.0,"['Adventure', 'Fantasy']"
+175,61335,Medalist 2nd Season,Medalist Season 2,TV,Manga,9.0,Currently Airing,PG-13 - Teens 13 or older,8.47,4311,175.0,4432,32757,107,winter,2026.0,"['Drama', 'Sports']"
+176,60544,Nezha Zhi Mo Tong Nao Hai,Ne Zha 2,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,8.47,4904,177.0,7088,10411,64,,,"['Action', 'Comedy', 'Drama', 'Fantasy']"
+177,37779,Yakusoku no Neverland,The Promised Neverland,TV,Manga,12.0,Finished Airing,R - 17+ (violence & profanity),8.47,1389149,179.0,37,2138942,32920,winter,2019.0,"['Mystery', 'Suspense']"
+178,30654,Ansatsu Kyoushitsu 2nd Season,Assassination Classroom Second Season,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,8.47,967010,174.0,84,1557406,17920,winter,2016.0,"['Action', 'Comedy']"
+179,3297,Aria the Origination,Aria the Origination,TV,Manga,13.0,Finished Airing,G - All Ages,8.47,34697,175.0,1839,141209,4290,winter,2008.0,"['Sci-Fi', 'Slice of Life']"
+180,10165,Nichijou,Nichijou - My Ordinary Life,TV,Manga,26.0,Finished Airing,PG-13 - Teens 13 or older,8.47,399129,177.0,196,976351,25556,spring,2011.0,['Comedy']
+181,55809,Xian Ni,Renegade Immortal,ONA,Web novel,180.0,Currently Airing,PG-13 - Teens 13 or older,8.46,2744,184.0,7044,10529,322,,,"['Action', 'Adventure', 'Fantasy']"
+182,38450,Mo Dao Zu Shi: Xian Yun Pian,The Master of Diabolism 2,ONA,Web novel,8.0,Finished Airing,R - 17+ (violence & profanity),8.46,55570,181.0,2121,118250,1301,,,"['Action', 'Adventure', 'Drama', 'Fantasy', 'Mystery']"
+183,33049,Fate/stay night Movie: Heaven's Feel - II. Lost Butterfly,Fate/stay night: Heaven's Feel - II. Lost Butterfly,Movie,Visual novel,1.0,Finished Airing,R - 17+ (violence & profanity),8.46,257840,179.0,607,434368,3556,,,"['Action', 'Fantasy']"
+184,6114,Rainbow: Nisha Rokubou no Shichinin,Rainbow,TV,Manga,26.0,Finished Airing,R - 17+ (violence & profanity),8.46,166549,182.0,629,423017,8655,spring,2010.0,"['Drama', 'Suspense']"
+185,392,Yuu☆Yuu☆Hakusho,Yu Yu Hakusho: Ghost Files,TV,Manga,112.0,Finished Airing,PG-13 - Teens 13 or older,8.46,356264,185.0,306,748604,24582,fall,1992.0,"['Action', 'Supernatural']"
+186,47194,Summertime Render,Summer Time Rendering,TV,Manga,25.0,Finished Airing,R - 17+ (violence & profanity),8.46,286504,183.0,364,667387,11298,spring,2022.0,"['Mystery', 'Supernatural', 'Suspense']"
+187,37208,Mo Dao Zu Shi,The Master of Diabolism,ONA,Web novel,15.0,Finished Airing,R - 17+ (violence & profanity),8.45,88466,190.0,1093,254446,7178,,,"['Action', 'Adventure', 'Drama', 'Fantasy', 'Mystery']"
+188,31181,Owarimonogatari,Owarimonogatari,TV,Light novel,12.0,Finished Airing,R - 17+ (violence & profanity),8.45,250530,191.0,501,508237,3030,fall,2015.0,"['Comedy', 'Mystery', 'Supernatural']"
+189,11577,Steins;Gate Movie: Fuka Ryouiki no Déjà vu,Steins;Gate: The Movie - Load Region of Déjà Vu,Movie,Visual novel,1.0,Finished Airing,PG-13 - Teens 13 or older,8.45,380567,192.0,383,638792,2826,,,"['Drama', 'Sci-Fi']"
+190,36649,Banana Fish,Banana Fish,TV,Manga,24.0,Finished Airing,R - 17+ (violence & profanity),8.45,411414,186.0,203,955588,31981,summer,2018.0,"['Action', 'Adventure', 'Drama', 'Suspense']"
+191,37105,Grand Blue,Grand Blue Dreaming,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.45,478528,189.0,230,895888,22416,summer,2018.0,['Comedy']
+192,44087,Gintama: The Semi-Final,,Special,Manga,2.0,Finished Airing,PG-13 - Teens 13 or older,8.45,46853,188.0,2504,92042,268,,,"['Action', 'Comedy']"
+193,37379,Chihayafuru 3,,TV,Manga,24.0,Finished Airing,PG-13 - Teens 13 or older,8.45,70533,187.0,1696,156264,1687,fall,2019.0,"['Drama', 'Romance', 'Sports']"
+194,35737,Pluto,Pluto,ONA,Manga,8.0,Finished Airing,PG-13 - Teens 13 or older,8.44,108484,194.0,1140,245580,3306,,,"['Action', 'Mystery', 'Sci-Fi', 'Suspense']"
+195,26055,JoJo no Kimyou na Bouken Part 3: Stardust Crusaders - Egypt-hen,JoJo's Bizarre Adventure: Stardust Crusaders - Battle in Egypt,TV,Manga,24.0,Finished Airing,R - 17+ (violence & profanity),8.44,873827,193.0,133,1234245,22025,winter,2015.0,"['Action', 'Adventure']"
+196,57334,Dandadan,Dan Da Dan,TV,Manga,12.0,Finished Airing,R - 17+ (violence & profanity),8.43,571747,196.0,212,938276,15350,fall,2024.0,"['Action', 'Comedy', 'Supernatural']"
+197,56538,Kimi ni Todoke 3rd Season,Kimi ni Todoke: From Me to You Season 3,ONA,Manga,5.0,Finished Airing,PG-13 - Teens 13 or older,8.43,40538,200.0,2210,110466,792,,,"['Drama', 'Romance']"
+198,54857,Re:Zero kara Hajimeru Isekai Seikatsu 3rd Season,Re:ZERO -Starting Life in Another World- Season 3,TV,Light novel,16.0,Finished Airing,R - 17+ (violence & profanity),8.43,217149,202.0,535,481985,6443,fall,2024.0,"['Drama', 'Fantasy', 'Suspense']"
+199,36999,Zoku Owarimonogatari,,TV,Light novel,6.0,Finished Airing,R - 17+ (violence & profanity),8.43,120762,202.0,1112,250890,1065,spring,2019.0,"['Comedy', 'Mystery', 'Supernatural']"
+200,44511,Chainsaw Man,Chainsaw Man,TV,Manga,12.0,Finished Airing,R - 17+ (violence & profanity),8.43,1117070,195.0,50,1925815,55161,fall,2022.0,"['Action', 'Fantasy']"
+201,136,Hunter x Hunter,Hunter x Hunter,TV,Manga,62.0,Finished Airing,PG-13 - Teens 13 or older,8.43,312736,200.0,381,643694,12123,fall,1999.0,"['Action', 'Adventure', 'Fantasy']"
+202,20583,Haikyuu!!,Haikyu!!,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,8.43,1337820,199.0,36,2155982,78132,spring,2014.0,['Sports']
+203,40059,Golden Kamuy 3rd Season,Golden Kamuy Season 3,TV,Manga,12.0,Finished Airing,R - 17+ (violence & profanity),8.43,97749,197.0,1396,197934,1624,fall,2020.0,"['Action', 'Adventure']"
+204,60543,Dandadan 2nd Season,Dan Da Dan Season 2,TV,Manga,12.0,Finished Airing,R - 17+ (violence & profanity),8.42,272017,205.0,482,522128,3694,summer,2025.0,"['Action', 'Comedy', 'Supernatural']"
+205,24687,Mushishi Zoku Shou: Odoro no Michi,Mushi-shi Path of Thorns,TV Special,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.42,53848,209.0,2207,110522,128,,,"['Adventure', 'Mystery', 'Slice of Life', 'Supernatural']"
+206,36538,Natsume Yuujinchou Movie: Utsusemi ni Musubu,Natsume's Book of Friends Movie: Ephemeral Bond,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.42,30691,210.0,2653,83505,228,,,"['Slice of Life', 'Supernatural']"
+207,42203,Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season Part 2,Re:ZERO -Starting Life in Another World- Season 2 Part 2,TV,Light novel,12.0,Finished Airing,R - 17+ (violence & profanity),8.42,625463,211.0,173,1053382,13347,winter,2021.0,"['Drama', 'Fantasy', 'Suspense']"
+208,38889,Kono Oto Tomare! Part 2,Kono Oto Tomare!: Sounds of Life Season 2,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.42,106921,207.0,1372,201414,1843,fall,2019.0,['Drama']
+209,21899,Gintama: Yorinuki Gintama-san on Theater 2D,,Movie,Manga,2.0,Finished Airing,PG-13 - Teens 13 or older,8.42,18281,206.0,3610,48556,45,,,"['Action', 'Comedy', 'Sci-Fi']"
+210,25781,Shingeki no Kyojin: Kuinaki Sentaku,Attack on Titan: No Regrets,OVA,Visual novel,2.0,Finished Airing,R - 17+ (violence & profanity),8.42,334150,212.0,439,560880,2031,,,['Action']
+211,467,Koukaku Kidoutai: Stand Alone Complex,Ghost in the Shell: Stand Alone Complex,TV,Manga,26.0,Finished Airing,R - 17+ (violence & profanity),8.42,171909,208.0,631,422297,8974,fall,2002.0,"['Award Winning', 'Mystery', 'Sci-Fi']"
+212,50265,Spy x Family,,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.42,1147899,213.0,57,1864217,41211,spring,2022.0,"['Action', 'Award Winning', 'Comedy']"
+213,50330,Bungou Stray Dogs 4th Season,Bungo Stray Dogs 4,TV,Manga,13.0,Finished Airing,R - 17+ (violence & profanity),8.42,146554,204.0,761,354964,3418,winter,2023.0,"['Action', 'Mystery']"
+214,39741,Violet Evergarden Gaiden: Eien to Jidou Shuki Ningyou,Violet Evergarden: Eternity and the Auto Memory Doll,Movie,Light novel,1.0,Finished Airing,PG-13 - Teens 13 or older,8.42,281233,214.0,537,477910,1730,,,['Drama']
+215,51039,Doupo Cangqiong: Nian Fan,Battle Through The Heavens Season 5,ONA,Web novel,209.0,Currently Airing,PG-13 - Teens 13 or older,8.42,4129,205.0,6650,12075,395,,,"['Action', 'Adventure', 'Fantasy']"
+216,33255,Saiki Kusuo no Ψ-nan,The Disastrous Life of Saiki K.,TV,Manga,120.0,Finished Airing,PG-13 - Teens 13 or older,8.41,692896,220.0,130,1240178,33640,summer,2016.0,['Comedy']
+217,34612,Saiki Kusuo no Ψ-nan 2,The Disastrous Life of Saiki K. 2,TV,Manga,24.0,Finished Airing,PG-13 - Teens 13 or older,8.41,427639,221.0,327,715202,4445,winter,2018.0,['Comedy']
+218,40730,Tian Guan Cifu,Heaven Official's Blessing,ONA,Web novel,11.0,Finished Airing,PG-13 - Teens 13 or older,8.41,76423,222.0,1558,175161,6158,,,"['Action', 'Adventure', 'Drama', 'Fantasy']"
+219,2246,Mononoke,Mononoke,TV,Original,12.0,Finished Airing,R - 17+ (violence & profanity),8.41,105276,218.0,746,364835,9222,summer,2007.0,"['Horror', 'Mystery', 'Supernatural', 'Suspense']"
+220,49722,Karakai Jouzu no Takagi-san Movie,Teasing Master Takagi-san: The Movie,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.41,43180,216.0,2450,94279,767,,,['Romance']
+221,30709,Kamisama Hajimemashita: Kako-hen,,OVA,Manga,4.0,Finished Airing,PG-13 - Teens 13 or older,8.41,90892,215.0,1486,183967,1118,,,"['Comedy', 'Romance', 'Supernatural']"
+222,36885,Saenai Heroine no Sodatekata Fine,Saekano the Movie: Finale,Movie,Light novel,1.0,Finished Airing,PG-13 - Teens 13 or older,8.41,94068,219.0,1356,203589,2771,,,"['Comedy', 'Romance']"
+223,38000,Kimetsu no Yaiba,Demon Slayer: Kimetsu no Yaiba,TV,Manga,26.0,Finished Airing,R - 17+ (violence & profanity),8.41,2342046,217.0,5,3412059,94704,spring,2019.0,"['Action', 'Award Winning', 'Supernatural']"
+224,45556,Wu Liuqi: Xuanwu Guo Pian,Scissor Seven: Xuanwu Kingdom Chapter,ONA,Original,10.0,Finished Airing,R - 17+ (violence & profanity),8.41,45875,223.0,2644,83755,885,,,"['Action', 'Adventure', 'Comedy', 'Drama', 'Mystery']"
+225,53672,Violet Evergarden: Recollections,Violet Evergarden: Recollections,Special,Light novel,1.0,Finished Airing,PG-13 - Teens 13 or older,8.4,15886,228.0,3727,46014,175,,,['Drama']
+226,36275,Natsume Yuujinchou Roku Specials,Natsume's Book of Friends Season 6 Specials,Special,Manga,2.0,Finished Airing,PG-13 - Teens 13 or older,8.4,24246,226.0,3422,53714,81,,,"['Slice of Life', 'Supernatural']"
+227,35851,Sayonara no Asa ni Yakusoku no Hana wo Kazarou,Maquia: When the Promised Flower Blooms,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,8.4,215480,227.0,522,489798,8464,,,"['Drama', 'Fantasy']"
+228,38040,Kono Subarashii Sekai ni Shukufuku wo! Movie: Kurenai Densetsu,KonoSuba: God's Blessing on This Wonderful World! - Legend of Crimson,Movie,Light novel,1.0,Finished Airing,PG-13 - Teens 13 or older,8.4,556012,225.0,241,878290,5053,,,"['Adventure', 'Comedy', 'Fantasy']"
+229,37999,Kaguya-sama wa Kokurasetai: Tensai-tachi no Renai Zunousen,Kaguya-sama: Love is War,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.4,1203338,224.0,51,1921612,42256,winter,2019.0,"['Comedy', 'Romance']"
+230,55888,Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2,Mushoku Tensei: Jobless Reincarnation Season 2 Part 2,TV,Light novel,12.0,Finished Airing,R - 17+ (violence & profanity),8.39,320997,233.0,442,557646,4589,spring,2024.0,"['Adventure', 'Drama', 'Fantasy', 'Ecchi']"
+231,37515,Made in Abyss Movie 2: Hourou Suru Tasogare,Made in Abyss: Wandering Twilight,Movie,Web manga,1.0,Finished Airing,R - 17+ (violence & profanity),8.39,68701,231.0,1645,163161,293,,,"['Adventure', 'Drama', 'Fantasy', 'Mystery', 'Sci-Fi']"
+232,4921,Ramayana: The Legend of Prince Rama,Ramayana: The Legend of Prince Rama,Movie,Other,1.0,Finished Airing,G - All Ages,8.39,7161,234.0,6075,15142,226,,,['Adventure']
+233,35557,Houseki no Kuni,Land of the Lustrous,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.39,218345,230.0,493,514260,14942,fall,2017.0,"['Action', 'Drama', 'Fantasy', 'Mystery']"
+234,5028,Major S5,,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,8.39,43757,232.0,2816,75679,645,winter,2009.0,['Sports']
+235,50183,Blue Giant,Blue Giant,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.39,17518,229.0,3654,47680,482,,,[]
+236,55772,Golden Kamuy: Saishuushou,Golden Kamuy Final Season,TV,Manga,13.0,Currently Airing,R - 17+ (violence & profanity),8.38,4152,237.0,3511,51120,126,winter,2026.0,"['Action', 'Adventure']"
+238,37965,Kaze ga Tsuyoku Fuiteiru,Run with the Wind,TV,Novel,23.0,Finished Airing,PG-13 - Teens 13 or older,8.38,150544,239.0,830,333058,6511,fall,2018.0,"['Drama', 'Sports']"
+239,46095,Vivy: Fluorite Eye's Song,Vivy -Fluorite Eye's Song-,TV,Original,13.0,Finished Airing,R - 17+ (violence & profanity),8.38,270705,242.0,409,603091,11490,spring,2021.0,"['Action', 'Sci-Fi', 'Suspense']"
+240,11979,Mahou Shoujo Madoka★Magica Movie 2: Eien no Monogatari,Puella Magi Madoka Magica the Movie Part 2: Eternal,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,8.38,107759,241.0,1269,219232,1107,,,"['Drama', 'Suspense']"
+241,40787,Josee to Tora to Sakana-tachi,"Josee, the Tiger and the Fish",Movie,Novel,1.0,Finished Airing,PG-13 - Teens 13 or older,8.38,271996,238.0,484,521913,7129,,,"['Drama', 'Romance']"
+242,9756,Mahou Shoujo Madoka★Magica,Puella Magi Madoka Magica,TV,Original,12.0,Finished Airing,PG-13 - Teens 13 or older,8.38,811924,240.0,104,1399488,59971,winter,2011.0,"['Award Winning', 'Drama', 'Suspense']"
+243,32366,Gintama°: Aizome Kaori-hen,Gintama: Love Incense Arc,OVA,Manga,2.0,Finished Airing,PG-13 - Teens 13 or older,8.38,48880,236.0,2491,92581,144,,,['Comedy']
+244,5,Cowboy Bebop: Tengoku no Tobira,Cowboy Bebop: The Movie,Movie,Original,1.0,Finished Airing,R - 17+ (violence & profanity),8.38,230856,235.0,654,409101,1774,,,"['Action', 'Sci-Fi']"
+245,38475,Yuru Camp△ Movie,Laid-Back Camp: The Movie,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.38,34961,243.0,2461,93901,472,,,['Slice of Life']
+246,56523,Tunshi Xingkong 3rd Season,Swallowed Star 3rd Season,ONA,Web novel,33.0,Finished Airing,PG-13 - Teens 13 or older,8.37,2372,250.0,9456,5000,45,,,"['Action', 'Adventure', 'Fantasy', 'Sci-Fi']"
+247,56524,Tunshi Xingkong 4th Season,Swallowed Star 4th Season,ONA,Web novel,175.0,Currently Airing,PG-13 - Teens 13 or older,8.37,2047,251.0,8972,5783,154,,,"['Action', 'Adventure', 'Fantasy', 'Sci-Fi']"
+248,55318,Medalist,,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.37,36207,248.0,2588,86809,630,winter,2025.0,"['Drama', 'Sports']"
+249,31646,3-gatsu no Lion,March Comes In Like a Lion,TV,Manga,22.0,Finished Airing,PG-13 - Teens 13 or older,8.37,299580,244.0,317,730060,16381,fall,2016.0,['Drama']
+250,48561,Jujutsu Kaisen 0 Movie,Jujutsu Kaisen 0,Movie,Manga,1.0,Finished Airing,R - 17+ (violence & profanity),8.37,771729,247.0,134,1231858,11096,,,"['Action', 'Supernatural']"
+251,38883,Haikyuu!! To the Top,Haikyu!! To the Top,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.37,642857,246.0,174,1043222,5530,winter,2020.0,['Sports']
+252,14397,Chihayafuru 2,,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,8.37,137905,245.0,1106,251859,1659,winter,2013.0,"['Drama', 'Romance', 'Sports']"
+253,30,Shinseiki Evangelion,Neon Genesis Evangelion,TV,Original,26.0,Finished Airing,PG-13 - Teens 13 or older,8.37,1203051,249.0,45,2009185,116865,fall,1995.0,"['Avant Garde', 'Award Winning', 'Drama', 'Sci-Fi', 'Suspense']"
+254,55102,Girls Band Cry,,TV,Original,13.0,Finished Airing,PG-13 - Teens 13 or older,8.36,53097,258.0,1932,133317,3102,spring,2024.0,['Drama']
+255,9617,K-On! Movie,K-ON! The Movie,Movie,4-koma manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.36,208464,259.0,763,353669,3014,,,"['Award Winning', 'Comedy']"
+256,39167,Girls & Panzer: Saishuushou Part 4,Girls und Panzer das Finale – Part 4,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,8.36,9282,256.0,4889,26247,126,,,[]
+257,5205,Kara no Kyoukai Movie 7: Satsujin Kousatsu (Go),The Garden of Sinners Chapter 7: A Study in Murder - Part 2,Movie,Light novel,1.0,Finished Airing,R+ - Mild Nudity,8.36,118341,261.0,1274,218481,2357,,,"['Action', 'Fantasy', 'Mystery', 'Romance', 'Suspense']"
+258,9260,Kizumonogatari I: Tekketsu-hen,Kizumonogatari Part 1: Iron-Blooded,Movie,Light novel,1.0,Finished Airing,R - 17+ (violence & profanity),8.36,310488,264.0,432,576862,3953,,,"['Action', 'Mystery', 'Supernatural']"
+259,2402,Ashita no Joe,Tomorrow's Joe,TV,Manga,79.0,Finished Airing,PG-13 - Teens 13 or older,8.36,29168,252.0,2195,111520,2413,spring,1970.0,"['Drama', 'Sports']"
+260,5941,Cross Game,Cross Game,TV,Manga,50.0,Finished Airing,PG-13 - Teens 13 or older,8.36,53576,254.0,1942,132387,3082,spring,2009.0,"['Drama', 'Romance', 'Sports']"
+261,49310,Fruits Basket: Prelude,,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.36,49790,255.0,1968,129487,873,,,"['Drama', 'Romance']"
+262,572,Kaze no Tani no Nausicaä,Nausicaä of the Valley of the Wind,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.36,256717,262.0,652,411739,6064,,,"['Adventure', 'Award Winning', 'Drama', 'Fantasy']"
+263,185,Initial D First Stage,Initial D First Stage,TV,Manga,26.0,Finished Airing,PG-13 - Teens 13 or older,8.36,216677,259.0,604,435818,13856,spring,1998.0,"['Action', 'Drama']"
+264,49721,Karakai Jouzu no Takagi-san 3,Teasing Master Takagi-san 3,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.36,95641,262.0,1313,210488,2349,winter,2022.0,"['Comedy', 'Romance']"
+265,37822,Douluo Dalu 2nd Season,Soul Land,ONA,Novel,237.0,Finished Airing,PG-13 - Teens 13 or older,8.36,10480,255.0,5081,23857,501,,,"['Action', 'Adventure', 'Fantasy']"
+266,22789,Barakamon,Barakamon,TV,Web manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.36,360597,253.0,331,709916,13439,summer,2014.0,['Slice of Life']
+267,58919,Hyakuemu.,100 Meters,Movie,Web manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.35,33895,269.0,3171,61320,597,,,"['Drama', 'Sports']"
+268,57067,Fanren Xiu Xian Zhuan: Xinghai Feichi,A Record Of Mortal's Journey To Immortality 3rd Season,ONA,Web novel,48.0,Finished Airing,PG-13 - Teens 13 or older,8.35,1654,266.0,10323,3845,38,,,"['Action', 'Adventure', 'Fantasy']"
+269,39547,Yahari Ore no Seishun Love Comedy wa Machigatteiru. Kan,My Teen Romantic Comedy SNAFU Climax!,TV,Light novel,12.0,Finished Airing,PG-13 - Teens 13 or older,8.35,452950,274.0,272,813543,14907,summer,2020.0,"['Comedy', 'Romance']"
+270,6945,Gintama: Shiroyasha Koutan,Gintama: Jump Festa 2008 Special,Special,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.35,36648,268.0,2825,75168,92,,,"['Action', 'Comedy', 'Sci-Fi']"
+271,39808,Non Non Biyori Nonstop,Non Non Biyori Nonstop,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.35,53676,271.0,1875,138291,984,winter,2021.0,['Slice of Life']
+272,41025,Fumetsu no Anata e,To Your Eternity,TV,Manga,20.0,Finished Airing,R - 17+ (violence & profanity),8.35,420828,267.0,194,987762,16149,spring,2021.0,"['Adventure', 'Drama', 'Supernatural']"
+273,46654,IDOLiSH7 Third Beat! Part 2,IDOLiSH7 Third BEAT! Part 2,TV,Game,17.0,Finished Airing,PG-13 - Teens 13 or older,8.35,6087,270.0,5698,17885,283,fall,2022.0,['Drama']
+274,2251,Baccano!,Baccano!,TV,Light novel,13.0,Finished Airing,R - 17+ (violence & profanity),8.35,397948,265.0,204,954975,23732,summer,2007.0,"['Action', 'Mystery', 'Supernatural']"
+275,338,Versailles no Bara,The Rose of Versailles,TV,Manga,40.0,Finished Airing,PG-13 - Teens 13 or older,8.35,33994,272.0,2171,113722,3400,fall,1979.0,"['Drama', 'Romance']"
+276,37095,"Violet Evergarden: Kitto ""Ai"" wo Shiru Hi ga Kuru no Darou","Violet Evergarden: The Day You Understand ""I Love You"" Will Surely Come",Special,Light novel,1.0,Finished Airing,PG-13 - Teens 13 or older,8.35,220731,273.0,739,368781,982,,,['Drama']
+277,58390,Yofukashi no Uta Season 2,Call of the Night Season 2,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.34,85346,282.0,1216,230939,1625,summer,2025.0,"['Romance', 'Supernatural']"
+278,53540,Meitantei Conan Movie 26: Kurogane no Submarine,Detective Conan Movie 26: Black Iron Submarine,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.34,9470,280.0,5592,18863,121,,,"['Action', 'Mystery']"
+279,31988,Hibike! Euphonium 2,Sound! Euphonium 2,TV,Novel,13.0,Finished Airing,PG-13 - Teens 13 or older,8.34,135538,277.0,1085,255636,3827,fall,2016.0,['Drama']
+280,41457,86,86 Eighty-Six,TV,Light novel,11.0,Finished Airing,R - 17+ (violence & profanity),8.34,500945,275.0,202,955944,26607,spring,2021.0,"['Drama', 'Sci-Fi']"
+281,49458,Kono Subarashii Sekai ni Shukufuku wo! 3,KonoSuba: God's Blessing on This Wonderful World! 3,TV,Light novel,11.0,Finished Airing,PG-13 - Teens 13 or older,8.34,233622,279.0,460,540494,5587,spring,2024.0,"['Adventure', 'Comedy', 'Fantasy']"
+282,777,Hellsing Ultimate,Hellsing Ultimate,OVA,Manga,10.0,Finished Airing,R - 17+ (violence & profanity),8.34,522357,276.0,182,1011661,23562,,,"['Action', 'Horror', 'Supernatural']"
+283,49926,Kimetsu no Yaiba: Mugen Ressha-hen,Demon Slayer: Kimetsu no Yaiba Mugen Train Arc,TV,Manga,7.0,Finished Airing,R - 17+ (violence & profanity),8.34,583474,278.0,201,961934,4653,fall,2021.0,"['Action', 'Supernatural']"
+284,39551,Tensei shitara Slime Datta Ken 2nd Season,That Time I Got Reincarnated as a Slime Season 2,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.34,639416,281.0,163,1099443,10994,winter,2021.0,"['Action', 'Comedy', 'Fantasy']"
+285,40211,Luo Xiaohei Zhanji (Movie),The Legend of Hei,Movie,Original,1.0,Finished Airing,G - All Ages,8.33,13521,285.0,3991,40662,500,,,"['Adventure', 'Drama', 'Fantasy']"
+286,13601,Psycho-Pass,Psycho-Pass,TV,Original,22.0,Finished Airing,R - 17+ (violence & profanity),8.33,827590,288.0,70,1740236,40246,fall,2012.0,"['Action', 'Mystery', 'Sci-Fi', 'Suspense']"
+287,10534,Doraemon Movie 31: Shin Nobita to Tetsujin Heidan - Habatake Tenshi-tachi,Doraemon: Nobita and the Steel Troops - The New Age,Movie,Manga,1.0,Finished Airing,PG - Children,8.33,14297,284.0,5245,22214,177,,,"['Adventure', 'Comedy', 'Fantasy']"
+288,39535,Mushoku Tensei: Isekai Ittara Honki Dasu,Mushoku Tensei: Jobless Reincarnation,TV,Light novel,11.0,Finished Airing,R - 17+ (violence & profanity),8.33,960231,286.0,87,1552341,39098,winter,2021.0,"['Adventure', 'Drama', 'Fantasy', 'Ecchi']"
+289,10030,Bakuman. 2nd Season,Bakuman. Season 2,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,8.33,221519,283.0,735,370858,1376,fall,2011.0,"['Comedy', 'Drama', 'Romance']"
+290,20651,Natsume Yuujinchou: Itsuka Yuki no Hi ni,Natsume’s Book of Friends: On a Certain Snowy Day,OVA,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.33,38805,287.0,2590,86738,116,,,"['Slice of Life', 'Supernatural']"
+291,59897,Kobayashi-san Chi no Maid Dragon: Samishigariya no Ryuu,Miss Kobayashi's Dragon Maid: A Lonely Dragon Wants to be Loved,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.32,8334,295.0,3466,52432,139,,,"['Slice of Life', 'Supernatural']"
+292,51805,Ginga Eiyuu Densetsu: Die Neue These - Sakubou,Legend of the Galactic Heroes: Die Neue These - Intrigue,Movie,Novel,12.0,Finished Airing,R - 17+ (violence & profanity),8.32,7426,293.0,5612,18639,72,,,"['Drama', 'Sci-Fi']"
+293,10937,Kidou Senshi Gundam: The Origin,Mobile Suit Gundam: The Origin,OVA,Manga,6.0,Finished Airing,R+ - Mild Nudity,8.32,36114,294.0,2639,83970,972,,,['Sci-Fi']
+294,28701,Fate/stay night: Unlimited Blade Works 2nd Season,Fate/stay night [Unlimited Blade Works] Season 2,TV,Visual novel,13.0,Finished Airing,R - 17+ (violence & profanity),8.32,602128,291.0,220,915985,9635,spring,2015.0,"['Action', 'Fantasy']"
+295,5040,One Outs,One Outs,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,8.32,122637,297.0,1084,255650,4244,fall,2008.0,"['Sports', 'Suspense']"
+296,39587,Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season,Re:ZERO -Starting Life in Another World- Season 2,TV,Light novel,13.0,Finished Airing,R - 17+ (violence & profanity),8.32,746849,298.0,128,1264920,12424,summer,2020.0,"['Drama', 'Fantasy', 'Suspense']"
+298,5081,Bakemonogatari,Bakemonogatari,TV,Light novel,15.0,Finished Airing,R - 17+ (violence & profanity),8.32,768690,289.0,98,1483446,51206,summer,2009.0,"['Mystery', 'Romance', 'Supernatural']"
+299,22535,Kiseijuu: Sei no Kakuritsu,Parasyte: The Maxim,TV,Manga,24.0,Finished Airing,R - 17+ (violence & profanity),8.32,1245143,295.0,43,2026856,36649,fall,2014.0,"['Action', 'Horror', 'Sci-Fi', 'Suspense']"
+300,50407,Wu Shan Wu Xing: Xichuan Huan Zi Lin,Fog Hill of Five Elements 2nd Season,ONA,Original,4.0,Finished Airing,R - 17+ (violence & profanity),8.32,6226,300.0,5567,19059,127,,,"['Action', 'Fantasy']"
+301,10162,Usagi Drop,Bunny Drop,TV,Manga,11.0,Finished Airing,PG-13 - Teens 13 or older,8.32,254626,299.0,479,523285,6036,summer,2011.0,['Slice of Life']
+302,42886,Ginga Eiyuu Densetsu: Die Neue These - Gekitotsu,Legend of the Galactic Heroes: Die Neue These - Collision,Movie,Novel,12.0,Finished Airing,R - 17+ (violence & profanity),8.32,9888,292.0,4904,26064,148,,,"['Drama', 'Sci-Fi']"
+303,55357,Bocchi the Rock! Movie,,Movie,4-koma manga,2.0,Finished Airing,PG-13 - Teens 13 or older,8.31,8025,299.0,2921,71208,443,,,['Comedy']
+304,51440,Sasaki to Miyano Movie: Sotsugyou-hen,Sasaki and Miyano: Graduation,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.31,21866,307.0,3219,59791,396,,,['Boys Love']
+305,34534,Natsume Yuujinchou Go Specials,Natsume's Book of Friends Season 5 Specials,Special,Manga,2.0,Finished Airing,PG-13 - Teens 13 or older,8.31,24295,304.0,3477,52240,68,,,"['Slice of Life', 'Supernatural']"
+306,12029,Uchuu Senkan Yamato 2199,Star Blazers: Space Battleship Yamato 2199,OVA,Original,26.0,Finished Airing,PG-13 - Teens 13 or older,8.31,41760,308.0,2021,125337,1928,,,"['Action', 'Drama', 'Sci-Fi']"
+308,7655,Major S6,,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,8.31,38940,303.0,3018,67160,475,spring,2010.0,['Sports']
+309,30230,Diamond no Ace: Second Season,Ace of Diamond: Second Season,TV,Manga,51.0,Finished Airing,PG-13 - Teens 13 or older,8.31,82452,301.0,1753,149748,1123,spring,2015.0,['Sports']
+310,2559,Romeo no Aoi Sora,Romeo's Blue Skies,TV,Novel,33.0,Finished Airing,PG-13 - Teens 13 or older,8.31,19115,306.0,3341,55740,697,winter,1995.0,"['Adventure', 'Drama']"
+311,42941,Uma Musume: Pretty Derby Season 2,Umamusume: Pretty Derby Season 2,TV,Game,13.0,Finished Airing,PG-13 - Teens 13 or older,8.31,56365,309.0,2270,106202,1806,winter,2021.0,['Sports']
+313,137,Hunter x Hunter: Original Video Animation,,OVA,Manga,8.0,Finished Airing,PG-13 - Teens 13 or older,8.31,70354,302.0,1898,136594,440,,,"['Action', 'Adventure', 'Fantasy']"
+314,1210,NHK ni Youkoso!,Welcome to the N.H.K.,TV,Novel,24.0,Finished Airing,R+ - Mild Nudity,8.31,369455,305.0,266,827531,29915,summer,2006.0,"['Comedy', 'Drama', 'Romance']"
+316,56752,Shiguang Dailiren: Yingdu Pian,Link Click: Bridon Arc,ONA,Original,6.0,Finished Airing,PG-13 - Teens 13 or older,8.3,26717,315.0,3053,65905,512,,,['Drama']
+317,55644,Dr. Stone: New World Part 2,Dr. Stone: New World Part 2,TV,Manga,11.0,Finished Airing,PG-13 - Teens 13 or older,8.3,225179,311.0,640,417883,1626,fall,2023.0,"['Adventure', 'Comedy']"
+318,5341,Ookami to Koushinryou II,Spice and Wolf II,TV,Light novel,12.0,Finished Airing,PG-13 - Teens 13 or older,8.3,288921,314.0,486,519347,4311,summer,2009.0,"['Adventure', 'Drama', 'Romance', 'Supernatural']"
+319,4081,Natsume Yuujinchou,Natsume's Book of Friends,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.3,199074,313.0,427,585216,16763,summer,2008.0,"['Slice of Life', 'Supernatural']"
+320,22507,Initial D Final Stage,,TV,Manga,4.0,Finished Airing,PG-13 - Teens 13 or older,8.3,84856,312.0,1627,165500,1047,spring,2014.0,"['Action', 'Drama']"
+321,31043,Boku dake ga Inai Machi,Erased,TV,Manga,12.0,Finished Airing,R - 17+ (violence & profanity),8.3,1469679,310.0,29,2276605,51065,winter,2016.0,"['Mystery', 'Suspense']"
+322,59953,Mushen Ji,Tales of Herding Gods,ONA,Web novel,,Currently Airing,PG-13 - Teens 13 or older,8.29,12869,325.0,6049,15290,57,,,"['Action', 'Adventure', 'Fantasy']"
+323,10863,Steins;Gate: Oukoubakko no Poriomania,Steins;Gate: Egoistic Poriomania,Special,Visual novel,1.0,Finished Airing,PG-13 - Teens 13 or older,8.29,295086,329.0,546,471462,886,,,"['Comedy', 'Sci-Fi']"
+324,17389,Kingdom 2nd Season,Kingdom Season 2,TV,Manga,39.0,Finished Airing,R - 17+ (violence & profanity),8.29,73910,322.0,1767,148897,957,summer,2013.0,['Action']
+325,6675,Redline,Redline,Movie,Original,1.0,Finished Airing,R+ - Mild Nudity,8.29,224423,327.0,630,422800,6238,,,"['Action', 'Sci-Fi']"
+326,5420,Kemono no Souja Erin,The Beast Player Erin,TV,Novel,50.0,Finished Airing,PG-13 - Teens 13 or older,8.29,22852,321.0,2458,94024,1532,winter,2009.0,"['Drama', 'Fantasy']"
+327,3784,Evangelion Movie 2: Ha,Evangelion: 2.0 You Can (Not) Advance,Movie,Original,1.0,Finished Airing,R+ - Mild Nudity,8.29,363363,318.0,422,589670,3598,,,"['Drama', 'Sci-Fi', 'Suspense']"
+328,24415,Kuroko no Basket 3rd Season,Kuroko's Basketball 3,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,8.29,510004,323.0,267,826394,5221,winter,2015.0,['Sports']
+329,6594,Katanagatari,Katanagatari,TV,Light novel,12.0,Finished Airing,R - 17+ (violence & profanity),8.29,223196,320.0,421,591352,10941,winter,2010.0,"['Action', 'Adventure', 'Romance']"
+330,759,Tokyo Godfathers,Tokyo Godfathers,Movie,Original,1.0,Finished Airing,R+ - Mild Nudity,8.29,164259,331.0,843,328526,3003,,,"['Award Winning', 'Comedy', 'Drama']"
+331,12531,Sakamichi no Apollon,Kids on the Slope,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.29,182008,328.0,645,414119,7319,spring,2012.0,"['Drama', 'Romance']"
+332,39533,Given,given,TV,Manga,11.0,Finished Airing,PG-13 - Teens 13 or older,8.29,344646,319.0,387,632247,18086,summer,2019.0,"['Boys Love', 'Drama']"
+333,2150,Tanoshii Muumin Ikka,Moomin,TV,Book,78.0,Finished Airing,G - All Ages,8.29,13849,330.0,4416,33063,861,spring,1990.0,"['Adventure', 'Fantasy', 'Slice of Life']"
+334,1365,Meitantei Conan Movie 06: Baker Street no Bourei,Case Closed Movie 06: The Phantom of Baker Street,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.29,50682,324.0,2622,85264,293,,,"['Adventure', 'Mystery']"
+335,41487,Tensei shitara Slime Datta Ken 2nd Season Part 2,That Time I Got Reincarnated as a Slime Season 2 Part 2,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.29,520627,330.0,227,897576,11032,summer,2021.0,"['Action', 'Comedy', 'Fantasy']"
+336,57,Beck,Beck: Mongolian Chop Squad,TV,Manga,26.0,Finished Airing,R - 17+ (violence & profanity),8.29,150359,317.0,727,373155,9168,fall,2004.0,['Drama']
+337,9989,Ano Hi Mita Hana no Namae wo Bokutachi wa Mada Shiranai.,Anohana: The Flower We Saw That Day,TV,Original,11.0,Finished Airing,PG-13 - Teens 13 or older,8.29,1031334,316.0,74,1700148,33122,spring,2011.0,"['Drama', 'Supernatural']"
+338,1735,Naruto: Shippuuden,Naruto Shippuden,TV,Manga,500.0,Finished Airing,PG-13 - Teens 13 or older,8.29,1808942,326.0,15,2724015,119801,winter,2007.0,"['Action', 'Adventure', 'Fantasy']"
+339,43325,Yuukoku no Moriarty Part 2,Moriarty the Patriot Part 2,TV,Manga,13.0,Finished Airing,R - 17+ (violence & profanity),8.29,136292,332.0,956,289255,3307,spring,2021.0,"['Mystery', 'Suspense']"
+340,54870,Seishun Buta Yarou wa Randoseru Girl no Yume wo Minai,Rascal Does Not Dream of a Knapsack Kid,Movie,Light novel,1.0,Finished Airing,PG-13 - Teens 13 or older,8.28,78149,337.0,1527,178305,666,,,"['Drama', 'Romance', 'Supernatural']"
+341,11917,Major: World Series,,OVA,Manga,2.0,Finished Airing,PG-13 - Teens 13 or older,8.28,22092,337.0,4014,40066,102,,,['Sports']
+342,36371,Ginga Eiyuu Densetsu: Die Neue These - Seiran 3,Legend of the Galactic Heroes: Die Neue These - Stellar War Part 3,Movie,Novel,4.0,Finished Airing,R - 17+ (violence & profanity),8.28,14914,334.0,4605,30231,111,,,"['Drama', 'Sci-Fi']"
+343,38731,Diamond no Ace: Act II,Ace of Diamond Act II,TV,Manga,52.0,Finished Airing,PG-13 - Teens 13 or older,8.28,50620,333.0,2362,100848,1082,spring,2019.0,['Sports']
+344,49571,Tunshi Xingkong 2nd Season,Swallowed Star 2nd Season,ONA,Web novel,26.0,Finished Airing,PG-13 - Teens 13 or older,8.28,3354,339.0,7524,8929,144,,,"['Action', 'Adventure', 'Fantasy', 'Sci-Fi']"
+345,486,Kino no Tabi: The Beautiful World,Kino's Journey,TV,Light novel,13.0,Finished Airing,R - 17+ (violence & profanity),8.28,105511,335.0,766,353177,7564,spring,2003.0,"['Adventure', 'Drama', 'Fantasy']"
+346,59150,Wu Liuqi: Jiyi Suipian,Scissor Seven: Fragments of Memory,ONA,Original,10.0,Finished Airing,R - 17+ (violence & profanity),8.27,7121,349.0,5649,18263,77,,,"['Action', 'Adventure', 'Comedy', 'Drama', 'Mystery', 'Sci-Fi', 'Supernatural']"
+347,59408,Mononoke Movie 2: Hinezumi,Mononoke The Movie: Chapter II - The Ashes of Rage,Movie,Original,1.0,Finished Airing,R - 17+ (violence & profanity),8.27,5495,345.0,5424,20453,83,,,"['Horror', 'Mystery', 'Supernatural', 'Suspense']"
+348,35111,Haikyuu!! Movie 4: Concept no Tatakai,Haikyu!! The Movie: Battle of Concepts,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.27,42117,343.0,2299,104532,92,,,['Sports']
+349,32188,Steins;Gate: Kyoukaimenjou no Missing Link - Divide By Zero,Steins;Gate: Open the Missing Link - Divide By Zero,TV Special,Visual novel,1.0,Finished Airing,PG-13 - Teens 13 or older,8.27,160669,347.0,964,287620,476,,,"['Sci-Fi', 'Suspense']"
+350,19363,Gin no Saji 2nd Season,Silver Spoon 2nd Season,TV,Manga,11.0,Finished Airing,PG-13 - Teens 13 or older,8.27,94406,341.0,1711,154653,695,winter,2014.0,['Comedy']
+351,30346,Doukyuusei,Doukyusei: Classmates,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.27,157675,340.0,938,294423,6595,,,['Boys Love']
+352,9735,Gintama: Shinyaku Benizakura-hen,,Special,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.27,20949,342.0,3660,47497,55,,,"['Action', 'Comedy', 'Sci-Fi']"
+353,45,Rurouni Kenshin: Meiji Kenkaku Romantan,Rurouni Kenshin,TV,Manga,94.0,Finished Airing,PG-13 - Teens 13 or older,8.27,247472,346.0,480,523010,10371,winter,1996.0,"['Action', 'Comedy', 'Romance']"
+354,43,Koukaku Kidoutai,Ghost in the Shell,Movie,Manga,1.0,Finished Airing,R+ - Mild Nudity,8.27,359547,344.0,339,698551,14243,,,"['Award Winning', 'Mystery', 'Sci-Fi', 'Suspense']"
+355,38826,Tenki no Ko,Weathering with You,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,8.27,672709,348.0,155,1119307,13308,,,"['Award Winning', 'Drama', 'Romance', 'Supernatural']"
+356,58572,"Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 2nd Season",Shangri-La Frontier Season 2,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,8.26,126826,356.0,1092,254503,1532,fall,2024.0,"['Action', 'Adventure', 'Fantasy']"
+357,54595,Kage no Jitsuryokusha ni Naritakute! 2nd Season,The Eminence in Shadow Season 2,TV,Light novel,12.0,Finished Airing,R - 17+ (violence & profanity),8.26,292173,355.0,483,521834,5198,fall,2023.0,"['Action', 'Comedy', 'Fantasy']"
+358,23327,Space☆Dandy 2nd Season,Space Dandy 2nd Season,TV,Original,13.0,Finished Airing,PG-13 - Teens 13 or older,8.26,95639,358.0,1508,181801,1940,summer,2014.0,"['Comedy', 'Sci-Fi']"
+359,37520,Dororo,Dororo,TV,Manga,24.0,Finished Airing,R - 17+ (violence & profanity),8.26,695340,350.0,107,1364696,22968,winter,2019.0,"['Action', 'Adventure', 'Fantasy']"
+360,34798,Yuru Camp△,Laid-Back Camp,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.26,238489,361.0,462,538929,11943,winter,2018.0,['Slice of Life']
+361,25835,Shirobako,Shirobako,TV,Original,24.0,Finished Airing,PG-13 - Teens 13 or older,8.26,149199,357.0,551,469216,6247,fall,2014.0,"['Award Winning', 'Comedy', 'Drama']"
+362,3002,Gyakkyou Burai Kaiji: Ultimate Survivor,Kaiji: Ultimate Survivor,TV,Manga,26.0,Finished Airing,R - 17+ (violence & profanity),8.26,177339,353.0,692,389281,10849,fall,2007.0,['Suspense']
+363,2685,Tsubasa: Tokyo Revelations,Tsubasa RESERVoir CHRoNiCLE: Tokyo Revelations,OVA,Manga,3.0,Finished Airing,R - 17+ (violence & profanity),8.26,46714,360.0,2355,101388,837,,,"['Action', 'Adventure', 'Drama', 'Fantasy', 'Romance']"
+364,513,Tenkuu no Shiro Laputa,Castle in the Sky,Movie,Original,1.0,Finished Airing,PG - Children,8.26,333181,359.0,466,534111,4806,,,"['Adventure', 'Award Winning', 'Fantasy']"
+365,38691,Dr. Stone,Dr. Stone,TV,Manga,24.0,Finished Airing,PG-13 - Teens 13 or older,8.26,1170030,351.0,49,1937251,31159,summer,2019.0,"['Adventure', 'Comedy']"
+366,10087,Fate/Zero,Fate/Zero,TV,Light novel,13.0,Finished Airing,R - 17+ (violence & profanity),8.26,909511,352.0,83,1594998,34401,fall,2011.0,"['Action', 'Fantasy']"
+367,10408,Hotarubi no Mori e,Into the Forest of Fireflies' Light,Movie,Manga,1.0,Finished Airing,G - All Ages,8.26,485639,354.0,242,874708,10548,,,"['Award Winning', 'Drama', 'Romance', 'Supernatural']"
+368,57592,Dr. Stone: Science Future,Dr. Stone: Science Future,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.25,140866,363.0,940,292982,1233,winter,2025.0,"['Adventure', 'Comedy']"
+369,54029,Wu Liuqi: Anying Suming,Scissor Seven: Shadow Fate,ONA,Original,10.0,Finished Airing,R - 17+ (violence & profanity),8.25,20092,371.0,4053,39263,231,,,"['Action', 'Adventure', 'Comedy', 'Drama', 'Mystery']"
+370,53111,Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka IV: Shin Shou - Yakusai-hen,Is It Wrong to Try to Pick Up Girls in a Dungeon? IV Part 2,TV,Light novel,11.0,Finished Airing,R - 17+ (violence & profanity),8.25,153982,364.0,954,289704,1917,winter,2023.0,"['Action', 'Adventure', 'Fantasy']"
+371,44412,Doupo Cangqiong 4th Season,Fights Break Sphere 4,ONA,Web novel,24.0,Finished Airing,PG-13 - Teens 13 or older,8.25,4952,362.0,7139,10243,110,,,"['Action', 'Adventure', 'Fantasy', 'Romance']"
+372,1698,Nodame Cantabile,Nodame Cantabile,TV,Manga,23.0,Finished Airing,PG-13 - Teens 13 or older,8.25,134187,369.0,837,331157,4990,winter,2007.0,"['Comedy', 'Romance']"
+373,523,Tonari no Totoro,My Neighbor Totoro,Movie,Original,1.0,Finished Airing,G - All Ages,8.25,752352,370.0,144,1156487,9222,,,"['Adventure', 'Award Winning', 'Supernatural']"
+374,265,Hajime no Ippo: Mashiba vs. Kimura,Fighting Spirit: Mashiba vs. Kimura,OVA,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.25,77513,366.0,2002,126746,232,,,['Sports']
+375,264,Hajime no Ippo: Champion Road,Fighting Spirit: Champion Road,TV Special,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.25,94231,365.0,1697,156013,277,,,['Sports']
+376,139,Hunter x Hunter: Greed Island Final,,OVA,Manga,14.0,Finished Airing,PG-13 - Teens 13 or older,8.25,83515,367.0,1695,156366,260,,,"['Action', 'Adventure', 'Fantasy']"
+377,34036,Meitantei Conan: Episode One - Chiisaku Natta Meitantei,Detective Conan: Episode One - The Great Detective Turned Small,TV Special,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.25,16515,368.0,4338,34410,67,,,"['Adventure', 'Comedy', 'Mystery']"
+378,55825,Jigokuraku 2nd Season,Hell's Paradise Season 2,TV,Manga,12.0,Currently Airing,R - 17+ (violence & profanity),8.24,32788,375.0,890,315688,2622,winter,2026.0,"['Action', 'Adventure', 'Supernatural']"
+379,37989,Golden Kamuy 2nd Season,Golden Kamuy Season 2,TV,Manga,12.0,Finished Airing,R - 17+ (violence & profanity),8.24,128456,372.0,1188,235770,1029,fall,2018.0,"['Action', 'Adventure']"
+380,10271,Gyakkyou Burai Kaiji: Hakairoku-hen,Kaiji: Against All Rules,TV,Manga,26.0,Finished Airing,R - 17+ (violence & profanity),8.24,116974,373.0,1304,212651,3011,spring,2011.0,['Suspense']
+381,25681,Kamisama Hajimemashita◎,Kamisama Kiss Season 2,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.24,247483,376.0,555,465532,3850,winter,2015.0,"['Comedy', 'Romance', 'Supernatural']"
+382,13125,Shinsekai yori,From the New World,TV,Novel,25.0,Finished Airing,R - 17+ (violence & profanity),8.24,288800,382.0,270,818904,22414,fall,2012.0,"['Drama', 'Fantasy', 'Horror', 'Mystery', 'Sci-Fi', 'Suspense']"
+383,2418,Stranger: Mukou Hadan,Sword of the Stranger,Movie,Original,1.0,Finished Airing,R - 17+ (violence & profanity),8.24,171964,384.0,767,353082,3052,,,"['Action', 'Adventure']"
+384,44940,World Trigger 3rd Season,,TV,Manga,14.0,Finished Airing,PG-13 - Teens 13 or older,8.24,54709,386.0,1858,139473,1290,fall,2021.0,"['Action', 'Sci-Fi']"
+385,32937,Kono Subarashii Sekai ni Shukufuku wo! 2,KonoSuba: God's Blessing on This Wonderful World! 2,TV,Light novel,10.0,Finished Airing,PG-13 - Teens 13 or older,8.24,1086223,377.0,77,1642226,11983,winter,2017.0,"['Adventure', 'Comedy', 'Fantasy']"
+386,1033,Sennen Joyuu,Millennium Actress,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,8.24,94607,381.0,1323,209055,2982,,,"['Action', 'Adventure', 'Award Winning', 'Drama', 'Fantasy', 'Romance']"
+387,31812,Kuroshitsuji Movie: Book of the Atlantic,Black Butler: Book of the Atlantic,Movie,Manga,1.0,Finished Airing,R - 17+ (violence & profanity),8.24,104372,378.0,1237,224684,1663,,,"['Action', 'Mystery', 'Supernatural']"
+388,329,Planetes,Planetes,TV,Manga,26.0,Finished Airing,PG-13 - Teens 13 or older,8.24,82804,379.0,999,278590,4103,fall,2003.0,"['Award Winning', 'Drama', 'Romance', 'Sci-Fi']"
+389,50594,Suzume no Tojimari,Suzume,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,8.24,274160,385.0,517,493692,5421,,,"['Adventure', 'Supernatural']"
+390,45577,IDOLiSH7 Third Beat!,IDOLISH7 Third BEAT!,TV,Game,13.0,Finished Airing,PG-13 - Teens 13 or older,8.24,9239,374.0,4851,26800,416,summer,2021.0,['Drama']
+391,35838,Shoujo Shuumatsu Ryokou,Girls' Last Tour,TV,Web manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.24,150081,383.0,674,397942,8536,fall,2017.0,"['Adventure', 'Mystery', 'Sci-Fi', 'Slice of Life']"
+392,31240,Re:Zero kara Hajimeru Isekai Seikatsu,Re:ZERO -Starting Life in Another World-,TV,Light novel,25.0,Finished Airing,R - 17+ (violence & profanity),8.24,1552524,380.0,23,2432361,75190,spring,2016.0,"['Drama', 'Fantasy', 'Suspense']"
+393,56215,Yi Nian Yong Heng 3rd Season,A Will Eternal 3rd Season,ONA,Web novel,59.0,Finished Airing,PG-13 - Teens 13 or older,8.23,1287,396.0,10173,4052,45,,,"['Action', 'Adventure', 'Comedy', 'Fantasy']"
+394,54959,BanG Dream! It's MyGO!!!!!,,TV,Mixed media,13.0,Finished Airing,PG-13 - Teens 13 or older,8.23,20134,387.0,3964,41448,1136,summer,2023.0,['Drama']
+395,37055,Youjo Senki Movie,Saga of Tanya the Evil: The Movie,Movie,Light novel,1.0,Finished Airing,R - 17+ (violence & profanity),8.23,173347,397.0,853,325276,1249,,,"['Action', 'Fantasy']"
+396,35677,Liz to Aoi Tori,Liz and the Blue Bird,Movie,Novel,1.0,Finished Airing,PG-13 - Teens 13 or older,8.23,66225,391.0,1654,161659,3131,,,"['Award Winning', 'Drama']"
+397,36990,Non Non Biyori Movie: Vacation,,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.23,41026,393.0,2602,86073,220,,,['Slice of Life']
+398,15227,Kono Sekai no Katasumi ni,In This Corner of the World,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.23,84180,390.0,1332,207581,1706,,,"['Award Winning', 'Drama']"
+399,33051,Kidou Senshi Gundam: Tekketsu no Orphans 2nd Season,Mobile Suit Gundam: Iron-Blooded Orphans 2nd Season,TV,Original,25.0,Finished Airing,R - 17+ (violence & profanity),8.23,89496,389.0,1667,159845,1748,fall,2016.0,"['Drama', 'Sci-Fi']"
+400,11843,Danshi Koukousei no Nichijou,Daily Lives of High School Boys,TV,Web manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.23,440212,388.0,236,881135,14854,winter,2012.0,['Comedy']
+401,37450,Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai,Rascal Does Not Dream of Bunny Girl Senpai,TV,Light novel,13.0,Finished Airing,PG-13 - Teens 13 or older,8.23,1228205,394.0,47,1939860,50842,fall,2018.0,"['Drama', 'Romance', 'Supernatural']"
+402,512,Majo no Takkyuubin,Kiki's Delivery Service,Movie,Novel,1.0,Finished Airing,G - All Ages,8.23,425899,392.0,369,657251,6682,,,"['Adventure', 'Award Winning', 'Comedy', 'Drama', 'Fantasy']"
+403,440,Shoujo Kakumei Utena,Revolutionary Girl Utena,TV,Original,39.0,Finished Airing,PG-13 - Teens 13 or older,8.23,71509,395.0,1135,245973,9677,spring,1997.0,"['Award Winning', 'Drama']"
+404,59062,Gachiakuta,Gachiakuta,TV,Manga,24.0,Finished Airing,PG-13 - Teens 13 or older,8.22,190763,400.0,564,457140,5232,summer,2025.0,"['Action', 'Fantasy']"
+405,52588,Kaijuu 8-gou,Kaiju No. 8,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.22,410522,403.0,330,710977,6651,spring,2024.0,"['Action', 'Fantasy', 'Sci-Fi']"
+406,28805,Bakemono no Ko,The Boy and the Beast,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,8.22,239075,398.0,573,453350,3254,,,['Fantasy']
+407,5690,Nodame Cantabile Finale,,TV,Manga,11.0,Finished Airing,PG-13 - Teens 13 or older,8.22,71957,406.0,1933,133228,417,winter,2010.0,"['Comedy', 'Romance']"
+408,11977,Mahou Shoujo Madoka★Magica Movie 1: Hajimari no Monogatari,Puella Magi Madoka Magica the Movie Part 1: Beginnings,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,8.22,107896,404.0,1289,215610,984,,,"['Drama', 'Suspense']"
+409,48316,Kage no Jitsuryokusha ni Naritakute!,The Eminence in Shadow,TV,Light novel,20.0,Finished Airing,R - 17+ (violence & profanity),8.22,461061,401.0,254,848633,18052,fall,2022.0,"['Action', 'Comedy', 'Fantasy']"
+410,585,Mimi wo Sumaseba,Whisper of the Heart,Movie,Manga,1.0,Finished Airing,G - All Ages,8.22,227982,405.0,665,404271,5699,,,"['Drama', 'Romance']"
+411,49918,Boku no Hero Academia 6th Season,My Hero Academia Season 6,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,8.22,414898,399.0,278,807259,7353,fall,2022.0,['Action']
+412,16664,Kaguya-hime no Monogatari,The Tale of the Princess Kaguya,Movie,Other,1.0,Finished Airing,R+ - Mild Nudity,8.22,135486,402.0,1071,259393,3021,,,"['Award Winning', 'Fantasy']"
+413,6,Trigun,Trigun,TV,Manga,26.0,Finished Airing,PG-13 - Teens 13 or older,8.22,399054,408.0,264,828204,17517,spring,1998.0,"['Action', 'Adventure', 'Sci-Fi']"
+414,60371,Seihantai na Kimi to Boku,You and I Are Polar Opposites,TV,Manga,12.0,Currently Airing,PG-13 - Teens 13 or older,8.21,22588,418.0,2012,125724,650,winter,2026.0,"['Comedy', 'Romance']"
+415,59027,Spy x Family Season 3,Spy x Family Season 3,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.21,113665,419.0,863,323266,1800,fall,2025.0,"['Action', 'Comedy']"
+416,53393,Tengoku Daimakyou,Heavenly Delusion,TV,Manga,13.0,Finished Airing,R - 17+ (violence & profanity),8.21,288030,420.0,401,619628,7655,spring,2023.0,"['Adventure', 'Mystery', 'Sci-Fi']"
+417,52684,Shen Yin Wangzuo 2nd Season,Throne of Seal 2nd Season,ONA,Web novel,,Currently Airing,PG-13 - Teens 13 or older,8.21,2857,418.0,8041,7571,159,,,"['Action', 'Adventure', 'Fantasy']"
+418,52578,Boku no Kokoro no Yabai Yatsu,The Dangers in My Heart,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.21,224332,410.0,610,431645,6297,spring,2023.0,"['Comedy', 'Romance']"
+419,35110,Haikyuu!! Movie 3: Sainou to Sense,Haikyu!! The Movie: Talent and Sense,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.21,43890,412.0,2238,107976,108,,,['Sports']
+420,12115,Berserk: Ougon Jidai-hen III - Kourin,Berserk: The Golden Age Arc III - The Advent,Movie,Manga,1.0,Finished Airing,R+ - Mild Nudity,8.21,152646,408.0,1139,245653,1688,,,"['Action', 'Adventure', 'Drama', 'Fantasy', 'Horror']"
+421,38249,Saiki Kusuo no Ψ-nan: Kanketsu-hen,The Disastrous Life of Saiki K. Final Arc,TV Special,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.21,146475,416.0,1125,246992,435,,,['Comedy']
+422,2966,Ookami to Koushinryou,Spice and Wolf,TV,Light novel,13.0,Finished Airing,PG-13 - Teens 13 or older,8.21,413502,414.0,244,867272,18279,winter,2008.0,"['Adventure', 'Drama', 'Romance', 'Supernatural']"
+424,40784,Wu Liuqi: Zui Qiang Fa Xing Shi,Scissor Seven: The Strongest Hairstylist,ONA,Original,10.0,Finished Airing,PG-13 - Teens 13 or older,8.21,55978,421.0,2410,96909,604,,,"['Action', 'Comedy', 'Drama', 'Mystery']"
+425,35466,ReLIFE: Kanketsu-hen,ReLIFE: Final Arc,Special,Web manga,4.0,Finished Airing,PG-13 - Teens 13 or older,8.21,264272,415.0,591,443498,2111,,,"['Drama', 'Romance']"
+426,1842,Major S3,,TV,Manga,26.0,Finished Airing,PG-13 - Teens 13 or older,8.21,45687,413.0,2852,74186,353,winter,2007.0,['Sports']
+427,813,Dragon Ball Z,Dragon Ball Z,TV,Manga,291.0,Finished Airing,PG-13 - Teens 13 or older,8.21,901420,411.0,115,1317925,41992,spring,1989.0,"['Action', 'Adventure', 'Comedy', 'Fantasy']"
+428,372,Cardcaptor Sakura Movie 2: Fuuin Sareta Card,Cardcaptor Sakura Movie 2: The Sealed Card,Movie,Manga,1.0,Finished Airing,PG - Children,8.21,70572,410.0,2046,123307,504,,,"['Award Winning', 'Comedy', 'Drama', 'Romance']"
+429,55866,Yubisaki to Renren,A Sign of Affection,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.2,156661,438.0,815,338260,4561,winter,2024.0,['Romance']
+430,51179,Mushoku Tensei II: Isekai Ittara Honki Dasu,Mushoku Tensei: Jobless Reincarnation Season 2,TV,Light novel,12.0,Finished Airing,R - 17+ (violence & profanity),8.2,433272,432.0,310,740262,7809,summer,2023.0,"['Adventure', 'Drama', 'Fantasy', 'Ecchi']"
+431,38003,Bungou Stray Dogs 3rd Season,Bungo Stray Dogs 3,TV,Manga,12.0,Finished Airing,R - 17+ (violence & profanity),8.2,375033,422.0,334,704120,5086,spring,2019.0,"['Action', 'Mystery']"
+432,5460,Meitantei Conan Movie 13: Shikkoku no Chaser,Detective Conan Movie 13: The Raven Chaser,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.2,36448,431.0,3073,64945,81,,,"['Action', 'Mystery']"
+433,40853,Stand By Me Doraemon 2,,Movie,Manga,1.0,Finished Airing,PG - Children,8.2,18202,435.0,3938,41912,139,,,"['Comedy', 'Sci-Fi']"
+434,23847,Yahari Ore no Seishun Love Comedy wa Machigatteiru. Zoku,My Teen Romantic Comedy SNAFU TOO!,TV,Light novel,13.0,Finished Airing,PG-13 - Teens 13 or older,8.2,742341,437.0,145,1153750,16184,spring,2015.0,"['Comedy', 'Romance']"
+435,6811,InuYasha: Kanketsu-hen,InuYasha: The Final Act,TV,Manga,26.0,Finished Airing,PG-13 - Teens 13 or older,8.2,152755,425.0,912,304555,2307,fall,2009.0,"['Action', 'Adventure', 'Fantasy', 'Romance']"
+436,1453,Maison Ikkoku,Maison Ikkoku,TV,Manga,96.0,Finished Airing,R+ - Mild Nudity,8.2,21175,429.0,2677,82427,1908,spring,1986.0,"['Comedy', 'Drama', 'Romance']"
+437,16894,Kuroko no Basket 2nd Season,Kuroko's Basketball 2,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,8.2,585022,427.0,218,922451,4420,fall,2013.0,['Sports']
+438,3091,xxxHOLiC◆Kei,,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.2,70049,436.0,1709,154725,655,spring,2008.0,"['Comedy', 'Drama', 'Mystery', 'Supernatural']"
+439,627,Major S1,,TV,Manga,26.0,Finished Airing,PG-13 - Teens 13 or older,8.2,53995,430.0,2242,107783,1439,fall,2004.0,['Sports']
+440,38680,Fruits Basket 1st Season,Fruits Basket 1st Season,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,8.2,446339,424.0,213,938190,18102,spring,2019.0,"['Drama', 'Romance', 'Supernatural']"
+441,50602,Spy x Family Part 2,,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.2,609439,434.0,156,1117955,7662,fall,2022.0,"['Action', 'Comedy']"
+442,9863,SKET Dance,SKET Dance,TV,Manga,77.0,Finished Airing,PG-13 - Teens 13 or older,8.2,88312,433.0,1178,237587,3277,spring,2011.0,['Comedy']
+443,39247,Kobayashi-san Chi no Maid Dragon S,Miss Kobayashi's Dragon Maid S,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.2,307233,426.0,407,608248,5765,summer,2021.0,"['Slice of Life', 'Supernatural']"
+444,18115,Magi: The Kingdom of Magic,Magi: The Kingdom of Magic,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,8.2,482231,428.0,232,894009,7813,fall,2013.0,"['Action', 'Adventure', 'Fantasy']"
+445,36946,Dragon Ball Super: Broly,Dragon Ball Super: Broly,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.2,321254,423.0,556,464148,3559,,,"['Action', 'Adventure', 'Fantasy']"
+446,60420,Cang Yuan Tu 2,The Demon Hunter 2,ONA,Web novel,36.0,Finished Airing,PG-13 - Teens 13 or older,8.19,927,440.0,12252,2229,24,,,"['Action', 'Adventure', 'Fantasy']"
+447,53065,Sono Bisque Doll wa Koi wo Suru Season 2,My Dress-Up Darling Season 2,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.19,188466,447.0,587,444583,4301,summer,2025.0,['Romance']
+448,18617,Girls & Panzer Movie,Girls und Panzer der Film,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,8.19,64319,441.0,1967,129879,1496,,,"['Action', 'Award Winning']"
+449,37171,Asobi Asobase,Asobi Asobase: Workshop of Fun,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.19,250060,439.0,470,531204,7323,summer,2018.0,['Comedy']
+450,37078,Quanzhi Gaoshou Specials,The King's Avatar (2018),ONA,Web novel,3.0,Finished Airing,PG-13 - Teens 13 or older,8.19,57541,445.0,2183,112593,349,,,['Action']
+451,19123,One Piece: Episode of Merry - Mou Hitori no Nakama no Monogatari,One Piece: Episode of Merry - The Tale of One More Friend,TV Special,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.19,34663,444.0,2713,80675,80,,,"['Action', 'Adventure', 'Fantasy']"
+452,32843,Senki Zesshou Symphogear XV,Symphogear XV,TV,Original,13.0,Finished Airing,PG-13 - Teens 13 or older,8.19,15835,445.0,3840,43915,916,summer,2019.0,"['Action', 'Sci-Fi']"
+453,40052,Great Pretender,,TV,Original,23.0,Finished Airing,R - 17+ (violence & profanity),8.19,355067,442.0,309,741842,10471,summer,2020.0,"['Action', 'Adventure', 'Mystery']"
+454,186,Initial D Second Stage,Initial D Second Stage,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.19,151583,443.0,1067,261067,1212,fall,1999.0,"['Action', 'Drama']"
+455,49114,Vanitas no Karte Part 2,The Case Study of Vanitas Part 2,TV,Manga,12.0,Finished Airing,R - 17+ (violence & profanity),8.19,149178,448.0,807,341492,2923,winter,2022.0,"['Action', 'Fantasy', 'Mystery']"
+456,52299,Ore dake Level Up na Ken,Solo Leveling,TV,Web manga,12.0,Finished Airing,R - 17+ (violence & profanity),8.18,688152,461.0,158,1109873,19852,winter,2024.0,"['Action', 'Adventure', 'Fantasy']"
+457,36370,Ginga Eiyuu Densetsu: Die Neue These - Seiran 2,Legend of the Galactic Heroes: Die Neue These - Stellar War Part 2,Movie,Novel,4.0,Finished Airing,R - 17+ (violence & profanity),8.18,14982,451.0,3978,41043,61,,,"['Drama', 'Sci-Fi']"
+458,7791,K-On!!,K-ON! Season 2,TV,4-koma manga,26.0,Finished Airing,PG-13 - Teens 13 or older,8.18,411661,455.0,305,748658,15248,spring,2010.0,"['Award Winning', 'Comedy']"
+459,22297,Fate/stay night: Unlimited Blade Works,Fate/stay night [Unlimited Blade Works],TV,Visual novel,12.0,Finished Airing,R - 17+ (violence & profanity),8.18,726337,450.0,142,1166967,17348,fall,2014.0,"['Action', 'Fantasy']"
+460,37514,Made in Abyss Movie 1: Tabidachi no Yoake,Made in Abyss: Journey's Dawn,Movie,Web manga,1.0,Finished Airing,R - 17+ (violence & profanity),8.18,60204,456.0,1655,161627,273,,,"['Adventure', 'Drama', 'Fantasy', 'Mystery', 'Sci-Fi']"
+461,32005,Meitantei Conan Movie 20: Junkoku no Nightmare,Detective Conan Movie 20: The Darkest Nightmare,Movie,Manga,1.0,Finished Airing,G - All Ages,8.18,26056,459.0,3686,46948,105,,,"['Action', 'Mystery']"
+462,40729,Nomad: Megalo Box 2,Megalobox 2: Nomad,TV,Original,13.0,Finished Airing,R - 17+ (violence & profanity),8.18,91498,459.0,1223,229403,2253,spring,2021.0,"['Sci-Fi', 'Sports']"
+463,3226,Major S4,,TV,Manga,26.0,Finished Airing,PG-13 - Teens 13 or older,8.18,42867,457.0,2966,69490,195,winter,2008.0,['Sports']
+464,6864,xxxHOLiC Rou,,OVA,Manga,2.0,Finished Airing,PG-13 - Teens 13 or older,8.18,34379,464.0,2604,85945,195,,,"['Drama', 'Mystery', 'Supernatural']"
+465,1142,Hachimitsu to Clover II,Honey and Clover II,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.18,56444,452.0,2036,124284,959,summer,2006.0,"['Drama', 'Romance']"
+466,49574,Yi Nian Yong Heng 2nd Season,A Will Eternal 2nd Season,ONA,Web novel,54.0,Finished Airing,PG-13 - Teens 13 or older,8.18,3042,464.0,7405,9294,102,,,"['Action', 'Adventure', 'Fantasy']"
+467,49590,Yojouhan Time Machine Blues,The Tatami Time Machine Blues,ONA,Novel,6.0,Finished Airing,PG-13 - Teens 13 or older,8.18,15775,465.0,3102,64219,344,,,"['Comedy', 'Mystery', 'Romance', 'Suspense']"
+468,138,Hunter x Hunter: Greed Island,,OVA,Manga,8.0,Finished Airing,PG-13 - Teens 13 or older,8.18,92090,454.0,1510,181490,321,,,"['Action', 'Adventure', 'Fantasy']"
+469,42897,Horimiya,Horimiya,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.18,981844,453.0,80,1614279,39590,winter,2021.0,['Romance']
+470,235,Meitantei Conan,Case Closed,TV,Manga,,Currently Airing,PG-13 - Teens 13 or older,8.18,169466,457.0,721,376061,15977,winter,1996.0,"['Adventure', 'Comedy', 'Mystery']"
+471,232,Cardcaptor Sakura,Cardcaptor Sakura,TV,Manga,70.0,Finished Airing,PG - Children,8.18,233264,449.0,533,483071,14714,spring,1998.0,"['Adventure', 'Comedy', 'Drama', 'Romance']"
+472,44055,Sasaki to Miyano,Sasaki and Miyano,TV,Web manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.18,106156,462.0,1194,234142,5643,winter,2022.0,['Boys Love']
+473,57433,Seishun Buta Yarou wa Santa Claus no Yume wo Minai,Rascal Does Not Dream of Santa Claus,TV,Light novel,13.0,Finished Airing,PG-13 - Teens 13 or older,8.17,63946,481.0,1359,203121,1098,summer,2025.0,"['Drama', 'Romance', 'Supernatural']"
+474,55655,Cang Yuan Tu,The Demon Hunter,ONA,Web novel,26.0,Finished Airing,PG-13 - Teens 13 or older,8.17,2027,471.0,9362,5155,66,,,"['Action', 'Adventure', 'Fantasy']"
+475,34537,Yoru wa Mijikashi Arukeyo Otome,"Night Is Short, Walk on Girl",Movie,Novel,1.0,Finished Airing,R+ - Mild Nudity,8.17,57222,483.0,1844,140609,1848,,,"['Comedy', 'Romance']"
+476,10800,Chihayafuru,Chihayafuru,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,8.17,194370,470.0,516,493767,8388,fall,2011.0,"['Drama', 'Romance', 'Sports']"
+477,39166,Girls & Panzer: Saishuushou Part 3,Girls und Panzer das Finale – Part 3,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,8.17,16415,474.0,3676,47198,125,,,[]
+478,33323,"Kamisama Hajimemashita: Kamisama, Shiawase ni Naru",,OVA,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.17,36833,474.0,2872,73256,211,,,"['Comedy', 'Romance', 'Supernatural']"
+479,40435,Mo Dao Zu Shi Q,The Master of Diabolism Q,ONA,Web novel,30.0,Finished Airing,PG-13 - Teens 13 or older,8.17,10659,479.0,4766,28012,250,,,"['Comedy', 'Fantasy']"
+480,4107,Tengen Toppa Gurren Lagann Movie 1: Gurren-hen,Gurren Lagann The Movie: Childhood's End,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,8.17,89578,482.0,1433,191414,465,,,['Sci-Fi']
+481,18195,Little Busters! Refrain,Little Busters! ~Refrain~,TV,Visual novel,13.0,Finished Airing,PG-13 - Teens 13 or older,8.17,81158,475.0,1549,176219,2151,fall,2013.0,"['Comedy', 'Drama', 'Romance']"
+482,7674,Bakuman.,Bakuman.,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,8.17,310016,466.0,372,654907,9652,fall,2010.0,"['Comedy', 'Drama', 'Romance']"
+483,38088,Digimon Adventure: Last Evolution Kizuna,,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,8.17,22293,472.0,3141,62701,348,,,"['Action', 'Adventure', 'Comedy', 'Drama']"
+484,1519,Black Lagoon: The Second Barrage,Black Lagoon: The Second Barrage,TV,Manga,12.0,Finished Airing,R - 17+ (violence & profanity),8.17,340072,468.0,434,571698,3358,fall,2006.0,['Action']
+485,40911,Yuukoku no Moriarty,Moriarty the Patriot,TV,Manga,11.0,Finished Airing,R - 17+ (violence & profanity),8.17,208257,484.0,510,502986,8299,fall,2020.0,"['Mystery', 'Suspense']"
+486,558,Major S2,,TV,Manga,26.0,Finished Airing,PG-13 - Teens 13 or older,8.17,47738,478.0,2800,76406,313,winter,2006.0,['Sports']
+487,42894,Natsume Yuujinchou: Ishi Okoshi to Ayashiki Raihousha,Natsume's Book of Friends: The Waking Rock and the Strange Visitor,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.17,13921,480.0,3432,53453,111,,,"['Slice of Life', 'Supernatural']"
+488,23623,Non Non Biyori Repeat,Non Non Biyori Repeat,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.17,107038,479.0,1301,212935,1267,summer,2015.0,['Slice of Life']
+489,38234,One Piece Movie 14: Stampede,One Piece: Stampede,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.17,135315,480.0,1268,219445,687,,,"['Action', 'Adventure', 'Fantasy']"
+490,18,Initial D Fourth Stage,,TV,Manga,24.0,Finished Airing,PG-13 - Teens 13 or older,8.17,118473,473.0,1300,213025,1424,spring,2004.0,"['Action', 'Drama']"
+491,34636,Ballroom e Youkoso,Welcome to the Ballroom,TV,Manga,24.0,Finished Airing,PG-13 - Teens 13 or older,8.17,159701,467.0,752,361185,3767,summer,2017.0,['Sports']
+492,59654,Jujutsu Kaisen: Kaigyoku/Gyokusetsu,Jujutsu Kaisen: Hidden Inventory/Premature Death,Movie,Manga,1.0,Finished Airing,R - 17+ (violence & profanity),8.16,10112,490.0,3297,57243,293,,,"['Action', 'Supernatural']"
+493,59228,Kuroshitsuji: Midori no Majo-hen,Black Butler: Emerald Witch Arc,TV,Manga,13.0,Finished Airing,R - 17+ (violence & profanity),8.16,24471,492.0,2931,70795,551,spring,2025.0,"['Action', 'Mystery', 'Supernatural']"
+494,57181,Ao no Hako,Blue Box,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,8.16,145479,486.0,875,318838,4290,fall,2024.0,"['Romance', 'Sports']"
+495,56009,Yuusha-kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku,Sentenced to Be a Hero,TV,Light novel,12.0,Currently Airing,R - 17+ (violence & profanity),8.16,43414,495.0,1174,238623,1093,winter,2026.0,"['Action', 'Adventure', 'Fantasy']"
+496,32867,Bungou Stray Dogs 2nd Season,Bungo Stray Dogs 2,TV,Manga,12.0,Finished Airing,R - 17+ (violence & profanity),8.16,541262,488.0,209,947292,6849,fall,2016.0,"['Action', 'Mystery']"
+497,33674,No Game No Life: Zero,"No Game, No Life: Zero",Movie,Light novel,1.0,Finished Airing,PG-13 - Teens 13 or older,8.16,507214,493.0,210,944150,7975,,,"['Drama', 'Fantasy', 'Romance']"
+498,962,Aria the Natural,Aria the Natural,TV,Manga,26.0,Finished Airing,G - All Ages,8.16,32016,487.0,2611,85561,833,spring,2006.0,"['Sci-Fi', 'Slice of Life']"
+499,853,Ouran Koukou Host Club,Ouran High School Host Club,TV,Manga,26.0,Finished Airing,PG-13 - Teens 13 or older,8.16,725315,494.0,136,1221364,36948,spring,2006.0,"['Comedy', 'Romance']"
+500,1889,Higurashi no Naku Koro ni Kai,Higurashi: When They Cry – Kai,TV,Visual novel,24.0,Finished Airing,R - 17+ (violence & profanity),8.16,266883,489.0,488,518469,7649,summer,2007.0,"['Horror', 'Mystery', 'Suspense']"
+501,47,Akira,Akira,Movie,Manga,1.0,Finished Airing,R+ - Mild Nudity,8.16,559774,485.0,208,947762,14873,,,"['Action', 'Horror', 'Sci-Fi']"
+502,51019,Kimetsu no Yaiba: Katanakaji no Sato-hen,Demon Slayer: Kimetsu no Yaiba Swordsmith Village Arc,TV,Manga,11.0,Finished Airing,R - 17+ (violence & profanity),8.16,664850,491.0,165,1094732,9750,spring,2023.0,"['Action', 'Supernatural']"
+503,59833,Kono Subarashii Sekai ni Shukufuku wo! 3: Bonus Stage,KonoSuba: God's Blessing on This Wonderful World! 3 OVA,OVA,Light novel,2.0,Finished Airing,PG-13 - Teens 13 or older,8.15,32006,501.0,2768,78042,104,,,"['Adventure', 'Comedy', 'Fantasy']"
+504,53127,Fate/strange Fake: Whispers of Dawn,Fate/strange Fake: Whispers of Dawn,TV Special,Light novel,1.0,Finished Airing,R - 17+ (violence & profanity),8.15,61216,499.0,2141,116508,391,,,"['Action', 'Fantasy']"
+505,44042,Holo no Graffiti,Holo Graffiti,ONA,Other,,Currently Airing,PG-13 - Teens 13 or older,8.15,18119,500.0,3251,58532,1859,,,['Comedy']
+506,1430,Lupin III: Cagliostro no Shiro,Lupin III: The Castle of Cagliostro,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.15,78920,503.0,1881,138043,1486,,,"['Action', 'Adventure', 'Award Winning', 'Comedy', 'Mystery']"
+507,48549,Dr. Stone: New World,,TV,Manga,11.0,Finished Airing,PG-13 - Teens 13 or older,8.15,285478,497.0,419,593265,3355,spring,2023.0,"['Adventure', 'Comedy']"
+508,49052,Ao Ashi,Aoashi,TV,Manga,24.0,Finished Airing,PG-13 - Teens 13 or older,8.15,129013,496.0,1095,253595,3440,spring,2022.0,['Sports']
+509,49909,Kotarou wa Hitorigurashi,Kotaro Lives Alone,ONA,Manga,10.0,Finished Airing,PG-13 - Teens 13 or older,8.15,108423,502.0,1362,202977,2301,,,['Slice of Life']
+510,40852,Dr. Stone: Stone Wars,,TV,Manga,11.0,Finished Airing,PG-13 - Teens 13 or older,8.15,678607,498.0,139,1190364,7570,winter,2021.0,"['Adventure', 'Comedy']"
+511,55911,The Fable,The Fable,TV,Manga,25.0,Finished Airing,R - 17+ (violence & profanity),8.14,39387,514.0,2284,105192,817,spring,2024.0,"['Comedy', 'Suspense']"
+512,54650,Precure All Stars Movie F,,Movie,Original,1.0,Finished Airing,G - All Ages,8.14,1647,512.0,9663,4704,43,,,['Action']
+513,9890,Major: Message,,OVA,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.14,18763,509.0,3818,44288,61,,,['Sports']
+514,38481,Toaru Kagaku no Railgun T,A Certain Scientific Railgun T,TV,Manga,25.0,Finished Airing,R - 17+ (violence & profanity),8.14,102902,515.0,1058,264863,3326,winter,2020.0,"['Action', 'Fantasy', 'Sci-Fi']"
+515,39592,Kidou Senshi Gundam: The Origin - Zenya Akai Suisei,Mobile Suit Gundam: The Origin - Advent of the Red Comet,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.14,12730,507.0,4754,28197,137,spring,2019.0,['Sci-Fi']
+516,3701,Kaiba,Kaiba,TV,Original,12.0,Finished Airing,R+ - Mild Nudity,8.14,48633,506.0,1519,179415,4034,spring,2008.0,"['Adventure', 'Avant Garde', 'Award Winning', 'Mystery', 'Romance', 'Sci-Fi']"
+517,30503,Noragami Aragoto,Noragami Aragoto,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.14,941818,511.0,89,1549533,11621,fall,2015.0,"['Action', 'Supernatural']"
+518,25537,Fate/stay night Movie: Heaven's Feel - I. Presage Flower,Fate/stay night: Heaven's Feel - I. Presage Flower,Movie,Visual novel,1.0,Finished Airing,R - 17+ (violence & profanity),8.14,283419,505.0,494,512916,2669,,,"['Action', 'Fantasy']"
+519,721,Princess Tutu,Princess Tutu,TV,Original,38.0,Finished Airing,PG-13 - Teens 13 or older,8.14,70496,513.0,1483,184233,5409,summer,2002.0,"['Drama', 'Mystery', 'Romance']"
+520,49521,Non Non Biyori Nonstop: Bukatsu wo Ganbatta,Non Non Biyori Nonstop: Our Club Worked Hard,OVA,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.14,12565,510.0,4093,38737,32,,,['Slice of Life']
+521,50709,Lycoris Recoil,Lycoris Recoil,TV,Original,13.0,Finished Airing,PG-13 - Teens 13 or older,8.14,287246,508.0,424,588166,9758,summer,2022.0,['Action']
+522,34572,Black Clover,Black Clover,TV,Manga,170.0,Finished Airing,PG-13 - Teens 13 or older,8.14,973437,504.0,55,1881590,50747,fall,2017.0,"['Action', 'Fantasy']"
+523,54856,Horimiya: Piece,Horimiya: The Missing Pieces,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.13,202605,522.0,584,448902,3049,summer,2023.0,['Romance']
+524,29831,Tamayura: Sotsugyou Shashin Part 4 - Ashita,,Movie,Original,1.0,Finished Airing,G - All Ages,8.13,4454,531.0,6284,13884,86,,,['Slice of Life']
+525,31715,Working!!! Lord of the Takanashi,,Special,4-koma manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.13,60928,533.0,2235,108269,221,,,"['Comedy', 'Romance']"
+526,37962,IDOLiSH7 Second Beat!,IDOLiSH7 Second BEAT!,TV,Game,15.0,Finished Airing,PG-13 - Teens 13 or older,8.13,13064,523.0,4231,36132,431,spring,2020.0,['Drama']
+527,28675,Kyoukai no Kanata Movie 2: I'll Be Here - Mirai-hen,Beyond the Boundary: I'll Be Here - Future,Movie,Light novel,1.0,Finished Airing,PG-13 - Teens 13 or older,8.13,143578,527.0,944,291646,1076,,,"['Action', 'Romance', 'Supernatural']"
+528,39792,Eizouken ni wa Te wo Dasu na!,Keep Your Hands Off Eizouken!,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.13,148781,518.0,742,367593,4527,winter,2020.0,"['Adventure', 'Award Winning', 'Comedy']"
+529,4477,Nodame Cantabile: Paris-hen,,TV,Manga,11.0,Finished Airing,PG-13 - Teens 13 or older,8.13,77831,528.0,1963,130298,294,fall,2008.0,"['Comedy', 'Romance']"
+530,3371,Ginga Eiyuu Densetsu Gaiden,Legend of the Galactic Heroes Gaiden,OVA,Novel,24.0,Finished Airing,R+ - Mild Nudity,8.13,9830,519.0,4846,26874,70,,,"['Action', 'Drama', 'Sci-Fi']"
+531,14713,Kamisama Hajimemashita,Kamisama Kiss,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.13,370896,525.0,322,722839,17307,fall,2012.0,"['Comedy', 'Romance', 'Supernatural']"
+532,16662,Kaze Tachinu,The Wind Rises,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.13,219139,526.0,704,383579,3975,,,"['Award Winning', 'Drama', 'Romance']"
+533,21469,Stand By Me Doraemon,,Movie,Manga,1.0,Finished Airing,PG - Children,8.13,43541,530.0,3124,63290,235,,,"['Comedy', 'Sci-Fi']"
+534,41361,Eiga Daisuki Pompo-san,Pompo: The Cinéphile,Movie,Web manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.13,21927,517.0,3021,66987,559,,,"['Comedy', 'Drama']"
+535,731,Interstella5555: The 5tory of The 5ecret 5tar 5ystem,,Movie,Music,1.0,Finished Airing,G - All Ages,8.13,47417,524.0,2688,81951,1085,,,"['Adventure', 'Drama', 'Sci-Fi']"
+536,28223,Death Parade,Death Parade,TV,Original,12.0,Finished Airing,R - 17+ (violence & profanity),8.13,1078160,516.0,52,1907222,29606,winter,2015.0,"['Drama', 'Fantasy', 'Suspense']"
+538,50528,Golden Kamuy 4th Season,Golden Kamuy Season 4,TV,Manga,13.0,Finished Airing,R - 17+ (violence & profanity),8.13,46636,521.0,2091,119904,645,fall,2022.0,"['Action', 'Adventure']"
+539,48736,Sono Bisque Doll wa Koi wo Suru,My Dress-Up Darling,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.13,795567,529.0,121,1299914,23437,winter,2022.0,['Romance']
+540,49053,Given: Uragawa no Sonzai,given - on the other hand,OVA,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.13,45456,520.0,2343,101822,781,,,"['Boys Love', 'Drama']"
+541,37430,Tensei shitara Slime Datta Ken,That Time I Got Reincarnated as a Slime,TV,Manga,24.0,Finished Airing,PG-13 - Teens 13 or older,8.13,983122,532.0,78,1624115,32697,fall,2018.0,"['Action', 'Comedy', 'Fantasy']"
+542,56738,Shinigami Bocchan to Kuro Maid 3rd Season,The Duke of Death and His Maid Season 3,TV,Web manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.12,26987,544.0,2965,69495,292,spring,2024.0,"['Comedy', 'Fantasy', 'Romance']"
+543,54789,Boku no Hero Academia 7th Season,My Hero Academia Season 7,TV,Manga,21.0,Finished Airing,PG-13 - Teens 13 or older,8.12,215252,535.0,558,463923,3029,spring,2024.0,['Action']
+544,25313,Gintama': Futon ni Haitte kara Buki Nokoshi ni Kizuite Neru ni Nerenai Toki mo Aru,Gintama: Jump Festa 2014 Special,Special,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.12,19876,538.0,3757,45380,72,,,"['Action', 'Comedy', 'Sci-Fi']"
+545,35857,Lupin III: Part 5,Lupin the Third Part 5,TV,Manga,24.0,Finished Airing,PG-13 - Teens 13 or older,8.12,18284,540.0,3596,48794,417,spring,2018.0,"['Action', 'Adventure', 'Comedy', 'Mystery']"
+546,1827,Seirei no Moribito,Moribito - Guardian of the Spirit,TV,Novel,26.0,Finished Airing,PG-13 - Teens 13 or older,8.12,80324,543.0,1193,234454,2875,spring,2007.0,"['Action', 'Adventure', 'Fantasy']"
+547,1604,Katekyou Hitman Reborn!,Reborn!,TV,Manga,203.0,Finished Airing,PG-13 - Teens 13 or older,8.12,269451,539.0,428,585123,16302,fall,2006.0,"['Action', 'Comedy']"
+548,49596,Blue Lock,Blue Lock,TV,Manga,24.0,Finished Airing,PG-13 - Teens 13 or older,8.12,488520,534.0,238,880526,14434,fall,2022.0,['Sports']
+549,11597,Nisemonogatari,Nisemonogatari,TV,Light novel,11.0,Finished Airing,R - 17+ (violence & profanity),8.12,452326,541.0,296,771145,3955,winter,2012.0,"['Comedy', 'Mystery', 'Supernatural', 'Ecchi']"
+550,50612,Dr. Stone: Ryuusui,Dr. Stone: Ryusui,TV Special,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.12,219481,536.0,712,379877,943,,,"['Adventure', 'Comedy']"
+551,121,Fullmetal Alchemist,Fullmetal Alchemist,TV,Manga,51.0,Finished Airing,R - 17+ (violence & profanity),8.12,929144,537.0,88,1550436,26811,fall,2003.0,"['Action', 'Adventure', 'Award Winning', 'Drama', 'Fantasy']"
+552,51122,Ookami to Koushinryou: Merchant Meets the Wise Wolf,Spice and Wolf: Merchant Meets the Wise Wolf,TV,Light novel,25.0,Finished Airing,PG-13 - Teens 13 or older,8.12,84108,542.0,1079,257525,2205,spring,2024.0,"['Adventure', 'Drama', 'Romance', 'Supernatural']"
+553,59459,Silent Witch: Chinmoku no Majo no Kakushigoto,Secrets of the Silent Witch,TV,Light novel,13.0,Finished Airing,PG-13 - Teens 13 or older,8.11,100098,562.0,1354,203744,1648,summer,2025.0,['Fantasy']
+554,51335,Shen Yin Wangzuo,Throne of Seal,ONA,Web novel,26.0,Finished Airing,PG-13 - Teens 13 or older,8.11,4015,560.0,6970,10763,166,,,"['Action', 'Adventure', 'Fantasy']"
+555,30364,Haikyuu!! Movie 2: Shousha to Haisha,Haikyuu!! the Movie: The Winner and the Loser,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.11,43355,550.0,2200,111213,105,,,['Sports']
+556,29755,Haikyuu!! Movie 1: Owari to Hajimari,Haikyu!! the Movie: The End and the Beginning,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.11,49587,549.0,2045,123487,153,,,['Sports']
+557,10153,Mahou Shoujo Lyrical Nanoha: The Movie 2nd A's,Magical Girl Lyrical Nanoha: The Movie 2nd A's,Movie,Original,1.0,Finished Airing,R+ - Mild Nudity,8.11,11737,555.0,4848,26859,200,,,"['Action', 'Comedy', 'Drama', 'Sci-Fi']"
+558,20899,JoJo no Kimyou na Bouken Part 3: Stardust Crusaders,JoJo's Bizarre Adventure: Stardust Crusaders,TV,Manga,24.0,Finished Airing,R - 17+ (violence & profanity),8.11,956421,553.0,110,1353304,24090,spring,2014.0,"['Action', 'Adventure']"
+559,6467,Meitantei Conan Movie 14: Tenkuu no Lost Ship,Detective Conan Movie 14: The Lost Ship in the Sky,Movie,Manga,1.0,Finished Airing,G - All Ages,8.11,35819,557.0,3142,62651,79,,,"['Action', 'Mystery']"
+560,36296,Hinamatsuri,Hinamatsuri,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.11,268326,551.0,450,552621,4692,spring,2018.0,['Comedy']
+561,40542,Saiki Kusuo no Ψ-nan: Ψ-shidou-hen,The Disastrous Life of Saiki K.: Reawakened,ONA,Manga,6.0,Finished Airing,PG-13 - Teens 13 or older,8.11,151360,558.0,1122,247638,486,,,['Comedy']
+562,9130,Saint Seiya: The Lost Canvas - Meiou Shinwa 2,Saint Seiya: The Lost Canvas 2,OVA,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.11,47843,559.0,2709,80881,340,,,"['Action', 'Adventure', 'Fantasy']"
+563,40421,Given Movie 1,given The Movie,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.11,142338,548.0,1065,262239,1701,,,"['Boys Love', 'Drama']"
+564,8129,Kuragehime,Princess Jellyfish,TV,Manga,11.0,Finished Airing,PG-13 - Teens 13 or older,8.11,119399,554.0,1062,263248,5230,fall,2010.0,['Comedy']
+565,1382,Yuusha-Ou GaoGaiGar Final,GaoGaiGar Final,OVA,Original,8.0,Finished Airing,PG-13 - Teens 13 or older,8.11,5247,563.0,6464,12925,200,,,"['Adventure', 'Drama', 'Sci-Fi']"
+566,18689,Diamond no Ace,Ace of Diamond,TV,Manga,75.0,Finished Airing,PG-13 - Teens 13 or older,8.11,123386,545.0,1059,264588,4949,fall,2013.0,['Sports']
+567,15059,Initial D Fifth Stage,,TV,Manga,14.0,Finished Airing,PG-13 - Teens 13 or older,8.11,89120,552.0,1591,171027,818,fall,2012.0,"['Action', 'Drama']"
+568,49709,Fumetsu no Anata e Season 2,To Your Eternity Season 2,TV,Manga,20.0,Finished Airing,R - 17+ (violence & profanity),8.11,134048,546.0,823,335233,1756,fall,2022.0,"['Adventure', 'Drama', 'Supernatural']"
+569,239,Gankutsuou,Gankutsuou: The Count of Monte Cristo,TV,Novel,24.0,Finished Airing,R - 17+ (violence & profanity),8.11,78822,547.0,1038,269190,4047,fall,2004.0,"['Award Winning', 'Drama', 'Mystery', 'Sci-Fi', 'Supernatural', 'Suspense']"
+570,1364,Meitantei Conan Movie 05: Tengoku e no Countdown,Case Closed Movie 05: Countdown to Heaven,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.11,41220,556.0,2949,70012,70,,,"['Adventure', 'Comedy', 'Mystery']"
+571,28171,Shokugeki no Souma,Food Wars! Shokugeki no Soma,TV,Manga,24.0,Finished Airing,PG-13 - Teens 13 or older,8.11,1052136,561.0,71,1739992,23755,spring,2015.0,"['Gourmet', 'Ecchi']"
+572,53888,Spy x Family Movie: Code: White,Spy x Family Code: White,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.1,114321,576.0,1152,243438,715,,,"['Action', 'Comedy']"
+573,53411,Buddy Daddies,,TV,Original,12.0,Finished Airing,PG-13 - Teens 13 or older,8.1,158849,565.0,775,349805,3605,winter,2023.0,"['Action', 'Comedy']"
+574,52826,Tsurune: Tsunagari no Issha,Tsurune - The Linking Shot -,TV,Light novel,13.0,Finished Airing,PG-13 - Teens 13 or older,8.1,21318,577.0,2997,68031,478,winter,2023.0,['Sports']
+575,52347,"Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",Shangri-La Frontier,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,8.1,233144,574.0,583,448932,3939,fall,2023.0,"['Action', 'Adventure', 'Fantasy']"
+576,17739,Hidamari Sketch: Sae Hiro Sotsugyou-hen,Hidamari Sketch: Sae & Hiro Graduation,OVA,4-koma manga,2.0,Finished Airing,PG-13 - Teens 13 or older,8.1,7274,567.0,5842,16776,36,,,['Slice of Life']
+577,15323,One Piece: Episode of Nami - Koukaishi no Namida to Nakama no Kizuna,One Piece: Episode of Nami - Tears of a Navigator and the Bonds of Friends,TV Special,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.1,41162,572.0,2802,76308,88,,,"['Action', 'Adventure', 'Fantasy']"
+578,30370,Akatsuki no Yona OVA,Yona of the Dawn OVA,OVA,Manga,3.0,Finished Airing,PG-13 - Teens 13 or older,8.1,75559,564.0,1795,145906,420,,,"['Adventure', 'Fantasy']"
+579,1566,Koukaku Kidoutai: Stand Alone Complex - Solid State Society,Ghost in the Shell: Stand Alone Complex - Solid State Society,TV Special,Manga,1.0,Finished Airing,R - 17+ (violence & profanity),8.1,50210,569.0,2246,107635,261,,,"['Award Winning', 'Mystery', 'Sci-Fi']"
+580,12859,One Piece Film: Z,One Piece Film: Z,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.1,196938,571.0,893,313486,665,,,"['Action', 'Adventure', 'Fantasy']"
+581,339,Serial Experiments Lain,Serial Experiments Lain,TV,Original,13.0,Finished Airing,R - 17+ (violence & profanity),8.1,352347,573.0,234,890060,32691,summer,1998.0,"['Avant Garde', 'Award Winning', 'Drama', 'Mystery', 'Sci-Fi', 'Supernatural', 'Suspense']"
+582,302,Mirai Shounen Conan,Future Boy Conan,TV,Novel,26.0,Finished Airing,PG-13 - Teens 13 or older,8.1,19015,570.0,3286,57530,664,spring,1978.0,"['Adventure', 'Drama', 'Sci-Fi']"
+583,50416,Skip to Loafer,Skip and Loafer,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.1,157802,575.0,813,338340,3970,spring,2023.0,['Drama']
+584,2581,Kidou Senshi Gundam 00,Mobile Suit Gundam 00,TV,Original,25.0,Finished Airing,R - 17+ (violence & profanity),8.1,127300,568.0,1197,233609,4606,fall,2007.0,"['Drama', 'Sci-Fi']"
+585,35608,Chuunibyou demo Koi ga Shitai! Movie: Take On Me,"Love, Chunibyo & Other Delusions!: Take On Me",Movie,Light novel,1.0,Finished Airing,PG-13 - Teens 13 or older,8.1,162189,566.0,923,300062,1720,,,"['Comedy', 'Drama', 'Romance']"
+586,59898,City The Animation,,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.09,26365,578.0,2649,83636,662,summer,2025.0,['Comedy']
+587,59306,Zhan Shen: Fanchen Shenyu,Slay The Gods,ONA,Web novel,15.0,Finished Airing,PG-13 - Teens 13 or older,8.09,2061,591.0,8986,5762,82,,,"['Action', 'Fantasy', 'Suspense']"
+588,58689,Yuanshen: Jinzhong Ge,Genshin Impact: The Song Burning in the Embers,ONA,Game,1.0,Finished Airing,PG-13 - Teens 13 or older,8.09,3728,590.0,8288,7017,24,,,"['Action', 'Drama', 'Fantasy']"
+589,32122,Gintama°: Umai-mono wa Atomawashi ni Suru to Yokodorisareru kara Yappari Saki ni Kue,,Special,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.09,17441,582.0,4158,37294,37,,,"['Action', 'Comedy']"
+590,6746,Durarara!!,Durarara!!,TV,Light novel,24.0,Finished Airing,R - 17+ (violence & profanity),8.09,689486,580.0,97,1484864,30425,winter,2010.0,"['Action', 'Mystery', 'Supernatural']"
+591,16918,Gin no Saji,Silver Spoon,TV,Manga,11.0,Finished Airing,PG-13 - Teens 13 or older,8.09,138361,581.0,899,312216,3063,summer,2013.0,['Comedy']
+592,31051,Kuroko no Basket: Saikou no Present desu,Kuroko’s Basketball: It is the Best Present,Special,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.09,61703,586.0,2130,117536,216,,,['Sports']
+593,6336,Kidou Senshi Gundam Unicorn,Mobile Suit Gundam Unicorn,OVA,Novel,7.0,Finished Airing,PG-13 - Teens 13 or older,8.09,54629,584.0,2257,106973,1690,,,"['Drama', 'Sci-Fi']"
+594,3702,Detroit Metal City,Detroit Metal City,OVA,Manga,12.0,Finished Airing,R - 17+ (violence & profanity),8.09,113354,579.0,1243,223934,3346,,,['Comedy']
+595,32902,Mahoutsukai no Yome: Hoshi Matsu Hito,The Ancient Magus' Bride: Those Awaiting a Star,OVA,Manga,3.0,Finished Airing,PG-13 - Teens 13 or older,8.09,133996,587.0,926,297968,763,,,"['Drama', 'Fantasy']"
+596,46569,Jigokuraku,Hell's Paradise,TV,Manga,13.0,Finished Airing,R - 17+ (violence & profanity),8.09,508968,583.0,217,925894,9930,spring,2023.0,"['Action', 'Adventure', 'Supernatural']"
+597,50380,Paripi Koumei,Ya Boy Kongming!,TV,Web manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.09,159129,588.0,844,328432,2617,spring,2022.0,['Comedy']
+598,30831,Kono Subarashii Sekai ni Shukufuku wo!,KonoSuba: God's Blessing on This Wonderful World!,TV,Light novel,10.0,Finished Airing,PG-13 - Teens 13 or older,8.09,1375386,585.0,38,2134066,47496,winter,2016.0,"['Adventure', 'Comedy', 'Fantasy']"
+599,2236,Toki wo Kakeru Shoujo,The Girl Who Leapt Through Time,Movie,Novel,1.0,Finished Airing,G - All Ages,8.09,475222,589.0,262,835457,6088,,,"['Award Winning', 'Drama', 'Romance', 'Sci-Fi']"
+600,62405,Fujimoto Tatsuki 17-26,Tatsuki Fujimoto 17-26,ONA,Manga,8.0,Finished Airing,R+ - Mild Nudity,8.08,32369,592.0,2787,77095,341,,,"['Action', 'Comedy', 'Drama', 'Romance', 'Supernatural']"
+602,57524,Make Heroine ga Oosugiru!,Makeine: Too Many Losing Heroines!,TV,Light novel,12.0,Finished Airing,PG-13 - Teens 13 or older,8.08,169777,598.0,867,322720,3512,summer,2024.0,"['Comedy', 'Romance']"
+603,18661,Kamisama Hajimemashita OVA,Kamisama Kiss OVA,OVA,Manga,2.0,Finished Airing,PG-13 - Teens 13 or older,8.08,76640,596.0,1778,147994,521,,,"['Comedy', 'Romance', 'Supernatural']"
+604,31658,Kuroko no Basket Movie 4: Last Game,Kuroko's Basketball the Movie: Last Game,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.08,207975,597.0,794,345189,1125,,,['Sports']
+605,38081,Girls & Panzer: Saishuushou Part 2,Girls und Panzer das Finale – Part 2,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,8.08,22552,593.0,3774,45097,118,,,[]
+606,23283,Zankyou no Terror,Terror in Resonance,TV,Original,11.0,Finished Airing,R - 17+ (violence & profanity),8.08,666705,601.0,125,1272040,23371,summer,2014.0,"['Mystery', 'Suspense']"
+607,4938,Tsubasa: Shunraiki,Tsubasa RESERVoir CHRoNiCLE: Spring Thunder Chronicle,OVA,Manga,2.0,Finished Airing,R - 17+ (violence & profanity),8.08,31042,599.0,3065,65322,253,,,"['Action', 'Adventure', 'Drama', 'Fantasy', 'Romance']"
+608,12069,Hajime no Ippo: Boxer no Kobushi,Fighting Spirit Special,Special,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.08,36262,594.0,3132,63052,93,,,['Sports']
+609,135,Hikaru no Go,Hikaru no Go,TV,Manga,75.0,Finished Airing,PG-13 - Teens 13 or older,8.08,66638,595.0,1762,149332,2555,fall,2001.0,"['Comedy', 'Drama', 'Supernatural']"
+610,28025,Tsukimonogatari,Tsukimonogatari,TV Special,Light novel,4.0,Finished Airing,R - 17+ (violence & profanity),8.08,251083,600.0,593,442246,948,,,"['Comedy', 'Mystery', 'Supernatural', 'Ecchi']"
+611,62543,"Watashi ga Koibito ni Nareru Wake Nai jan, Muri Muri! (※Muri ja Nakatta!?) (TV Special)",,TV Special,Light novel,5.0,Finished Airing,PG-13 - Teens 13 or older,8.07,13952,619.0,4639,29763,204,,,"['Comedy', 'Girls Love']"
+612,62543,"Watashi ga Koibito ni Nareru Wake Nai jan, Muri Muri! (※Muri ja Nakatta!?) (TV Special)",,TV Special,Light novel,5.0,Finished Airing,PG-13 - Teens 13 or older,8.07,13952,619.0,4639,29763,204,,,"['Comedy', 'Girls Love']"
+613,56653,BanG Dream! Ave Mujica,Ave Mujica: The Die is Cast,TV,Mixed media,13.0,Finished Airing,PG-13 - Teens 13 or older,8.07,14394,605.0,4300,35026,839,winter,2025.0,['Drama']
+614,36369,Ginga Eiyuu Densetsu: Die Neue These - Seiran 1,Legend of the Galactic Heroes: Die Neue These - Stellar War Part 1,Movie,Novel,4.0,Finished Airing,R - 17+ (violence & profanity),8.07,16120,608.0,4384,33648,77,,,"['Drama', 'Sci-Fi']"
+615,31149,Persona 3 the Movie 4: Winter of Rebirth,Persona 3 the Movie: #4 Winter of Rebirth,Movie,Game,1.0,Finished Airing,R - 17+ (violence & profanity),8.07,40965,616.0,2624,84948,865,,,"['Action', 'Supernatural']"
+616,31251,Kidou Senshi Gundam: Tekketsu no Orphans,Mobile Suit Gundam: Iron-Blooded Orphans,TV,Original,25.0,Finished Airing,R - 17+ (violence & profanity),8.07,134931,614.0,1033,271186,3646,fall,2015.0,"['Drama', 'Sci-Fi']"
+617,4722,Skip Beat!,Skip Beat!,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,8.07,146972,617.0,971,285785,5337,fall,2008.0,"['Comedy', 'Drama', 'Romance']"
+618,3927,Kidou Senshi Gundam 00 Second Season,Mobile Suit Gundam 00: Second Season,TV,Original,25.0,Finished Airing,R - 17+ (violence & profanity),8.07,99190,613.0,1660,160962,1416,fall,2008.0,"['Drama', 'Sci-Fi']"
+619,40815,Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen 2nd Season,Ascendance of a Bookworm Season 2,TV,Light novel,12.0,Finished Airing,PG-13 - Teens 13 or older,8.07,146917,610.0,1114,250222,871,spring,2020.0,['Fantasy']
+620,66,Azumanga Daiou The Animation,Azumanga Daioh: The Animation,TV,4-koma manga,26.0,Finished Airing,PG-13 - Teens 13 or older,8.07,181829,603.0,632,421533,9306,spring,2002.0,['Comedy']
+621,3016,Ginga Eiyuu Densetsu: Arata naru Tatakai no Overture,Legend of the Galactic Heroes: Overture to a New War,Movie,Novel,1.0,Finished Airing,PG-13 - Teens 13 or older,8.07,19835,607.0,4032,39743,57,,,"['Action', 'Drama', 'Sci-Fi']"
+622,42429,Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen 3rd Season,Ascendance of a Bookworm Season 3,TV,Light novel,10.0,Finished Airing,PG-13 - Teens 13 or older,8.07,94348,611.0,1432,191464,1012,spring,2022.0,['Fantasy']
+623,39198,Kanata no Astra,Astra Lost in Space,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.07,161173,612.0,805,342697,3445,summer,2019.0,"['Adventure', 'Award Winning', 'Mystery', 'Sci-Fi', 'Suspense']"
+624,3901,Baccano! Specials,Baccano! Specials,Special,Light novel,3.0,Finished Airing,R - 17+ (violence & profanity),8.07,116079,604.0,1472,186441,310,,,"['Action', 'Mystery', 'Supernatural']"
+625,2951,Gintama: Nanigoto mo Saisho ga Kanjin nanode Tashou Senobisuru Kurai ga Choudoyoi,Gintama: Jump Festa 2005 Special,Special,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.07,31588,609.0,3191,60755,75,,,"['Comedy', 'Sci-Fi']"
+626,50796,Kimi wa Houkago Insomnia,Insomniacs After School,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.07,106375,615.0,1028,271437,2483,spring,2023.0,['Romance']
+627,34076,Uchouten Kazoku 2,The Eccentric Family 2,TV,Novel,12.0,Finished Airing,PG-13 - Teens 13 or older,8.07,27444,618.0,2979,69134,315,spring,2017.0,"['Drama', 'Supernatural']"
+628,1471,City Hunter 2,,TV,Manga,63.0,Finished Airing,PG-13 - Teens 13 or older,8.07,12659,606.0,4516,31395,179,spring,1988.0,"['Action', 'Comedy', 'Mystery']"
+629,24833,Ansatsu Kyoushitsu,Assassination Classroom,TV,Manga,22.0,Finished Airing,PG-13 - Teens 13 or older,8.07,1294583,602.0,32,2197261,31355,winter,2015.0,"['Action', 'Comedy']"
+630,59841,Ore dake Level Up na Ken: ReAwakening,Solo Leveling: ReAwakening,Movie,Web manga,1.0,Finished Airing,R - 17+ (violence & profanity),8.06,11827,629.0,3544,50293,227,,,"['Action', 'Adventure', 'Fantasy']"
+631,59828,Shoushimin Series 2nd Season,Shoshimin: How to Become Ordinary Season 2,TV,Novel,12.0,Finished Airing,PG-13 - Teens 13 or older,8.06,23836,634.0,3410,54017,352,spring,2025.0,['Mystery']
+632,56980,Karasu wa Aruji wo Erabanai,Yatagarasu: The Raven Does Not Choose Its Master,TV,Novel,20.0,Finished Airing,PG-13 - Teens 13 or older,8.06,18982,624.0,3209,60066,505,spring,2024.0,"['Drama', 'Fantasy']"
+633,51836,Douluo Dalu II: Jueshi Tangmen,Soul Land 2: The Peerless Tang Clan,ONA,Web novel,156.0,Currently Airing,PG-13 - Teens 13 or older,8.06,1963,620.0,8371,6831,110,,,"['Action', 'Adventure', 'Fantasy']"
+634,53887,Spy x Family Season 2,,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.06,328173,635.0,365,665079,3777,fall,2023.0,"['Action', 'Comedy']"
+635,40080,Quanzhi Gaoshou: Dianfeng Rongyao,The King's Avatar: For the Glory,Movie,Web novel,1.0,Finished Airing,PG-13 - Teens 13 or older,8.06,25836,631.0,3319,56604,142,,,['Action']
+636,3665,Ginga Eiyuu Densetsu Gaiden (1999),Legend of the Galactic Heroes Gaiden (1999),OVA,Novel,28.0,Finished Airing,R - 17+ (violence & profanity),8.06,8275,621.0,5207,22592,28,,,"['Action', 'Drama', 'Sci-Fi']"
+637,22145,Kuroshitsuji: Book of Circus,Black Butler: Book of Circus,TV,Manga,10.0,Finished Airing,R - 17+ (violence & profanity),8.06,231621,627.0,596,441128,3889,summer,2014.0,"['Action', 'Mystery', 'Supernatural']"
+638,44218,Tunshi Xingkong,Swallowed Star,ONA,Web novel,26.0,Finished Airing,PG-13 - Teens 13 or older,8.06,4297,636.0,6577,12437,189,,,"['Action', 'Adventure', 'Fantasy', 'Sci-Fi']"
+639,1486,Kodomo no Omocha (TV),Kodocha,TV,Manga,102.0,Finished Airing,PG-13 - Teens 13 or older,8.06,29624,625.0,2770,77996,1478,spring,1996.0,"['Comedy', 'Drama', 'Romance']"
+640,1257,Saint Seiya: Meiou Hades Juuni Kyuu-hen,Saint Seiya: The Hades Chapter - Sanctuary,OVA,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.06,38012,632.0,3135,63011,413,,,"['Action', 'Adventure', 'Fantasy', 'Sci-Fi']"
+641,851,Kyou kara Ore wa!!,,OVA,Manga,10.0,Finished Airing,R - 17+ (violence & profanity),8.06,12808,628.0,4029,39755,484,,,"['Action', 'Comedy']"
+642,48895,Overlord IV,Overlord IV,TV,Light novel,13.0,Finished Airing,R - 17+ (violence & profanity),8.06,320580,630.0,391,627639,7464,summer,2022.0,"['Action', 'Adventure', 'Fantasy']"
+643,2449,Koukaku Kidoutai: Stand Alone Complex - The Laughing Man,Ghost in the Shell: Stand Alone Complex - The Laughing Man,OVA,Manga,1.0,Finished Airing,R - 17+ (violence & profanity),8.06,16779,626.0,3817,44295,60,,,"['Mystery', 'Sci-Fi', 'Suspense']"
+644,48661,JoJo no Kimyou na Bouken Part 6: Stone Ocean,JoJo's Bizarre Adventure: Stone Ocean,ONA,Manga,12.0,Finished Airing,R - 17+ (violence & profanity),8.06,349223,623.0,414,599845,7396,,,"['Action', 'Adventure']"
+645,10643,Gintama: Dai Hanseikai,,Special,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.06,17448,622.0,3948,41730,51,,,"['Action', 'Comedy']"
+646,32282,Shokugeki no Souma: Ni no Sara,Food Wars! The Second Plate,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,8.06,759777,633.0,138,1201665,3107,summer,2016.0,"['Gourmet', 'Ecchi']"
+647,61339,Jibaku Shounen Hanako-kun 2 Part 2,Toilet-Bound Hanako-kun Season 2 Part 2,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.05,17201,643.0,3425,53590,316,summer,2025.0,['Supernatural']
+648,59229,Enen no Shouboutai: San no Shou Part 2,Fire Force Season 3 Part 2,TV,Manga,13.0,Currently Airing,PG-13 - Teens 13 or older,8.05,16133,640.0,1706,155068,417,winter,2026.0,"['Action', 'Fantasy', 'Sci-Fi']"
+649,56063,NieR:Automata Ver1.1a Part 2,NieR:Automata Ver1.1a (Cour 2),TV,Game,12.0,Finished Airing,R - 17+ (violence & profanity),8.05,37718,648.0,2227,108834,566,summer,2024.0,"['Action', 'Fantasy', 'Sci-Fi']"
+650,54791,Given Movie 2: Hiiragi Mix,given The Movie: Hiiragi Mix,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.05,13489,641.0,3631,48195,240,,,"['Boys Love', 'Drama']"
+651,21419,Meitantei Conan Movie 18: Ijigen no Sniper,Detective Conan Movie 18: Dimensional Sniper,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.05,27080,646.0,3593,48816,47,,,"['Action', 'Mystery']"
+652,6547,Angel Beats!,Angel Beats!,TV,Original,13.0,Finished Airing,PG-13 - Teens 13 or older,8.05,1342582,637.0,34,2190287,50355,spring,2010.0,"['Drama', 'Fantasy']"
+653,35062,Mahoutsukai no Yome,The Ancient Magus' Bride,TV,Manga,24.0,Finished Airing,PG-13 - Teens 13 or older,8.05,423190,644.0,183,1011142,13341,fall,2017.0,"['Drama', 'Fantasy', 'Romance']"
+654,27833,Durarara!!x2 Ketsu,Durarara!! x2 Ketsu,TV,Light novel,12.0,Finished Airing,R - 17+ (violence & profanity),8.05,196276,639.0,673,401001,1090,winter,2016.0,"['Action', 'Mystery', 'Supernatural']"
+655,33486,Boku no Hero Academia 2nd Season,My Hero Academia Season 2,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,8.05,1842423,638.0,16,2713792,16889,spring,2017.0,['Action']
+656,12189,Hyouka,Hyouka,TV,Novel,22.0,Finished Airing,PG-13 - Teens 13 or older,8.05,686407,642.0,100,1470792,28129,spring,2012.0,"['Mystery', 'Slice of Life']"
+657,1367,Meitantei Conan Movie 08: Ginyoku no Magician,Detective Conan Movie 08: Magician of the Silver Sky,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.05,36058,645.0,3147,62466,53,,,"['Adventure', 'Comedy', 'Mystery']"
+658,49320,Meitantei Conan Movie 25: Halloween no Hanayome,Detective Conan Movie 25: The Bride of Halloween,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.05,10154,647.0,5403,20644,98,,,"['Action', 'Mystery']"
+659,50159,Zombieland Saga Movie: Yumeginga Paradise,,Movie,Original,1.0,Finished Airing,R - 17+ (violence & profanity),8.05,826,650.0,4159,37268,104,,,"['Comedy', 'Supernatural']"
+660,51096,Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 2nd Season,Classroom of the Elite II,TV,Light novel,13.0,Finished Airing,PG-13 - Teens 13 or older,8.05,453768,649.0,290,783724,8404,summer,2022.0,"['Drama', 'Suspense']"
+661,51367,JoJo no Kimyou na Bouken Part 6: Stone Ocean Part 2,JoJo's Bizarre Adventure: Stone Ocean Part 2,ONA,Manga,12.0,Finished Airing,R - 17+ (violence & profanity),8.04,212508,657.0,801,343457,1310,,,"['Action', 'Adventure']"
+662,13759,Sakura-sou no Pet na Kanojo,The Pet Girl of Sakurasou,TV,Light novel,24.0,Finished Airing,PG-13 - Teens 13 or older,8.04,742023,665.0,117,1317609,26214,fall,2012.0,"['Drama', 'Romance']"
+663,21557,Omoide no Marnie,When Marnie Was There,Movie,Novel,1.0,Finished Airing,G - All Ages,8.04,182183,662.0,834,332112,2904,,,"['Drama', 'Mystery', 'Suspense']"
+664,25013,Akatsuki no Yona,Yona of the Dawn,TV,Manga,24.0,Finished Airing,PG-13 - Teens 13 or older,8.04,450854,651.0,214,932124,17866,fall,2014.0,"['Adventure', 'Fantasy', 'Romance']"
+665,23317,Kuroshitsuji: Book of Murder,Black Butler: Book of Murder,OVA,Manga,2.0,Finished Airing,R - 17+ (violence & profanity),8.04,133978,660.0,1030,271302,1208,,,"['Action', 'Mystery', 'Supernatural']"
+666,11771,Kuroko no Basket,Kuroko's Basketball,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,8.04,767879,659.0,120,1303979,21713,spring,2012.0,['Sports']
+667,4155,One Piece Film: Strong World,One Piece Film: Strong World,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.04,171965,663.0,1005,277443,483,,,"['Action', 'Adventure', 'Fantasy']"
+668,4224,Toradora!,Toradora!,TV,Light novel,25.0,Finished Airing,PG-13 - Teens 13 or older,8.04,1463750,666.0,26,2351099,58334,fall,2008.0,"['Drama', 'Romance']"
+669,8425,Gosick,,TV,Light novel,24.0,Finished Airing,R - 17+ (violence & profanity),8.04,246851,656.0,412,600419,8934,winter,2011.0,"['Drama', 'Mystery', 'Romance']"
+670,24277,Yowamushi Pedal: Grande Road,,TV,Manga,24.0,Finished Airing,PG-13 - Teens 13 or older,8.04,83539,668.0,1748,150160,517,fall,2014.0,['Sports']
+671,1943,Paprika,Paprika,Movie,Novel,1.0,Finished Airing,R+ - Mild Nudity,8.04,305005,664.0,408,606458,5463,,,"['Avant Garde', 'Award Winning', 'Mystery', 'Sci-Fi', 'Suspense']"
+672,40907,World Trigger 2nd Season,World Trigger 2nd Season,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.04,67789,667.0,1567,174141,860,winter,2021.0,"['Action', 'Sci-Fi']"
+673,781,Meitantei Conan Movie 03: Seikimatsu no Majutsushi,Case Closed Movie 03: The Last Wizard of the Century,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.04,43355,661.0,2891,72249,94,,,"['Adventure', 'Comedy', 'Mystery']"
+674,268,Golden Boy,Golden Boy,OVA,Manga,6.0,Finished Airing,R+ - Mild Nudity,8.04,244073,655.0,568,455438,6687,,,"['Adventure', 'Comedy', 'Ecchi']"
+675,237,Koukyoushihen Eureka Seven,Eureka Seven,TV,Original,50.0,Finished Airing,PG-13 - Teens 13 or older,8.04,188329,658.0,563,458096,9342,spring,2005.0,"['Adventure', 'Drama', 'Romance', 'Sci-Fi']"
+676,227,FLCL,FLCL,OVA,Original,6.0,Finished Airing,PG-13 - Teens 13 or older,8.04,464757,654.0,233,891125,32986,,,"['Avant Garde', 'Comedy', 'Sci-Fi', 'Suspense']"
+677,38668,Dorohedoro,,TV,Manga,12.0,Finished Airing,R - 17+ (violence & profanity),8.04,313614,653.0,393,626791,10158,winter,2020.0,"['Action', 'Comedy', 'Fantasy', 'Horror']"
+678,2025,Darker than Black: Kuro no Keiyakusha,Darker than Black,TV,Original,25.0,Finished Airing,R - 17+ (violence & profanity),8.04,452973,652.0,187,1002276,16986,spring,2007.0,"['Action', 'Mystery']"
+679,55701,Kimetsu no Yaiba: Hashira Geiko-hen,Demon Slayer: Kimetsu no Yaiba Hashira Training Arc,TV,Manga,8.0,Finished Airing,R - 17+ (violence & profanity),8.03,438386,677.0,303,752642,4940,spring,2024.0,"['Action', 'Supernatural']"
+680,53410,Yuru Camp△ Season 3,Laid-Back Camp Season 3,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.03,37820,683.0,2340,101857,570,spring,2024.0,['Slice of Life']
+682,27989,Hibike! Euphonium,Sound! Euphonium,TV,Novel,13.0,Finished Airing,PG-13 - Teens 13 or older,8.03,211121,674.0,502,507808,8154,spring,2015.0,['Drama']
+683,4901,Black Lagoon: Roberta's Blood Trail,Black Lagoon: Roberta's Blood Trail,OVA,Manga,5.0,Finished Airing,R+ - Mild Nudity,8.03,185180,670.0,842,328562,1521,,,['Action']
+684,27821,Fate/stay night: Unlimited Blade Works Prologue,Fate/stay night [Unlimited Blade Works] - Prologue,TV Special,Visual novel,1.0,Finished Airing,PG-13 - Teens 13 or older,8.03,213247,671.0,786,346660,464,,,"['Action', 'Fantasy']"
+685,2034,Lovely★Complex,Lovely Complex,TV,Manga,24.0,Finished Airing,PG-13 - Teens 13 or older,8.03,315700,678.0,377,645912,11060,spring,2007.0,"['Comedy', 'Romance']"
+686,1974,Glass no Kamen (2005),Glass Mask,TV,Manga,51.0,Finished Airing,G - All Ages,8.03,13732,672.0,3787,44885,534,spring,2005.0,"['Drama', 'Romance']"
+687,1506,Meitantei Conan Movie 10: Tantei-tachi no Requiem,Detective Conan Movie 10: The Private Eyes' Requiem,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.03,35198,680.0,3154,62144,58,,,"['Adventure', 'Comedy', 'Mystery']"
+688,1363,Meitantei Conan Movie 04: Hitomi no Naka no Ansatsusha,Case Closed Movie 04: Captured In Her Eyes,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.03,40531,679.0,2984,68745,107,,,"['Adventure', 'Comedy', 'Mystery']"
+689,1559,Shijou Saikyou no Deshi Kenichi,KenIchi: The Mightiest Disciple,TV,Manga,50.0,Finished Airing,PG-13 - Teens 13 or older,8.03,165076,682.0,867,322874,3722,fall,2006.0,"['Action', 'Comedy']"
+690,18679,Kill la Kill,Kill la Kill,TV,Original,24.0,Finished Airing,PG-13 - Teens 13 or older,8.03,1005283,676.0,58,1838249,39259,fall,2013.0,"['Action', 'Comedy', 'Fantasy', 'Ecchi']"
+691,1096,Kidou Keisatsu Patlabor 2 the Movie,Patlabor 2: The Movie,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,8.03,19655,675.0,3734,45884,966,,,"['Award Winning', 'Drama', 'Mystery', 'Sci-Fi']"
+692,889,Black Lagoon,Black Lagoon,TV,Manga,12.0,Finished Airing,R - 17+ (violence & profanity),8.03,532879,669.0,162,1102337,20715,spring,2006.0,['Action']
+693,19815,No Game No Life,"No Game, No Life",TV,Light novel,12.0,Finished Airing,PG-13 - Teens 13 or older,8.03,1618380,681.0,21,2544817,48454,spring,2014.0,"['Comedy', 'Fantasy', 'Ecchi']"
+694,50587,Gridman Universe,,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,8.03,12063,673.0,3993,40588,319,,,['Sci-Fi']
+695,59675,Apocalypse Hotel,Apocalypse Hotel,TV,Original,12.0,Finished Airing,PG-13 - Teens 13 or older,8.02,25499,684.0,2876,73027,426,spring,2025.0,"['Comedy', 'Sci-Fi']"
+696,58913,Hikaru ga Shinda Natsu,The Summer Hikaru Died,TV,Web manga,12.0,Finished Airing,R - 17+ (violence & profanity),8.02,101919,687.0,996,280034,3845,summer,2025.0,"['Horror', 'Mystery', 'Supernatural']"
+697,38993,Karakai Jouzu no Takagi-san 2,Teasing Master Takagi-san 2,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.02,195943,688.0,755,359597,2288,summer,2019.0,"['Comedy', 'Romance']"
+698,33161,Yahari Ore no Seishun Love Comedy wa Machigatteiru. Zoku OVA,My Teen Romantic Comedy SNAFU TOO! OVA,OVA,Light novel,1.0,Finished Airing,PG-13 - Teens 13 or older,8.02,159258,695.0,1023,272353,502,,,"['Comedy', 'Romance']"
+699,9204,Omae Umasou da na,Heart and Yummie,Movie,Picture book,1.0,Finished Airing,G - All Ages,8.02,9452,691.0,5181,22868,200,,,"['Action', 'Adventure', 'Fantasy']"
+700,2164,Dennou Coil,Den-noh Coil,TV,Original,26.0,Finished Airing,G - All Ages,8.02,45983,685.0,1676,158660,1691,spring,2007.0,"['Adventure', 'Award Winning', 'Drama', 'Mystery', 'Sci-Fi']"
+701,4918,xxxHOLiC Shunmuki,,OVA,Manga,2.0,Finished Airing,PG-13 - Teens 13 or older,8.02,36123,694.0,2812,75789,117,,,"['Comedy', 'Drama', 'Mystery', 'Supernatural']"
+702,34822,Tsuki ga Kirei,Tsukigakirei,TV,Original,12.0,Finished Airing,PG-13 - Teens 13 or older,8.02,275571,693.0,420,592791,8164,spring,2017.0,['Romance']
+703,589,Ginga Nagareboshi Gin,Silver Fang,TV,Manga,21.0,Finished Airing,PG-13 - Teens 13 or older,8.02,12704,686.0,4618,30026,876,spring,1986.0,"['Action', 'Adventure', 'Drama']"
+704,49782,Shadows House 2nd Season,Shadows House 2nd Season,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.02,58576,692.0,1864,139113,725,summer,2022.0,"['Fantasy', 'Mystery']"
+705,20,Naruto,Naruto,TV,Manga,220.0,Finished Airing,PG-13 - Teens 13 or older,8.02,2125982,690.0,9,3092036,85933,fall,2002.0,"['Action', 'Adventure', 'Fantasy']"
+706,41402,Mairimashita! Iruma-kun 2nd Season,Welcome to Demon School! Iruma-kun Season 2,TV,Manga,21.0,Finished Airing,PG-13 - Teens 13 or older,8.02,184621,689.0,741,368252,2490,spring,2021.0,"['Comedy', 'Fantasy']"
+707,60570,Ling Long 2nd Season,Ling Cage 2,ONA,Original,12.0,Finished Airing,R - 17+ (violence & profanity),8.01,532,703.0,13622,1478,29,,,"['Action', 'Sci-Fi']"
+708,52107,Mononoke Movie 1: Karakasa,Mononoke the Movie: Phantom in the Rain,Movie,Original,1.0,Finished Airing,R - 17+ (violence & profanity),8.01,13548,705.0,3597,48783,391,,,"['Horror', 'Mystery', 'Supernatural', 'Suspense']"
+709,82,Kidou Senshi Gundam 0080: Pocket no Naka no Sensou,Mobile Suit Gundam 0080: War in the Pocket,OVA,Original,6.0,Finished Airing,PG-13 - Teens 13 or older,8.01,38601,699.0,2957,69804,1216,,,"['Drama', 'Sci-Fi']"
+710,72,Full Metal Panic? Fumoffu,Full Metal Panic? Fumoffu,TV,Light novel,12.0,Finished Airing,PG-13 - Teens 13 or older,8.01,181135,697.0,904,310403,3016,summer,2003.0,"['Action', 'Comedy']"
+711,6045,Kimi ni Todoke,Kimi ni Todoke: From Me to You,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,8.01,517765,700.0,170,1063003,15430,fall,2009.0,"['Drama', 'Romance']"
+712,42640,Wan Sheng Jie 2,All Saints Street 2,ONA,Web manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.01,8039,710.0,6011,15580,63,,,"['Comedy', 'Fantasy']"
+713,2004,Hanada Shounen-shi,,TV,Manga,25.0,Finished Airing,R+ - Mild Nudity,8.01,5355,697.0,5606,18690,181,fall,2002.0,"['Comedy', 'Drama', 'Supernatural']"
+714,44235,Pui Pui Molcar,,TV,Other,12.0,Finished Airing,G - All Ages,8.01,11431,706.0,5518,19442,313,winter,2021.0,['Comedy']
+715,5681,Summer Wars,Summer Wars,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,8.01,306410,708.0,457,547864,4126,,,"['Award Winning', 'Comedy', 'Sci-Fi']"
+716,44931,Tonikaku Kawaii: SNS,Tonikawa: Over The Moon For You - SNS,OVA,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,8.01,95485,709.0,1530,178136,800,,,"['Comedy', 'Romance']"
+717,49430,Mignon,,ONA,Original,12.0,Finished Airing,R+ - Mild Nudity,8.01,14644,703.0,4230,36133,539,,,"['Boys Love', 'Drama']"
+718,49587,Wan Sheng Jie 3,All Saints Street 3,ONA,Web manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.01,5131,711.0,6989,10703,39,,,"['Comedy', 'Fantasy']"
+719,535,Slayers Next,Slayers Next,TV,Light novel,26.0,Finished Airing,PG-13 - Teens 13 or older,8.01,39774,707.0,2814,75727,878,spring,1996.0,"['Action', 'Adventure', 'Comedy', 'Fantasy']"
+720,34626,Kono Subarashii Sekai ni Shukufuku wo! 2: Kono Subarashii Geijutsu ni Shukufuku wo!,KonoSuba: God's Blessing on This Wonderful World! 2 - God's Blessing on This Wonderful Art!,OVA,Light novel,1.0,Finished Airing,PG-13 - Teens 13 or older,8.01,244999,701.0,664,405222,760,,,"['Adventure', 'Comedy', 'Fantasy']"
+721,153,Juuni Kokuki,The Twelve Kingdoms,TV,Novel,45.0,Finished Airing,PG-13 - Teens 13 or older,8.01,49296,699.0,1585,171527,2651,spring,2002.0,"['Action', 'Adventure', 'Fantasy']"
+722,23777,Shingeki no Kyojin Movie 2: Jiyuu no Tsubasa,Attack on Titan: Wings of Freedom,Movie,Manga,1.0,Finished Airing,R - 17+ (violence & profanity),8.01,62563,706.0,1712,154632,323,,,"['Action', 'Drama', 'Suspense']"
+723,59226,Ao no Exorcist: Yosuga-hen,Blue Exorcist: The Blue Night Saga,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.0,30419,713.0,2648,83665,274,winter,2025.0,"['Action', 'Supernatural']"
+724,59001,Cheng He Titong,How Dare You!?,ONA,Web novel,24.0,Finished Airing,PG-13 - Teens 13 or older,8.0,12801,717.0,5858,16657,56,,,"['Comedy', 'Romance']"
+725,37870,BanG Dream! 3rd Season,,TV,Mixed media,13.0,Finished Airing,PG-13 - Teens 13 or older,8.0,20274,715.0,3861,43599,592,winter,2020.0,[]
+726,9963,Meitantei Conan Movie 15: Chinmoku no Quarter,Detective Conan Movie 15: Quarter of Silence,Movie,Manga,1.0,Finished Airing,G - All Ages,8.0,30676,723.0,3429,53498,59,,,"['Adventure', 'Comedy', 'Mystery']"
+727,27663,Baby Steps 2nd Season,,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,8.0,56864,715.0,2426,96007,307,spring,2015.0,['Sports']
+728,6421,Fullmetal Alchemist: Brotherhood Specials,Fullmetal Alchemist: Brotherhood OVA Collection,Special,Manga,4.0,Finished Airing,PG-13 - Teens 13 or older,8.0,79046,720.0,1612,168427,212,,,"['Action', 'Adventure', 'Drama', 'Fantasy']"
+729,6211,Tokyo Magnitude 8.0,Tokyo Magnitude 8.0,TV,Original,11.0,Finished Airing,PG-13 - Teens 13 or older,8.0,130857,726.0,894,313252,1815,summer,2009.0,"['Award Winning', 'Drama']"
+730,3783,Kara no Kyoukai Movie 3: Tsuukaku Zanryuu,The Garden of Sinners Chapter 3: Remaining Sense of Pain,Movie,Light novel,1.0,Finished Airing,R+ - Mild Nudity,8.0,146496,721.0,1162,241974,705,,,"['Action', 'Drama', 'Fantasy', 'Mystery', 'Suspense']"
+731,41781,BanG Dream! Movie: Episode of Roselia - II: Song I Am.,,Movie,Mixed media,1.0,Finished Airing,PG-13 - Teens 13 or older,8.0,5664,716.0,6558,12538,78,,,[]
+732,2759,Evangelion Movie 1: Jo,Evangelion: 1.0 You Are (Not) Alone,Movie,Original,1.0,Finished Airing,R+ - Mild Nudity,8.0,378059,719.0,404,614062,2080,,,"['Award Winning', 'Drama', 'Sci-Fi', 'Suspense']"
+733,42923,SK∞,SK8 the Infinity,TV,Original,12.0,Finished Airing,PG-13 - Teens 13 or older,8.0,318527,724.0,394,626575,13813,winter,2021.0,['Sports']
+734,39783,5-toubun no Hanayome ∬,The Quintessential Quintuplets 2,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,8.0,491335,712.0,280,804597,11829,winter,2021.0,"['Comedy', 'Romance']"
+735,1482,D.Gray-man,D.Gray-man,TV,Manga,103.0,Finished Airing,PG-13 - Teens 13 or older,8.0,296580,718.0,318,728507,13905,fall,2006.0,"['Action', 'Adventure', 'Fantasy']"
+736,14513,Magi: The Labyrinth of Magic,Magi: The Labyrinth of Magic,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,8.0,582562,722.0,157,1115788,9586,fall,2012.0,"['Action', 'Adventure', 'Fantasy']"
+737,16049,Toaru Kagaku no Railgun S,A Certain Scientific Railgun S,TV,Manga,24.0,Finished Airing,R - 17+ (violence & profanity),8.0,216174,725.0,650,412179,3818,spring,2013.0,"['Action', 'Fantasy', 'Sci-Fi']"
+738,14813,Yahari Ore no Seishun Love Comedy wa Machigatteiru.,My Teen Romantic Comedy SNAFU,TV,Light novel,13.0,Finished Airing,PG-13 - Teens 13 or older,8.0,916906,727.0,86,1555587,30569,spring,2013.0,"['Comedy', 'Romance']"
+739,59791,Ruri no Houseki,Ruri Rocks,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,7.99,27854,733.0,2647,83676,423,summer,2025.0,['Slice of Life']
+740,81,Kidou Senshi Gundam: Dai 08 MS Shoutai,Mobile Suit Gundam: The 08th MS Team,OVA,Original,12.0,Finished Airing,PG-13 - Teens 13 or older,7.99,51393,732.0,2468,93611,1210,,,"['Drama', 'Romance', 'Sci-Fi']"
+741,35382,Yuri!!! on Ice: Yuri Plisetsky GPF in Barcelona EX - Welcome to The Madness,"Yuri!!! On ICE: Yuri Plisetsky GPF in Barcelona EX ""Welcome to The Madness""",Special,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,7.99,39126,738.0,2508,91549,297,,,['Sports']
+742,6171,Saint Seiya: The Lost Canvas - Meiou Shinwa,Saint Seiya: The Lost Canvas,OVA,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,7.99,63622,734.0,2143,116121,1051,,,"['Action', 'Adventure', 'Fantasy']"
+743,2167,Clannad,Clannad,TV,Visual novel,23.0,Finished Airing,PG-13 - Teens 13 or older,7.99,793528,729.0,95,1501331,28590,fall,2007.0,"['Drama', 'Romance']"
+744,1914,Saiunkoku Monogatari 2nd Season,Tales of Saiunkoku,TV,Light novel,39.0,Finished Airing,PG-13 - Teens 13 or older,7.99,18910,735.0,3771,45239,206,spring,2007.0,"['Adventure', 'Fantasy', 'Romance']"
+745,5365,Tsumiki no Ie,La Maison en Petits Cubes,Movie,Original,1.0,Finished Airing,G - All Ages,7.99,55599,737.0,2356,101332,479,,,"['Award Winning', 'Drama']"
+746,1065,Touch,,TV,Manga,101.0,Finished Airing,PG-13 - Teens 13 or older,7.99,11767,736.0,4028,39837,613,spring,1985.0,"['Drama', 'Romance', 'Sports']"
+747,387,Haibane Renmei,Haibane Renmei,TV,Other,13.0,Finished Airing,PG-13 - Teens 13 or older,7.99,114211,730.0,835,331800,9118,fall,2002.0,"['Drama', 'Fantasy', 'Mystery']"
+748,7054,Kaichou wa Maid-sama!,Maid Sama!,TV,Manga,26.0,Finished Airing,PG-13 - Teens 13 or older,7.99,772666,731.0,113,1332198,23735,spring,2010.0,"['Comedy', 'Romance']"
+749,269,Bleach,Bleach,TV,Manga,366.0,Finished Airing,PG-13 - Teens 13 or older,7.99,1249818,728.0,35,2185185,82947,fall,2004.0,"['Action', 'Adventure', 'Supernatural']"
+750,59145,Ranma ½ (2024),Ranma ½ (2024),TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,7.98,82131,752.0,1634,164476,1247,fall,2024.0,"['Action', 'Comedy', 'Romance', 'Ecchi']"
+752,36456,Boku no Hero Academia 3rd Season,My Hero Academia Season 3,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,7.98,1549265,742.0,25,2364131,12457,spring,2018.0,['Action']
+753,16706,Kami nomi zo Shiru Sekai: Megami-hen,The World God Only Knows: Goddesses,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,7.98,202862,748.0,745,365594,2132,summer,2013.0,"['Comedy', 'Romance', 'Supernatural']"
+754,14807,Kara no Kyoukai Movie: Mirai Fukuin,The Garden of Sinners: Future Gospel,Movie,Light novel,1.0,Finished Airing,R - 17+ (violence & profanity),7.98,57643,749.0,2019,125436,285,,,"['Drama', 'Mystery', 'Supernatural']"
+755,42250,Bungou Stray Dogs Wan!,Bungo Stray Dogs Wan!,TV,Web manga,12.0,Finished Airing,PG-13 - Teens 13 or older,7.98,57450,743.0,1923,133998,1181,winter,2021.0,['Comedy']
+756,40174,Zombieland Saga Revenge,Zombie Land Saga Revenge,TV,Original,12.0,Finished Airing,R - 17+ (violence & profanity),7.98,96431,754.0,1183,236602,1622,spring,2021.0,"['Comedy', 'Supernatural']"
+757,4789,ef: A Tale of Melodies.,ef - a tale of melodies.,TV,Visual novel,12.0,Finished Airing,PG-13 - Teens 13 or older,7.98,69749,745.0,1595,170548,1713,fall,2008.0,"['Drama', 'Mystery', 'Romance', 'Supernatural']"
+758,48411,Aria the Benedizione,,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,7.98,4283,739.0,6747,11683,29,,,"['Sci-Fi', 'Slice of Life']"
+759,3167,Eve no Jikan,Time of Eve,ONA,Original,6.0,Finished Airing,PG-13 - Teens 13 or older,7.98,81930,746.0,1408,195386,1254,,,"['Sci-Fi', 'Slice of Life']"
+760,48585,Black Clover: Mahou Tei no Ken,Black Clover: Sword of the Wizard King,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,7.98,119869,741.0,1050,265769,2792,,,"['Action', 'Comedy', 'Fantasy']"
+761,2563,Aria the OVA: Arietta,Aria the OVA: Arietta,OVA,Manga,1.0,Finished Airing,G - All Ages,7.98,18747,740.0,3939,41893,81,,,"['Sci-Fi', 'Slice of Life']"
+762,543,Vampire Hunter D (2000),Vampire Hunter D: Bloodlust,Movie,Light novel,1.0,Finished Airing,R - 17+ (violence & profanity),7.98,114533,753.0,1161,242109,3370,,,"['Action', 'Drama', 'Fantasy', 'Horror', 'Romance', 'Sci-Fi']"
+763,223,Dragon Ball,Dragon Ball,TV,Manga,153.0,Finished Airing,PG-13 - Teens 13 or older,7.98,721671,744.0,151,1131958,17845,winter,1986.0,"['Action', 'Adventure', 'Comedy', 'Fantasy']"
+764,50631,"Komi-san wa, Comyushou desu. 2nd Season",Komi Can't Communicate Season 2,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,7.98,278937,751.0,452,551762,4004,spring,2022.0,['Comedy']
+765,9656,Kimi ni Todoke 2nd Season,Kimi ni Todoke: From Me to You Season 2,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,7.98,316855,750.0,453,551477,1913,winter,2011.0,"['Drama', 'Romance']"
+766,16,Hachimitsu to Clover,Honey and Clover,TV,Manga,24.0,Finished Airing,PG-13 - Teens 13 or older,7.98,86844,747.0,978,284155,4197,spring,2005.0,"['Comedy', 'Drama', 'Romance']"
+767,59939,Tunshi Xingkong Movie: Xueluo Dalu,Swallowed Star: Blood Luo Continent,ONA,Novel,1.0,Finished Airing,PG-13 - Teens 13 or older,7.97,778,766.0,12600,2019,8,,,"['Action', 'Adventure', 'Fantasy', 'Sci-Fi']"
+768,58143,Aishang Ta de Liyou Extra,The Girl Downstairs Extra,ONA,Web manga,1.0,Finished Airing,PG-13 - Teens 13 or older,7.97,4125,756.0,7279,9723,35,,,['Romance']
+769,53499,Aikatsu! 10th Story: Mirai e no Starway (2023),,Movie,Original,1.0,Finished Airing,PG - Children,7.97,847,755.0,11141,3036,32,,,[]
+770,36702,Shingeki no Kyojin Season 2 Movie: Kakusei no Houkou,Attack on Titan: The Roar of Awakening,Movie,Manga,1.0,Finished Airing,R - 17+ (violence & profanity),7.97,27755,764.0,2646,83747,104,,,"['Action', 'Drama', 'Suspense']"
+771,39468,Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen,Ascendance of a Bookworm,TV,Light novel,14.0,Finished Airing,PG-13 - Teens 13 or older,7.97,187058,759.0,750,363812,3376,fall,2019.0,['Fantasy']
+772,34376,Yuuki Yuuna wa Yuusha de Aru: Washio Sumi no Shou 3 - Yakusoku,,Movie,Light novel,1.0,Finished Airing,PG-13 - Teens 13 or older,7.97,6226,769.0,5873,16574,43,,,['Drama']
+773,23199,Durarara!!x2 Shou,Durarara!! x2 Shou,TV,Light novel,12.0,Finished Airing,R - 17+ (violence & profanity),7.97,262203,758.0,496,511449,1011,winter,2015.0,"['Action', 'Mystery', 'Supernatural']"
+774,31173,Akagami no Shirayuki-hime 2nd Season,Snow White with the Red Hair 2,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,7.97,214745,757.0,694,387857,1797,winter,2016.0,"['Drama', 'Romance']"
+775,36963,IDOLiSH7 Vibrato,,ONA,Game,8.0,Finished Airing,PG-13 - Teens 13 or older,7.97,6974,760.0,5697,17886,104,,,['Drama']
+776,1023,Wolf's Rain OVA,Wolf's Rain OVA,OVA,Original,4.0,Finished Airing,PG-13 - Teens 13 or older,7.97,37670,767.0,2797,76465,417,,,"['Action', 'Adventure', 'Drama', 'Fantasy']"
+777,861,xxxHOLiC,xxxHOLiC,TV,Manga,24.0,Finished Airing,PG-13 - Teens 13 or older,7.97,127728,768.0,790,346161,4862,spring,2006.0,"['Comedy', 'Drama', 'Mystery', 'Supernatural']"
+778,846,School Rumble Ni Gakki,School Rumble: 2nd Semester,TV,Manga,26.0,Finished Airing,PG-13 - Teens 13 or older,7.97,95565,763.0,1586,171476,827,spring,2006.0,"['Comedy', 'Romance']"
+779,2448,Koukaku Kidoutai: Stand Alone Complex 2nd GIG - Individual Eleven,Ghost in the Shell: Stand Alone Complex 2nd GIG - Individual Eleven,OVA,Manga,1.0,Finished Airing,R - 17+ (violence & profanity),7.97,11770,761.0,4435,32637,46,,,['Sci-Fi']
+780,50593,"Natsu e no Tunnel, Sayonara no Deguchi","The Tunnel to Summer, the Exit of Goodbyes",Movie,Light novel,1.0,Finished Airing,PG-13 - Teens 13 or older,7.97,100218,762.0,1129,246394,2665,,,"['Drama', 'Mystery', 'Romance', 'Supernatural']"
+781,35788,Shokugeki no Souma: San no Sara,Food Wars! The Third Plate,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,7.97,628394,765.0,175,1036428,2653,fall,2017.0,"['Gourmet', 'Ecchi']"
+783,34440,Code Geass: Hangyaku no Lelouch III - Oudou,Code Geass: Lelouch of the Rebellion III - Glorification,Movie,Original,1.0,Finished Airing,R - 17+ (violence & profanity),7.96,40033,771.0,2308,103926,160,,,['Sci-Fi']
+784,9996,Hyouge Mono,,TV,Manga,39.0,Finished Airing,R - 17+ (violence & profanity),7.96,5477,778.0,4480,31855,342,spring,2011.0,[]
+785,27831,Durarara!!x2 Ten,Durarara!! x2 Ten,TV,Light novel,12.0,Finished Airing,R - 17+ (violence & profanity),7.96,212744,773.0,637,419035,769,summer,2015.0,"['Action', 'Mystery', 'Supernatural']"
+786,30015,ReLIFE,ReLIFE,TV,Web manga,13.0,Finished Airing,PG-13 - Teens 13 or older,7.96,629142,782.0,151,1131750,10763,summer,2016.0,"['Drama', 'Romance']"
+787,33970,Girls & Panzer: Saishuushou Part 1,Girls und Panzer das Finale – Part 1,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,7.96,28051,776.0,3276,57843,148,,,[]
+788,41611,Wan Sheng Jie,All Saints Street,ONA,Web manga,12.0,Finished Airing,PG-13 - Teens 13 or older,7.96,12539,784.0,4431,32788,510,,,"['Comedy', 'Fantasy']"
+789,2890,Gake no Ue no Ponyo,Ponyo,Movie,Original,1.0,Finished Airing,G - All Ages,7.96,428223,775.0,375,648374,5048,,,"['Adventure', 'Award Winning', 'Fantasy']"
+790,2761,Densetsu Kyojin Ideon: Hatsudou-hen,The Ideon: Be Invoked,Movie,Original,1.0,Finished Airing,R+ - Mild Nudity,7.96,4718,772.0,6416,13170,264,,,"['Drama', 'Sci-Fi']"
+791,40716,Kakushigoto,Kakushigoto,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,7.96,148490,779.0,770,352296,2149,spring,2020.0,['Comedy']
+792,32615,Youjo Senki,Saga of Tanya the Evil,TV,Light novel,12.0,Finished Airing,R - 17+ (violence & profanity),7.96,557020,785.0,177,1032214,13649,winter,2017.0,"['Action', 'Fantasy']"
+793,4672,Koukaku Kidoutai 2.0,Ghost in the Shell 2.0,Movie,Manga,1.0,Finished Airing,R+ - Mild Nudity,7.96,40949,780.0,2474,93421,242,,,"['Mystery', 'Sci-Fi', 'Suspense']"
+794,996,Bishoujo Senshi Sailor Moon: Sailor Stars,Sailor Moon Sailor Stars,TV,Manga,34.0,Finished Airing,PG-13 - Teens 13 or older,7.96,60772,770.0,2065,122025,1289,spring,1996.0,"['Adventure', 'Comedy', 'Drama', 'Romance']"
+795,967,Hokuto no Ken,Fist of the North Star,TV,Manga,109.0,Finished Airing,R+ - Mild Nudity,7.96,47966,777.0,1830,142428,2433,fall,1984.0,"['Action', 'Drama', 'Sci-Fi']"
+796,416,Kurenai no Buta,Porco Rosso,Movie,Manga,1.0,Finished Airing,G - All Ages,7.96,179301,781.0,975,285084,2494,,,"['Action', 'Adventure', 'Award Winning', 'Comedy', 'Drama', 'Romance']"
+797,401,Rurouni Kenshin: Meiji Kenkaku Romantan - Seisou-hen,Samurai X: Reflection,OVA,Manga,2.0,Finished Airing,R - 17+ (violence & profanity),7.96,48452,783.0,2535,89443,388,,,"['Drama', 'Romance']"
+798,50207,Fanren Xiu Xian Zhuan 2nd Season,A Record Of Mortal's Journey To Immortality 2nd Season,ONA,Web novel,51.0,Finished Airing,PG-13 - Teens 13 or older,7.96,2122,774.0,9354,5177,37,,,"['Action', 'Adventure', 'Fantasy']"
+799,60726,My Melody & Kuromi,,ONA,Other,12.0,Finished Airing,PG - Children,7.95,2768,795.0,8407,6785,50,,,['Fantasy']
+800,58509,Zhu Xian 2nd Season,Jade Dynasty 2nd Season,ONA,Web novel,26.0,Finished Airing,PG-13 - Teens 13 or older,7.95,1228,797.0,10815,3323,27,,,"['Action', 'Adventure', 'Fantasy']"
+801,54118,IDOLiSH7 Movie: LIVE 4bit - BEYOND THE PERiOD,,Movie,Game,2.0,Finished Airing,PG-13 - Teens 13 or older,7.95,1105,788.0,9858,4434,35,,,[]
+802,7720,Ookiku Furikabutte: Natsu no Taikai-hen,Big Windup! 2,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,7.95,24248,796.0,3658,47598,191,spring,2010.0,['Sports']
+803,77,Mahou Shoujo Lyrical Nanoha A's,Magical Girl Lyrical Nanoha A's,TV,Original,13.0,Finished Airing,PG-13 - Teens 13 or older,7.95,35526,792.0,2971,69374,1022,fall,2005.0,"['Action', 'Comedy', 'Drama']"
+804,5029,Major Movie: Yuujou no Winning Shot,,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,7.95,12291,793.0,5223,22427,23,,,['Sports']
+805,33221,Kidou Senshi Gundam Thunderbolt: December Sky,Mobile Suit Gundam Thunderbolt: December Sky,Movie,Manga,1.0,Finished Airing,R - 17+ (violence & profanity),7.95,15605,790.0,4714,28601,216,,,"['Drama', 'Sci-Fi']"
+806,31973,Kidou Senshi Gundam Thunderbolt,Mobile Suit Gundam Thunderbolt,ONA,Manga,4.0,Finished Airing,R - 17+ (violence & profanity),7.95,31598,789.0,3099,64276,470,,,"['Drama', 'Sci-Fi']"
+807,40397,Maoujou de Oyasumi,Sleepy Princess in the Demon Castle,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,7.95,112399,794.0,1130,246474,2551,fall,2020.0,"['Comedy', 'Fantasy']"
+808,38422,High Score Girl: Extra Stage,Hi Score Girl: Extra Stage,OVA,Manga,3.0,Finished Airing,PG-13 - Teens 13 or older,7.95,50653,787.0,2692,81654,175,,,"['Comedy', 'Romance']"
+809,2618,Takarajima,Treasure Island,TV,Novel,26.0,Finished Airing,PG-13 - Teens 13 or older,7.95,8146,797.0,5011,24817,323,fall,1978.0,"['Adventure', 'Drama', 'Mystery']"
+810,7465,Eve no Jikan (Movie),Time of Eve,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,7.95,58270,786.0,1959,130691,595,,,"['Sci-Fi', 'Slice of Life']"
+811,2076,Kindaichi Shounen no Jikenbo,The File of Young Kindaichi,TV,Manga,148.0,Finished Airing,R - 17+ (violence & profanity),7.95,8821,791.0,4222,36271,279,spring,1997.0,['Mystery']
+812,59497,Rising Impact Season 2,,ONA,Manga,14.0,Finished Airing,PG-13 - Teens 13 or older,7.94,9007,815.0,6125,14800,52,,,['Sports']
+813,59077,Benghuai: Xing Qiong Tiedao - Gelamo de Yujin,Honkai: Star Rail - The Embers of Glamoth,ONA,Game,1.0,Finished Airing,PG-13 - Teens 13 or older,7.94,1599,800.0,10820,3317,6,,,"['Action', 'Fantasy', 'Sci-Fi']"
+814,56609,Kizumonogatari: Koyomi Vamp,,Movie,Light novel,1.0,Finished Airing,R - 17+ (violence & profanity),7.94,3754,809.0,5266,21976,108,,,"['Action', 'Mystery', 'Supernatural']"
+815,53924,Jibaku Shounen Hanako-kun 2,Toilet-Bound Hanako-kun Season 2,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,7.94,29585,807.0,2389,98394,687,winter,2025.0,['Supernatural']
+816,51180,Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 3rd Season,Classroom of the Elite III,TV,Light novel,13.0,Finished Airing,PG-13 - Teens 13 or older,7.94,264616,822.0,490,515679,4491,winter,2024.0,"['Drama', 'Suspense']"
+817,7222,Macross F Movie 2: Sayonara no Tsubasa,Macross Frontier: The Wings of Farewell,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,7.94,14769,812.0,4629,29888,141,,,"['Award Winning', 'Romance', 'Sci-Fi']"
+818,11239,Hidamari Sketch x Honeycomb,,TV,4-koma manga,12.0,Finished Airing,PG-13 - Teens 13 or older,7.94,11616,804.0,4795,27602,184,fall,2012.0,['Slice of Life']
+819,38349,Wotaku ni Koi wa Muzukashii OVA,Wotakoi: Love is Hard for Otaku OVA,OVA,Web manga,3.0,Finished Airing,PG-13 - Teens 13 or older,7.94,116382,819.0,1209,231904,523,,,['Romance']
+820,25879,Working!!!,Wagnaria!!3,TV,4-koma manga,13.0,Finished Airing,PG-13 - Teens 13 or older,7.94,134265,818.0,1063,263116,960,summer,2015.0,"['Comedy', 'Romance']"
+821,5678,Kobato.,Kobato.,TV,Manga,24.0,Finished Airing,PG-13 - Teens 13 or older,7.94,64295,809.0,1545,176720,1595,fall,2009.0,"['Drama', 'Romance', 'Supernatural']"
+822,39570,High Score Girl II,Hi Score Girl II,TV,Manga,9.0,Finished Airing,PG-13 - Teens 13 or older,7.94,88276,806.0,1745,150417,889,fall,2019.0,"['Comedy', 'Romance']"
+823,41923,Yi Nian Yong Heng,A Will Eternal,ONA,Web novel,52.0,Finished Airing,PG-13 - Teens 13 or older,7.94,6131,822.0,5176,22884,240,,,"['Action', 'Adventure', 'Comedy', 'Fantasy']"
+824,17549,Non Non Biyori,Non Non Biyori,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,7.94,185061,813.0,575,452980,6529,fall,2013.0,['Slice of Life']
+825,42916,Sword Art Online: Progressive Movie - Hoshi Naki Yoru no Aria,Sword Art Online the Movie: Progressive - Aria of a Starless Night,Movie,Light novel,1.0,Finished Airing,PG-13 - Teens 13 or older,7.94,116133,817.0,977,284536,2159,,,"['Action', 'Adventure', 'Fantasy']"
+826,38080,Kono Oto Tomare!,Kono Oto Tomare!: Sounds of Life,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,7.94,136624,811.0,784,348044,2781,spring,2019.0,['Drama']
+827,1530,Kanon (2006),Kanon,TV,Visual novel,24.0,Finished Airing,PG-13 - Teens 13 or older,7.94,142447,808.0,955,289598,4519,fall,2006.0,"['Drama', 'Romance', 'Supernatural']"
+828,4772,Aria the Origination: Sono Choppiri Himitsu no Basho ni...,Aria the Origination Episode 5.5: That Little Secret Place…,Special,Manga,1.0,Finished Airing,G - All Ages,7.94,10511,799.0,5121,23530,29,,,['Slice of Life']
+829,4053,Tennis no Oujisama: Zenkoku Taikai-hen - Final,The Prince of Tennis: The National Tournament Finals,OVA,Manga,7.0,Finished Airing,PG-13 - Teens 13 or older,7.94,20731,818.0,4067,39076,52,,,['Sports']
+830,20507,Noragami,Noragami,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,7.94,1339869,814.0,27,2303511,34550,winter,2014.0,"['Action', 'Supernatural']"
+831,2450,Crayon Shin-chan Movie 09: Arashi wo Yobu Mouretsu! Otona Teikoku no Gyakushuu,Crayon Shin-chan: The Storm Called - The Adult Empire Strikes Back,Movie,Manga,1.0,Finished Airing,G - All Ages,7.94,7089,801.0,6346,13526,131,,,"['Comedy', 'Sci-Fi']"
+832,38084,Fate/Grand Order: Zettai Majuu Sensen Babylonia,Fate/Grand Order: Absolute Demonic Front - Babylonia,TV,Game,21.0,Finished Airing,PG-13 - Teens 13 or older,7.94,147139,803.0,903,310678,2654,fall,2019.0,"['Action', 'Fantasy']"
+833,50346,Yofukashi no Uta,Call of the Night,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,7.94,345901,821.0,301,758178,10395,summer,2022.0,"['Romance', 'Supernatural']"
+834,122,Full Moon wo Sagashite,Looking for the Full Moon,TV,Manga,52.0,Finished Airing,PG-13 - Teens 13 or older,7.94,50058,804.0,2129,117575,1918,spring,2002.0,"['Comedy', 'Drama', 'Romance', 'Supernatural']"
+835,37150,Douluo Dalu,Soul Land,ONA,Novel,26.0,Finished Airing,PG-13 - Teens 13 or older,7.94,13548,802.0,4367,33972,626,,,"['Action', 'Adventure', 'Fantasy', 'Romance']"
+836,58517,Uma Musume: Pretty Derby - Road to the Top (Movie),Umamusume: Pretty Derby - Road to the Top (Movie),Movie,Game,1.0,Finished Airing,PG-13 - Teens 13 or older,7.93,9244,831.0,5770,17373,62,,,['Sports']
+837,54915,5-toubun no Hanayome∽,The Quintessential Quintuplets~,TV Special,Manga,2.0,Finished Airing,PG-13 - Teens 13 or older,7.93,37263,823.0,2460,93905,593,,,"['Comedy', 'Romance']"
+838,12477,Sakasama no Patema,Patema Inverted,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,7.93,144314,827.0,873,319567,1512,,,"['Adventure', 'Award Winning', 'Sci-Fi']"
+839,16067,Nagi no Asu kara,A Lull in the Sea,TV,Original,26.0,Finished Airing,PG-13 - Teens 13 or older,7.93,267903,826.0,385,634986,9562,fall,2013.0,"['Drama', 'Fantasy', 'Romance']"
+840,1089,Macross: Do You Remember Love?,Super Dimension Fortress Macross: Do You Remember Love?,Movie,Original,1.0,Finished Airing,R+ - Mild Nudity,7.93,25038,825.0,3420,53749,803,,,"['Romance', 'Sci-Fi']"
+841,658,Touhai Densetsu Akagi: Yami ni Maiorita Tensai,Akagi,TV,Manga,26.0,Finished Airing,R - 17+ (violence & profanity),7.93,48407,830.0,2175,113569,1447,fall,2005.0,['Suspense']
+842,2154,Tekkon Kinkreet,Tekkonkinkreet,Movie,Manga,1.0,Finished Airing,R - 17+ (violence & profanity),7.93,47731,829.0,2049,123222,1574,,,"['Action', 'Adventure', 'Award Winning', 'Supernatural', 'Suspense']"
+843,39565,Boku no Hero Academia the Movie 2: Heroes:Rising,My Hero Academia: Heroes Rising,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,7.93,367406,824.0,392,627242,1850,,,['Action']
+844,36949,Shokugeki no Souma: San no Sara - Tootsuki Ressha-hen,Food Wars! The Third Plate: Totsuki Train Arc,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,7.93,457595,828.0,297,770303,1426,spring,2018.0,"['Gourmet', 'Ecchi']"
+845,58883,Dead Dead Demons Dededede Destruction (ONA),Dead Dead Demons Dededede Destruction,ONA,Manga,17.0,Finished Airing,PG-13 - Teens 13 or older,7.92,24337,833.0,3027,66843,596,,,"['Drama', 'Sci-Fi']"
+846,55993,Fanren Xiu Xian Zhuan: Xinghai Feichi Prologue,A Record Of Mortal's Journey To Immortality: Speeding in the Sea of Stars Prologue,ONA,Web novel,4.0,Finished Airing,PG-13 - Teens 13 or older,7.92,13031,834.0,6144,14677,12,,,"['Action', 'Adventure', 'Fantasy']"
+847,51318,Hanma Baki: Son of Ogre 2nd Season,Baki Hanma 2nd Season,ONA,Manga,27.0,Finished Airing,R - 17+ (violence & profanity),7.92,61677,837.0,2166,114252,520,,,['Sports']
+848,24997,Love Live! The School Idol Movie,Love Live! The School Idol Movie,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,7.92,78276,841.0,1872,138480,1240,,,"['Award Winning', 'Slice of Life']"
+849,31174,Osomatsu-san,Mr. Osomatsu,TV,Manga,25.0,Finished Airing,R - 17+ (violence & profanity),7.92,69670,844.0,1513,181034,3598,fall,2015.0,['Comedy']
+850,4059,"Clannad: Mou Hitotsu no Sekai, Tomoyo-hen","Clannad: Another World, Tomoyo Chapter",Special,Visual novel,1.0,Finished Airing,PG-13 - Teens 13 or older,7.92,210435,832.0,877,318721,879,,,"['Drama', 'Romance']"
+851,10049,Nurarihyon no Mago: Sennen Makyou,Nura: Rise of the Yokai Clan - Demon Capital,TV,Manga,24.0,Finished Airing,PG-13 - Teens 13 or older,7.92,86878,843.0,1579,172414,644,summer,2011.0,"['Action', 'Supernatural']"
+852,10721,Mawaru Penguindrum,Penguindrum,TV,Original,24.0,Finished Airing,R - 17+ (violence & profanity),7.92,112556,842.0,880,318138,7407,summer,2011.0,"['Avant Garde', 'Drama', 'Mystery', 'Supernatural', 'Suspense']"
+853,1695,Les Misérables: Shoujo Cosette,,TV,Novel,52.0,Finished Airing,G - All Ages,7.92,10885,840.0,4352,34237,314,winter,2007.0,['Drama']
+854,34100,Fate/kaleid liner Prisma☆Illya Movie: Sekka no Chikai,Fate/kaleid liner Prisma Illya: Vow in the Snow,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,7.92,50997,835.0,2294,104751,389,,,"['Action', 'Fantasy']"
+855,38337,Gochuumon wa Usagi desu ka? Bloom,Is the Order a Rabbit? Bloom,TV,4-koma manga,12.0,Finished Airing,PG-13 - Teens 13 or older,7.92,26356,836.0,2895,72171,506,fall,2020.0,['Slice of Life']
+856,18179,Yowamushi Pedal,Yowamushi Pedal,TV,Manga,38.0,Finished Airing,PG-13 - Teens 13 or older,7.92,122094,847.0,1128,246698,2328,fall,2013.0,['Sports']
+857,793,xxxHOLiC Movie: Manatsu no Yoru no Yume,xxxHOLiC The Movie: A Midsummer Night's Dream,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,7.92,35727,846.0,2927,70988,134,,,"['Comedy', 'Drama', 'Mystery', 'Supernatural']"
+858,645,Hikaru no Go: Hokuto Hai e no Michi,,Special,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,7.92,13550,838.0,4913,25928,39,,,[]
+859,187,Initial D Third Stage,,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,7.92,126517,839.0,1344,205709,730,,,"['Action', 'Drama']"
+860,35968,Wotaku ni Koi wa Muzukashii,Wotakoi: Love is Hard for Otaku,TV,Web manga,11.0,Finished Airing,PG-13 - Teens 13 or older,7.92,579009,845.0,167,1092345,12456,spring,2018.0,"['Comedy', 'Romance']"
+861,61595,I Byeol-e Pil-yohan,Lost in Starlight,ONA,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,7.91,7797,860.0,5757,17457,115,,,"['Romance', 'Sci-Fi']"
+862,61274,Ginga Tokkyuu Milky☆Subway,Milky☆Subway: The Galactic Limited Express,TV,Original,12.0,Finished Airing,PG-13 - Teens 13 or older,7.91,7713,856.0,5659,18205,84,summer,2025.0,"['Comedy', 'Sci-Fi']"
+863,60541,Wu Dong Qian Kun 5th Season,Martial Universe 5,ONA,Web novel,12.0,Finished Airing,PG-13 - Teens 13 or older,7.91,996,880.0,12091,2331,9,,,"['Action', 'Adventure', 'Fantasy']"
+864,60285,Sakamoto Days Part 2,Sakamoto Days Part 2,TV,Manga,11.0,Finished Airing,R - 17+ (violence & profanity),7.91,107297,873.0,1168,240142,840,summer,2025.0,"['Action', 'Comedy']"
+865,56785,Meitantei Conan Movie 27: 100-man Dollar no Michishirube,Detective Conan Movie 27: The Million-Dollar Pentagram,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,7.91,6142,865.0,6297,13830,72,,,['Mystery']
+866,55742,Mahoutsukai no Yome Season 2 Part 2,The Ancient Magus' Bride Season 2 Part 2,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,7.91,50132,864.0,2068,121716,345,fall,2023.0,"['Drama', 'Fantasy', 'Romance']"
+867,55310,Atarashii Joushi wa Do Tennen,My New Boss Is Goofy,TV,Web manga,12.0,Finished Airing,PG-13 - Teens 13 or older,7.91,28030,848.0,2904,71829,659,fall,2023.0,['Slice of Life']
+868,52976,Berserk: Ougon Jidai-hen - Memorial Edition,Berserk: The Golden Age Arc - Memorial Edition,TV,Manga,13.0,Finished Airing,R+ - Mild Nudity,7.91,23322,850.0,3428,53497,418,fall,2022.0,"['Action', 'Adventure', 'Drama', 'Fantasy', 'Horror']"
+869,52865,Romantic Killer,Romantic Killer,ONA,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,7.91,155489,874.0,961,287956,3310,,,"['Comedy', 'Romance', 'Supernatural']"
+870,8740,One Piece Film: Strong World Episode 0,,OVA,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,7.91,51206,868.0,2499,92325,52,,,"['Adventure', 'Fantasy']"
+871,11739,Kimi to Boku. 2,You and Me 2,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,7.91,43769,861.0,2451,94275,378,spring,2012.0,['Slice of Life']
+872,21855,Hanamonogatari,Hanamonogatari,TV Special,Light novel,5.0,Finished Airing,R - 17+ (violence & profanity),7.91,255071,857.0,577,452588,1112,,,"['Comedy', 'Mystery', 'Supernatural']"
+873,37675,Overlord III,Overlord III,TV,Light novel,13.0,Finished Airing,R - 17+ (violence & profanity),7.91,618976,869.0,186,1003485,5585,summer,2018.0,"['Action', 'Adventure', 'Fantasy']"
+874,34944,Bungou Stray Dogs: Dead Apple,Bungo Stray Dogs: Dead Apple,Movie,Manga,1.0,Finished Airing,R - 17+ (violence & profanity),7.91,177164,852.0,897,312429,1966,,,"['Action', 'Mystery']"
+875,5682,Phantom: Requiem for the Phantom,Phantom: Requiem for the Phantom,TV,Visual novel,26.0,Finished Airing,R+ - Mild Nudity,7.91,130901,872.0,760,355254,4600,spring,2009.0,"['Action', 'Drama', 'Suspense']"
+876,27775,Plastic Memories,Plastic Memories,TV,Original,13.0,Finished Airing,PG-13 - Teens 13 or older,7.91,510189,871.0,181,1023257,12728,spring,2015.0,"['Drama', 'Romance', 'Sci-Fi']"
+877,41462,BanG Dream! Film Live 2nd Stage,,Movie,Mixed media,1.0,Finished Airing,PG-13 - Teens 13 or older,7.91,3532,849.0,7255,9803,38,,,[]
+878,2829,Ie Naki Ko Remy,Sans Famille,TV,Novel,23.0,Finished Airing,G - All Ages,7.91,9783,860.0,5077,23897,133,fall,1996.0,"['Adventure', 'Drama']"
+879,2828,Ie Naki Ko,Nobody's Boy Remi,TV,Novel,51.0,Finished Airing,G - All Ages,7.91,6010,861.0,5504,19574,352,fall,1977.0,"['Adventure', 'Drama']"
+880,35790,Tate no Yuusha no Nariagari,The Rising of the Shield Hero,TV,Light novel,25.0,Finished Airing,PG-13 - Teens 13 or older,7.91,1084155,877.0,67,1752141,25163,winter,2019.0,"['Action', 'Adventure', 'Drama', 'Fantasy']"
+881,21647,Tamako Love Story,,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,7.91,193107,876.0,621,424940,2382,,,"['Award Winning', 'Romance']"
+882,46422,Niehime to Kemono no Ou,Sacrificial Princess and the King of Beasts,TV,Manga,24.0,Finished Airing,PG-13 - Teens 13 or older,7.91,32099,867.0,2374,99662,713,spring,2023.0,"['Fantasy', 'Romance']"
+883,41169,Love Live! Superstar!!,Love Live! SuperStar!!,TV,Other,12.0,Finished Airing,PG-13 - Teens 13 or older,7.91,30470,865.0,2759,78345,1143,summer,2021.0,['Slice of Life']
+884,48171,Summer Ghost,,Movie,Mixed media,1.0,Finished Airing,PG-13 - Teens 13 or older,7.91,58250,875.0,1772,148450,1252,,,"['Drama', 'Supernatural']"
+885,16001,Kokoro Connect: Michi Random,Kokoro Connect OVA,Special,Light novel,4.0,Finished Airing,PG-13 - Teens 13 or older,7.91,177230,862.0,1018,273270,840,,,"['Drama', 'Romance', 'Supernatural']"
+886,532,Bishoujo Senshi Sailor Moon S,Sailor Moon S,TV,Manga,38.0,Finished Airing,PG-13 - Teens 13 or older,7.91,83346,851.0,1680,158040,1545,spring,1994.0,['Romance']
+887,11113,Usagi Drop Specials,Bunny Drop Specials,Special,Manga,4.0,Finished Airing,PG-13 - Teens 13 or older,7.91,42488,878.0,2833,74797,37,,,['Slice of Life']
+888,15689,Nekomonogatari: Kuro,Nekomonogatari Black,TV Special,Light novel,4.0,Finished Airing,R - 17+ (violence & profanity),7.91,356352,866.0,426,586669,1313,,,"['Mystery', 'Romance', 'Supernatural', 'Ecchi']"
+889,73,Full Metal Panic! The Second Raid,Full Metal Panic! The Second Raid,TV,Light novel,13.0,Finished Airing,R - 17+ (violence & profanity),7.91,153321,855.0,1022,272478,1304,summer,2005.0,[]
+890,1470,City Hunter,,TV,Manga,51.0,Finished Airing,PG-13 - Teens 13 or older,7.91,26317,853.0,2513,91052,1113,spring,1987.0,"['Action', 'Comedy', 'Mystery']"
+891,28,Yakitate!! Japan,Yakitate!! Japan,TV,Manga,69.0,Finished Airing,PG-13 - Teens 13 or older,7.91,43201,879.0,2292,104896,948,fall,2004.0,"['Comedy', 'Gourmet']"
+892,15,Eyeshield 21,,TV,Manga,145.0,Finished Airing,PG-13 - Teens 13 or older,7.91,93247,854.0,1410,195127,2114,spring,2005.0,['Sports']
+893,61508,Shen Yin Wangzuo Movie: Yi Lai Ke Si Chuanqi,Throne of Seal Movie: The Legend of Electrolux,ONA,Web novel,1.0,Finished Airing,PG-13 - Teens 13 or older,7.9,405,900.0,13851,1398,8,,,"['Action', 'Adventure', 'Fantasy']"
+894,60602,MF Ghost 3rd Season,MF Ghost Season 3,TV,Manga,,Currently Airing,PG-13 - Teens 13 or older,7.9,3837,895.0,4836,26997,85,winter,2026.0,['Drama']
+895,60108,One Piece: Gyojin Tou-hen,One Piece Log: Fish-Man Island Saga,TV,Manga,21.0,Finished Airing,PG-13 - Teens 13 or older,7.9,13639,897.0,4044,39525,164,fall,2024.0,"['Action', 'Adventure', 'Fantasy']"
+896,59360,Rock wa Lady no Tashinami deshite,Rock Is a Lady's Modesty,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,7.9,31033,900.0,2735,79230,524,spring,2025.0,['Comedy']
+897,59047,Tamon-kun Ima Docchi!?,Tamon's B-Side,TV,Manga,13.0,Currently Airing,PG-13 - Teens 13 or older,7.9,12289,900.0,2957,69820,892,winter,2026.0,"['Comedy', 'Romance']"
+898,52293,New Panty & Stocking with Garterbelt,,TV,Original,13.0,Finished Airing,R+ - Mild Nudity,7.9,20929,896.0,2631,84538,469,summer,2025.0,"['Action', 'Comedy', 'Fantasy', 'Ecchi']"
+899,7062,Hidamari Sketch x ☆☆☆,,TV,4-koma manga,12.0,Finished Airing,PG-13 - Teens 13 or older,7.9,14342,888.0,4557,30879,149,winter,2010.0,['Slice of Life']
+900,34437,Code Geass: Fukkatsu no Lelouch,Code Geass: Lelouch of the Re;surrection,Movie,Original,1.0,Finished Airing,R - 17+ (violence & profanity),7.9,159173,882.0,806,342516,2164,,,"['Drama', 'Sci-Fi']"
+901,35222,Gakuen Babysitters,School Babysitters,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,7.9,189295,886.0,720,376233,3461,winter,2018.0,['Slice of Life']
+902,85,Kidou Senshi Zeta Gundam,Mobile Suit Zeta Gundam,TV,Original,50.0,Finished Airing,PG-13 - Teens 13 or older,7.9,44775,891.0,2579,87087,2681,spring,1985.0,"['Drama', 'Romance', 'Sci-Fi']"
+903,17265,Log Horizon,Log Horizon,TV,Light novel,25.0,Finished Airing,PG-13 - Teens 13 or older,7.9,605964,893.0,141,1178161,10441,fall,2013.0,"['Action', 'Adventure', 'Fantasy']"
+904,427,Kaleido Star,Kaleido Star,TV,Original,51.0,Finished Airing,PG-13 - Teens 13 or older,7.9,37644,889.0,2496,92471,1354,spring,2003.0,"['Comedy', 'Drama', 'Supernatural']"
+905,3907,Ginga Sengoku Gunyuuden Rai,Galaxy Warring State Chronicle Rai,TV,Manga,52.0,Finished Airing,PG-13 - Teens 13 or older,7.9,5884,887.0,5689,17974,95,spring,1994.0,"['Adventure', 'Romance', 'Sci-Fi']"
+906,30279,Yuru Yuri San☆Hai!,,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,7.9,69413,905.0,1936,133052,684,fall,2015.0,"['Comedy', 'Girls Love']"
+907,7711,Karigurashi no Arrietty,The Secret World of Arrietty,Movie,Novel,1.0,Finished Airing,G - All Ages,7.9,244736,890.0,689,391253,1459,,,"['Award Winning', 'Supernatural']"
+908,6438,Meitantei Conan OVA 09: 10-nengo no Stranger,Detective Conan OVA 09: The Stranger in 10 Years...,OVA,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,7.9,11516,893.0,5211,22542,15,,,"['Adventure', 'Comedy', 'Mystery']"
+909,22961,Date A Live II: Kurumi Star Festival,,OVA,Light novel,1.0,Finished Airing,PG-13 - Teens 13 or older,7.9,120098,884.0,1382,199748,1164,,,['Romance']
+910,33206,Kobayashi-san Chi no Maid Dragon,Miss Kobayashi's Dragon Maid,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,7.9,790956,892.0,114,1321490,17104,winter,2017.0,"['Slice of Life', 'Supernatural']"
+912,4106,Trigun: Badlands Rumble,Trigun: Badlands Rumble,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,7.9,81324,902.0,1720,153399,309,,,"['Action', 'Adventure', 'Sci-Fi']"
+913,790,Ergo Proxy,Ergo Proxy,TV,Original,23.0,Finished Airing,R - 17+ (violence & profanity),7.9,257084,885.0,329,711359,14753,winter,2006.0,"['Mystery', 'Sci-Fi', 'Suspense']"
+914,7338,Darker than Black: Kuro no Keiyakusha Gaiden,Darker Than Black: Gemini of the Meteor OVAs,Special,Original,4.0,Finished Airing,R - 17+ (violence & profanity),7.9,147515,883.0,1039,268860,846,,,"['Action', 'Mystery']"
+915,32995,Yuri!!! on Ice,Yuri!!! On Ice,TV,Original,12.0,Finished Airing,PG-13 - Teens 13 or older,7.9,565941,903.0,206,948398,21503,fall,2016.0,"['Award Winning', 'Sports']"
+916,48580,Vanitas no Karte,The Case Study of Vanitas,TV,Manga,12.0,Finished Airing,R - 17+ (violence & profanity),7.9,253698,903.0,399,621068,8328,summer,2021.0,"['Action', 'Fantasy', 'Mystery']"
+917,38409,Cike Wu Liuqi,Scissor Seven,ONA,Original,10.0,Finished Airing,PG-13 - Teens 13 or older,7.9,65811,881.0,1884,137752,1757,,,"['Action', 'Comedy', 'Drama', 'Mystery', 'Romance']"
+918,29803,Overlord,Overlord,TV,Light novel,13.0,Finished Airing,R - 17+ (violence & profanity),7.9,1030029,898.0,69,1743255,28328,summer,2015.0,"['Action', 'Adventure', 'Fantasy']"
+919,37932,Quanzhi Gaoshou 2,The King's Avatar 2,ONA,Web novel,12.0,Finished Airing,PG-13 - Teens 13 or older,7.9,48932,899.0,1969,129437,558,,,['Action']
+920,58555,You Shou Yan 3rd Season,Fabulous Beasts 3rd Season,ONA,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,7.89,414,921.0,15372,945,7,,,"['Comedy', 'Fantasy']"
+921,57616,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 2nd Season,"The 100 Girlfriends Who Really, Really, Really, Really, Really Love You Season 2",TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,7.89,81026,909.0,1602,169848,1299,winter,2025.0,"['Comedy', 'Romance']"
+922,57066,Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka V: Houjou no Megami-hen,Is It Wrong to Try to Pick Up Girls in a Dungeon? V,TV,Light novel,15.0,Finished Airing,PG-13 - Teens 13 or older,7.89,89965,906.0,1300,212957,1175,fall,2024.0,"['Action', 'Adventure', 'Fantasy']"
+923,53287,Love Live! Superstar!! 3rd Season,Love Live! Superstar!! Season 3,TV,Other,12.0,Finished Airing,PG-13 - Teens 13 or older,7.89,8009,913.0,5270,21956,157,fall,2024.0,['Slice of Life']
+924,16395,SKET Dance: Imouto no Nayami ni Nayamu Ani ni Nayamu Imouto to Sono Nakama-tachi,,OVA,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,7.89,11666,919.0,5119,23545,18,,,['Comedy']
+925,9289,Hanasaku Iroha,Hanasaku Iroha: Blossoms for Tomorrow,TV,Original,26.0,Finished Airing,PG-13 - Teens 13 or older,7.89,133703,908.0,787,346598,2599,spring,2011.0,['Drama']
+926,6774,Kuuchuu Buranko,Welcome to Irabu's Office,TV,Novel,11.0,Finished Airing,R - 17+ (violence & profanity),7.89,27245,912.0,2346,101768,1382,fall,2009.0,"['Avant Garde', 'Drama']"
+927,20057,Space☆Dandy,Space Dandy,TV,Original,13.0,Finished Airing,PG-13 - Teens 13 or older,7.89,163661,918.0,693,388789,5879,winter,2014.0,"['Comedy', 'Sci-Fi']"
+928,3228,Zoku Sayonara Zetsubou Sensei,,TV,Manga,13.0,Finished Airing,R - 17+ (violence & profanity),7.89,62136,920.0,1855,139878,546,winter,2008.0,['Comedy']
+929,27947,Lupin III (2015),Lupin the Third Part 4,TV,Manga,24.0,Finished Airing,PG-13 - Teens 13 or older,7.89,24553,914.0,2779,77645,478,fall,2015.0,"['Action', 'Adventure', 'Comedy', 'Mystery']"
+930,18397,Shingeki no Kyojin OVA,Attack on Titan OAD,OVA,Manga,3.0,Finished Airing,R - 17+ (violence & profanity),7.89,293881,915.0,507,503765,1010,,,"['Action', 'Drama', 'Suspense']"
+931,28297,Ore Monogatari!!,My Love Story!!,TV,Manga,24.0,Finished Airing,PG-13 - Teens 13 or older,7.89,348592,913.0,316,730425,5407,spring,2015.0,"['Comedy', 'Romance']"
+932,2952,Final Fantasy VII: Advent Children Complete,,OVA,Game,1.0,Finished Airing,PG-13 - Teens 13 or older,7.89,85753,907.0,1879,138198,789,,,"['Action', 'Fantasy']"
+933,2471,Doraemon (1979),Doraemon,TV,Manga,1787.0,Finished Airing,PG - Children,7.89,41696,906.0,2908,71635,707,spring,1979.0,"['Adventure', 'Comedy', 'Fantasy', 'Sci-Fi']"
+934,12815,Shirokuma Cafe,Polar Bear Cafe,TV,Manga,50.0,Finished Airing,G - All Ages,7.89,24999,916.0,2338,102024,1012,spring,2012.0,['Slice of Life']
+935,60787,Xingchen Bian 6th Season,Stellar Transformation 6th Season,ONA,Web novel,28.0,Finished Airing,PG-13 - Teens 13 or older,7.88,542,941.0,13775,1424,5,,,"['Action', 'Adventure', 'Fantasy', 'Romance']"
+936,53199,Kidou Senshi Gundam: Suisei no Majo Season 2,Mobile Suit Gundam: The Witch from Mercury Season 2,TV,Original,12.0,Finished Airing,R - 17+ (violence & profanity),7.88,61330,930.0,2234,108284,823,spring,2023.0,['Sci-Fi']
+937,34438,Code Geass: Hangyaku no Lelouch I - Koudou,Code Geass: Lelouch of the Rebellion I - Initiation,Movie,Original,1.0,Finished Airing,R+ - Mild Nudity,7.88,43994,924.0,2178,113262,194,,,['Sci-Fi']
+938,13331,Jormungand: Perfect Order,Jormungand Season 2: Perfect Order,TV,Manga,12.0,Finished Airing,R+ - Mild Nudity,7.88,111108,929.0,1330,207852,770,fall,2012.0,"['Action', 'Adventure']"
+939,30952,New Initial D Movie: Legend 3 - Mugen,Initial D Legend 3: Dream,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,7.88,14924,934.0,4465,32146,62,,,[]
+940,37786,Yagate Kimi ni Naru,Bloom Into You,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,7.88,160108,942.0,711,380535,7018,fall,2018.0,"['Drama', 'Girls Love']"
+941,36028,Golden Kamuy,Golden Kamuy,TV,Manga,12.0,Finished Airing,R - 17+ (violence & profanity),7.88,185426,925.0,579,451511,5142,spring,2018.0,"['Action', 'Adventure']"
+942,38436,Doupo Cangqiong 3rd Season,Fights Break Sphere 3,ONA,Web novel,12.0,Finished Airing,PG-13 - Teens 13 or older,7.88,5510,923.0,6791,11480,63,,,"['Action', 'Adventure', 'Fantasy', 'Romance']"
+943,35075,Hoozuki no Reitetsu 2nd Season,Hozuki's Coolheadedness 2,TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,7.88,20457,928.0,3508,51179,117,fall,2017.0,"['Comedy', 'Fantasy']"
+945,3572,Macross F,Macross Frontier,TV,Original,25.0,Finished Airing,PG-13 - Teens 13 or older,7.88,69605,932.0,1705,155146,1933,spring,2008.0,"['Award Winning', 'Romance', 'Sci-Fi']"
+946,31098,Ushio to Tora (TV) 2nd Season,Ushio & Tora (2016),TV,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,7.88,69624,940.0,1848,140379,328,spring,2016.0,"['Action', 'Adventure', 'Supernatural']"
+947,29893,Aria the Avvenire,Aria the Avvenire,Special,Manga,3.0,Finished Airing,G - All Ages,7.88,12541,923.0,4506,31531,105,,,"['Sci-Fi', 'Slice of Life']"
+948,7645,Heartcatch Precure!,,TV,Original,49.0,Finished Airing,G - All Ages,7.88,13978,927.0,4168,37165,689,winter,2010.0,"['Action', 'Comedy']"
+949,35848,Promare,Promare,Movie,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,7.88,147943,937.0,917,302153,3395,,,['Sci-Fi']
+950,38201,Osomatsu-san Movie,Mr. Osomatsu the Movie,Movie,Manga,1.0,Finished Airing,R - 17+ (violence & profanity),7.88,7098,935.0,5804,17098,94,,,['Comedy']
+951,1088,Macross,Super Dimension Fortress Macross,TV,Original,36.0,Finished Airing,PG-13 - Teens 13 or older,7.88,39771,931.0,2048,123223,1877,fall,1982.0,"['Romance', 'Sci-Fi']"
+952,795,Oniisama e...,Dear Brother,TV,Manga,39.0,Finished Airing,PG-13 - Teens 13 or older,7.88,12372,934.0,3332,56023,1317,summer,1991.0,"['Drama', 'Girls Love']"
+953,780,Meitantei Conan Movie 02: 14-banme no Target,Case Closed Movie 02: The Fourteenth Target,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,7.88,42458,932.0,2955,69892,82,,,"['Adventure', 'Comedy', 'Mystery']"
+954,322,Paradise Kiss,Paradise Kiss,TV,Manga,12.0,Finished Airing,R - 17+ (violence & profanity),7.88,110110,936.0,1076,258431,5331,fall,2005.0,"['Drama', 'Romance']"
+955,114,Sakigake!! Cromartie Koukou,Cromartie High School,TV,Manga,26.0,Finished Airing,PG-13 - Teens 13 or older,7.88,58073,938.0,1717,153660,1769,fall,2003.0,['Comedy']
+956,24,School Rumble,School Rumble,TV,Manga,26.0,Finished Airing,PG-13 - Teens 13 or older,7.88,154466,939.0,797,343786,5398,fall,2004.0,"['Comedy', 'Romance']"
+957,14075,Zetsuen no Tempest,Blast of Tempest,TV,Manga,24.0,Finished Airing,PG-13 - Teens 13 or older,7.88,269918,944.0,395,624539,6562,fall,2012.0,"['Action', 'Drama', 'Fantasy', 'Mystery']"
+958,31339,Drifters,Drifters,TV,Manga,12.0,Finished Airing,R - 17+ (violence & profanity),7.88,290542,924.0,403,614098,4283,fall,2016.0,"['Action', 'Adventure', 'Comedy', 'Fantasy']"
+959,62249,Wu Dong Qian Kun 6th Season,Martial Universe 6,ONA,Web novel,12.0,Finished Airing,PG-13 - Teens 13 or older,7.87,487,974.0,14170,1284,3,,,"['Action', 'Adventure', 'Fantasy']"
+960,61784,Zhu Xian 3rd Season,Jade Dynasty 3rd Season,ONA,Web novel,26.0,Finished Airing,PG-13 - Teens 13 or older,7.87,546,977.0,13887,1383,11,,,"['Action', 'Adventure', 'Fantasy']"
+961,60334,Anne Shirley,Anne Shirley,TV,Novel,24.0,Finished Airing,PG-13 - Teens 13 or older,7.87,16285,946.0,3447,52935,297,spring,2025.0,['Drama']
+962,58930,Yuanshen: Weixing Zhi Lu,Genshin Impact: The Road Not Taken,ONA,Game,1.0,Finished Airing,PG-13 - Teens 13 or older,7.87,2050,975.0,10028,4214,17,,,"['Drama', 'Fantasy']"
+963,57183,Wu Dong Qian Kun 4th Season,Martial Universe 4,ONA,Web novel,12.0,Finished Airing,PG-13 - Teens 13 or older,7.87,1304,974.0,11218,2974,13,,,"['Action', 'Adventure', 'Fantasy']"
+964,55153,Yuzuki-san Chi no Yonkyoudai.,The Yuzuki Family's Four Sons,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,7.87,26992,973.0,2877,73001,394,fall,2023.0,['Slice of Life']
+965,54764,Madogiwa no Totto-chan,"Totto-chan, the Little Girl at the Window",Movie,Book,1.0,Finished Airing,PG-13 - Teens 13 or older,7.87,1497,962.0,9051,5658,11,,,['Drama']
+966,52168,Kidou Senshi Gundam: Suisei no Majo - Prologue,Mobile Suit Gundam: The Witch from Mercury - Prologue,Special,Original,1.0,Finished Airing,R - 17+ (violence & profanity),7.87,35752,959.0,3364,55241,77,,,['Sci-Fi']
+967,36593,Hug tto! Precure,,TV,Original,49.0,Finished Airing,G - All Ages,7.87,18363,953.0,4478,31894,300,winter,2018.0,['Action']
+968,10012,Carnival Phantasm,,OVA,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,7.87,101985,948.0,1317,209958,1658,,,"['Comedy', 'Supernatural']"
+969,26213,Free! Eternal Summer: Kindan no All Hard!,,Special,Original,1.0,Finished Airing,PG-13 - Teens 13 or older,7.87,47408,950.0,2387,98602,202,,,['Comedy']
+970,12113,Berserk: Ougon Jidai-hen II - Doldrey Kouryaku,Berserk: The Golden Age Arc II - The Battle for Doldrey,Movie,Manga,1.0,Finished Airing,R+ - Mild Nudity,7.87,147805,947.0,1207,232009,782,,,"['Action', 'Adventure', 'Drama', 'Fantasy', 'Horror']"
+971,32547,Non Non Biyori Repeat: Hotaru ga Tanoshinda,Non Non Biyori Repeat: Hotaru Had Fun,OVA,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,7.87,27025,965.0,3430,53495,44,,,['Slice of Life']
+972,38770,Meitantei Conan Movie 23: Konjou no Fist,Case Closed Movie 23: The Fist of Blue Sapphire,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,7.87,18492,965.0,4358,34151,72,,,"['Action', 'Comedy', 'Drama', 'Mystery']"
+973,5680,K-On!,K-ON!,TV,4-koma manga,13.0,Finished Airing,PG-13 - Teens 13 or older,7.87,607475,957.0,154,1121917,25486,spring,2009.0,['Comedy']
+974,35082,Hibike! Euphonium Movie 2: Todoketai Melody,Sound! Euphonium the Movie: May the Melody Reach You!,Movie,Novel,1.0,Finished Airing,PG-13 - Teens 13 or older,7.87,11084,952.0,4221,36280,41,,,['Drama']
+975,41782,BanG Dream! Movie: Poppin' Dream!,BanG Dream! Poppin'Dream!,Movie,Mixed media,1.0,Finished Airing,PG-13 - Teens 13 or older,7.87,4829,947.0,6415,13169,74,,,[]
+976,36563,Megalo Box,Megalobox,TV,Original,13.0,Finished Airing,R - 17+ (violence & profanity),7.87,286736,963.0,458,544031,3767,spring,2018.0,"['Sci-Fi', 'Sports']"
+977,2159,Ookiku Furikabutte,Big Windup!,TV,Manga,25.0,Finished Airing,PG-13 - Teens 13 or older,7.87,42994,964.0,2269,106283,1773,spring,2007.0,['Sports']
+978,11813,Shijou Saikyou no Deshi Kenichi OVA,KenIchi: The Mightiest Disciple OVA,OVA,Manga,11.0,Finished Airing,R+ - Mild Nudity,7.87,30489,966.0,3155,62124,119,,,"['Action', 'Comedy']"
+979,1594,Jigoku Shoujo Futakomori,Hell Girl: Two Mirrors,TV,Original,26.0,Finished Airing,R - 17+ (violence & profanity),7.87,71097,956.0,1590,171177,696,fall,2006.0,"['Horror', 'Mystery', 'Supernatural', 'Suspense']"
+980,957,Saiunkoku Monogatari,The Story of Saiunkoku,TV,Light novel,39.0,Finished Airing,PG-13 - Teens 13 or older,7.87,36996,968.0,2298,104613,1191,spring,2006.0,"['Adventure', 'Fantasy', 'Romance']"
+981,934,Higurashi no Naku Koro ni,Higurashi: When They Cry,TV,Visual novel,26.0,Finished Airing,R - 17+ (violence & profanity),7.87,414825,952.0,250,854015,22113,spring,2006.0,"['Horror', 'Mystery', 'Suspense']"
+982,2752,Tennis no Oujisama: Zenkoku Taikai-hen - Semifinal,The Prince of Tennis: The National Tournament Semifinals,OVA,Manga,6.0,Finished Airing,PG-13 - Teens 13 or older,7.87,21789,969.0,3998,40478,39,,,['Sports']
+983,14353,Death Billiards,Death Billiards,Movie,Original,1.0,Finished Airing,R - 17+ (violence & profanity),7.87,142862,950.0,1108,251588,344,,,"['Drama', 'Fantasy', 'Suspense']"
+984,14719,JoJo no Kimyou na Bouken (TV),JoJo's Bizarre Adventure (2012),TV,Manga,26.0,Finished Airing,R - 17+ (violence & profanity),7.87,1185194,956.0,59,1837223,39828,fall,2012.0,"['Action', 'Adventure', 'Supernatural']"
+985,283,Akage no Anne,Anne of Green Gables,TV,Novel,50.0,Finished Airing,G - All Ages,7.87,23180,944.0,3480,52121,976,winter,1979.0,['Drama']
+986,249,InuYasha,InuYasha,TV,Manga,167.0,Finished Airing,PG-13 - Teens 13 or older,7.87,413826,954.0,249,855729,19964,fall,2000.0,"['Action', 'Adventure', 'Fantasy', 'Romance']"
+987,50403,Liang Bu Yi 2nd Season,No Doubt In Us 2nd Season,ONA,Web manga,24.0,Finished Airing,PG-13 - Teens 13 or older,7.87,2733,961.0,8271,7051,34,,,"['Comedy', 'Romance']"
+988,23775,Shingeki no Kyojin Movie 1: Guren no Yumiya,Attack on Titan: Crimson Bow and Arrow,Movie,Manga,1.0,Finished Airing,R - 17+ (violence & profanity),7.87,61347,967.0,1816,144302,261,,,"['Action', 'Drama', 'Suspense']"
+989,12031,Kingdom,Kingdom,TV,Manga,38.0,Finished Airing,R - 17+ (violence & profanity),7.87,89733,959.0,1075,258459,2331,summer,2012.0,['Action']
+990,995,Tennis no Oujisama: Zenkoku Taikai-hen,The Prince of Tennis: National Championship Chapter,OVA,Manga,13.0,Finished Airing,PG-13 - Teens 13 or older,7.87,26740,968.0,3567,49516,65,,,['Sports']
+992,55855,Kuroshitsuji: Kishuku Gakkou-hen,Black Butler: Public School Arc,TV,Manga,11.0,Finished Airing,R - 17+ (violence & profanity),7.86,38617,979.0,2231,108682,761,spring,2024.0,"['Action', 'Mystery', 'Supernatural']"
+993,25517,Magic Kaito 1412,,TV,Manga,24.0,Finished Airing,PG-13 - Teens 13 or older,7.86,61289,981.0,1911,135149,1151,fall,2014.0,"['Adventure', 'Comedy', 'Romance']"
+994,31490,One Piece Film: Gold,,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,7.86,148958,988.0,1119,249043,488,,,"['Action', 'Adventure', 'Fantasy']"
+995,35798,Meitantei Conan Movie 22: Zero no Shikkounin,Case Closed Movie 22: Zero the Enforcer,Movie,Manga,1.0,Finished Airing,PG-13 - Teens 13 or older,7.86,19243,984.0,4257,35715,71,,,"['Action', 'Award Winning', 'Drama', 'Mystery']"
+996,9734,K-On!!: Keikaku!,K-On!!: Plan!,Special,4-koma manga,1.0,Finished Airing,PG-13 - Teens 13 or older,7.86,76332,978.0,1914,134952,253,,,['Comedy']
+997,6007,Ookami to Koushinryou II: Ookami to Kohakuiro no Yuuutsu,Spice and Wolf II: The Wolf and the Amber Melancholy,OVA,Light novel,1.0,Finished Airing,PG-13 - Teens 13 or older,7.86,97565,989.0,1511,181372,304,,,"['Adventure', 'Romance', 'Supernatural']"
+998,4985,Mahou Shoujo Lyrical Nanoha: The Movie 1st,Magical Girl Lyrical Nanoha: The Movie 1st,Movie,Original,1.0,Finished Airing,R+ - Mild Nudity,7.86,16391,984.0,4388,33533,191,,,"['Action', 'Comedy', 'Drama', 'Sci-Fi']"
+999,10080,Kami nomi zo Shiru Sekai II,The World God Only Knows II,TV,Manga,12.0,Finished Airing,PG-13 - Teens 13 or older,7.86,248822,978.0,660,408109,1033,spring,2011.0,"['Comedy', 'Romance', 'Supernatural']"
